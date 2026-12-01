@@ -1,20 +1,20 @@
-# data/snapshots — 原始网页快照库
+# 快照策略 — 网页怎么变成 `data/profs_original/*.txt`
 
-这个文件夹**不是**手抄的笔记，而是**可复核的证据存档**。规则只有一条：
+仓库里**只有一份教授数据**：`data/profs_original/<UNIV>-<Name>.txt`。原始 HTML 不进仓库，它是一层**可重建的本地缓存**（`.cache/snapshots/`，已 gitignore）。
+
+规则只有一条：
 
 > **一个 URL = 一个快照 = 一组文件。**
-> 任何写进产品的引文，都必须能在这里指出它来自哪个 URL 的哪个文件。
+> 任何写进 `.txt` 的内容，都必须能指出它来自哪个 URL 的哪个文件。
 
-采集日期：2026-12-01｜10 位 CUHK 教授｜26 个快照｜3.6 MB
+采集日期：2026-12-01｜10 位 CUHK 教授｜26 个快照
 
-它与旁边 [`../profs_original/`](../profs_original/) 的关系：
+| 层 | 位置 | 是否入库 | 用途 |
+|---|---|---|---|
+| 成品 | `data/profs_original/*.txt` | ✅ 入库 | 人读、协作、喂给后续管线 |
+| 缓存 | `.cache/snapshots/` | ❌ gitignore | 校验、重渲染；`archive_profs.py fetch` 随时重建 |
 
-| 目录 | 形态 | 用途 |
-|---|---|---|
-| `data/profs_original/` | 一人一个 `.txt`（团队格式，含内联链接） | 人读、协作、组内共享 |
-| `data/snapshots/`（本目录） | 原始 HTML + manifest + sha256 | 机器校验、引文回溯、重跑 |
-
-`.txt` 是由本目录的 HTML **自动渲染**出来的（`researchfit/tools/to_team_format.py`），不是手抄的。
+`.txt` 是由缓存里的 HTML **自动渲染**的（`researchfit/tools/to_team_format.py`），不是手抄的。丢了缓存也不影响已提交的 `.txt`；要改内容才需要重新 `fetch`。
 
 ---
 
@@ -30,7 +30,7 @@
 ## 目录结构
 
 ```
-data/snapshots/
+.cache/snapshots/                    # 本地缓存，不入库
 └── CUHK/
     ├── SEEM/                        # 院系
     │   └── lam-wai/                 # 一位教授一个文件夹（与 corpus 的 id 对应）

@@ -9,29 +9,27 @@ ResearchFit — 证据可追溯的导师匹配（FTEC5660 Agentic AI for Busines
 | 目录 | 内容 | 维护者 |
 |---|---|---|
 | `preparing/` | 规划文档：`proposal.tex`、`working_plan.tex`、`project_plan.md`（项目总设计） | Colin |
-| `data/profs_original/` | **一人一个 `.txt`**（团队格式，含内联链接）：`HKU-*.txt`、`CUHK-*.txt` | Colin / Samiel |
-| `data/snapshots/` | 原始 HTML 快照 + `00_manifest.json`（sha256、抓取时间、链接图） | Samiel |
+| `data/profs_original/` | **一人一个 `.txt`**（含内联链接）：`HKU-*.txt`、`CUHK-*.txt`。这是唯一的教授数据目录 | Colin / Samiel |
 | `researchfit/` | 数据契约、导师语料、抓取与校验工具、路线图 | Samiel |
 
 ```
-data/
-├── profs_original/                # 团队格式：<UNIV>-<Name>.txt + statemen-<UNIV>.txt
-│   ├── HKU-*.txt
-│   ├── CUHK-*.txt                 # ← 由 data/snapshots 自动渲染，非手抄
-│   └── statemen-*.txt             # 每位教授的来源 URL
-└── snapshots/CUHK/{SEEM,STA,CSE}/<prof>/
-    ├── 00_manifest.json           # 状态码 / fetched_at / sha256 / 链接图
-    └── 01_profile.{html,txt,main.txt}
+data/profs_original/               # 只有这一份教授数据
+├── HKU-*.txt
+├── CUHK-*.txt                     # 由归档 HTML 自动渲染，非手抄
+└── statemen-*.txt                 # 每位教授的来源 URL
 
 researchfit/
 ├── ROADMAP.md                     # 8 个阶段、验收标准、待确认项
 ├── schema/supervisor.schema.json  # Supervisor 记录的数据契约（JSON Schema）
 ├── data/supervisors_cuhk.json     # CUHK 种子集：10 位教授（数科 5 + 金科 5）
 ├── docs/cuhk_supervisors.md       # 人读版名单 + 采集口径 + 已知冲突
+├── docs/snapshot_policy.md        # 网页 → txt 的采集与超链接规则
 └── tools/
     ├── archive_profs.py           # 抓取 + 引文校验（仅标准库）
-    └── to_team_format.py          # 快照 → data/profs_original/*.txt
+    └── to_team_format.py          # 归档 HTML → data/profs_original/*.txt
 ```
+
+原始 HTML 快照不进仓库，它们是 `.cache/snapshots/` 里的**可重建缓存**（已 gitignore）；需要时 `archive_profs.py fetch` 重新抓一遍即可。规则见 [`snapshot_policy.md`](researchfit/docs/snapshot_policy.md)。
 
 ## 与 `project_plan.md` 的数据对象对应
 
@@ -40,7 +38,7 @@ researchfit/
 | 计划中的对象 | 本项目落点 |
 |---|---|
 | `Supervisor` | `researchfit/data/supervisors_cuhk.json` 的一条 record |
-| `Source`（含 `content_hash`、`fetched_at`） | `data/snapshots/**/00_manifest.json` 的 `snapshots[]`（有 `sha256`、`fetched_at`、`status`） |
+| `Source`（含 `content_hash`、`fetched_at`） | `.cache/snapshots/**/00_manifest.json` 的 `snapshots[]`（有 `sha256`、`fetched_at`、`status`）；不入库，可重建 |
 | `EvidenceChunk`（引用必须能在快照中定位） | `record.sources[].quote` + 对应 `*.main.txt` 文件 |
 | `RecruitmentStatus`（三态，缺失记 `unknown`） | `record.phd_recruitment.status: open/closed/unknown` |
 | 项目层申请窗口 | `record.programme_window`（与导师层分开，避免"项目开放"被读成"导师有空位"） |

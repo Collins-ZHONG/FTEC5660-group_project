@@ -28,7 +28,7 @@ from pathlib import Path
 SCRIPT = Path(__file__).resolve()
 WORKSPACE = SCRIPT.parents[2]
 CORPUS = WORKSPACE / "researchfit" / "data" / "supervisors_cuhk.json"
-SNAP_ROOT = WORKSPACE / "data" / "snapshots"
+SNAP_ROOT = WORKSPACE / ".cache" / "snapshots"   # rebuildable, gitignored
 OUT_DIR = WORKSPACE / "data" / "profs_original"
 
 DROP_TAGS = {"script", "style", "noscript", "template", "svg", "head"}
@@ -190,10 +190,9 @@ def main() -> int:
         stmt.append(rec["profile_url"])
     stmt += [
         "",
-        "Hyperlinks are not lost to copy-and-paste: data/snapshots/ holds the raw",
-        "HTML of every page, and researchfit/tools/to_team_format.py renders these",
-        ".txt files from it, emitting each link as [anchor](url).",
-        "Re-run: python researchfit/tools/archive_profs.py fetch && python researchfit/tools/to_team_format.py",
+        "Hyperlinks are not lost to copy-and-paste: these files are rendered from",
+        "archived HTML by researchfit/tools/to_team_format.py, each link written as",
+        "[anchor](url). Rebuild: archive_profs.py fetch && to_team_format.py",
     ]
     if not args.check:
         (OUT_DIR / "statemen-CUHK.txt").write_text("\n".join(stmt) + "\n", encoding="utf-8", newline="\n")

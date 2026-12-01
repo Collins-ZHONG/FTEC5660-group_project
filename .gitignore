@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local rebuild cache: raw HTML snapshots are regenerated on demand by
+# researchfit/tools/archive_profs.py, so they are not committed.
+.cache/

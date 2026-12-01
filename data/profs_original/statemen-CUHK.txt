@@ -22,7 +22,6 @@ https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/
 Wong, Hoi Ying
 https://www.sta.cuhk.edu.hk/peoples/hywong/
 
-Hyperlinks are not lost to copy-and-paste: data/snapshots/ holds the raw
-HTML of every page, and researchfit/tools/to_team_format.py renders these
-.txt files from it, emitting each link as [anchor](url).
-Re-run: python researchfit/tools/archive_profs.py fetch && python researchfit/tools/to_team_format.py
+Hyperlinks are not lost to copy-and-paste: these files are rendered from
+archived HTML by researchfit/tools/to_team_format.py, each link written as
+[anchor](url). Rebuild: archive_profs.py fetch && to_team_format.py

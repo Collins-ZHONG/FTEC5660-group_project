@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archive public supervisor pages into data/snapshots/ as verifiable snapshots.
+"""Archive public supervisor pages into .cache/snapshots/ as verifiable snapshots.
 
 Design rule: ONE URL = ONE SNAPSHOT = ONE FILE SET. A quote is only trustworthy
 if you can point at exactly which URL it came from, so we never merge two pages
@@ -34,8 +34,8 @@ from pathlib import Path
 SCRIPT = Path(__file__).resolve()
 WORKSPACE = SCRIPT.parents[2]              # repo root
 CORPUS = WORKSPACE / "researchfit" / "data" / "supervisors_cuhk.json"
-OUT_ROOT = WORKSPACE / "data" / "snapshots"   # byte-level evidence layer
-TEAM_DIR = WORKSPACE / "data" / "profs_original"  # team's flat .txt layer
+OUT_ROOT = WORKSPACE / ".cache" / "snapshots"   # local, gitignored; rebuildable evidence layer
+TEAM_DIR = WORKSPACE / "data" / "profs_original"  # the committed artifact: one .txt per professor
 
 UA = "ResearchFit-CorpusBuilder/0.1 (course project; polite crawl, 1 req/1.5s)"
 DELAY = 1.5          # seconds between requests, per host

@@ -1,0 +1,277 @@
+CUHK
+ENG. FACULTY
+CUSIS
+WebMail
+INTRANET
+STAFF-ONLY
+SITEMAP
+About Us
+The Department
+SEEM Mission Statement
+Accolades
+Students
+Faculty
+Advisory Committee
+Scope of Research and Education
+People
+Academic Staff
+Prof. AHN, Dohyun 安 濤 賢 教授
+Prof. CHEN, Nan 陳 南 教授
+Prof. CHENG, Hong 程 鴻 教授
+Prof. GAO, Xuefeng 高 雪 峰 教授
+Prof. HE, Xuedong 何 雪 冬 教授
+Dr. HO, Sin Cheung 何 倩 璋 博 士
+Prof. JIA, Yanwei 賈 顏 瑋 教授
+Prof. LAM, Wai 林 偉 教授
+Prof. LIANG, Bin 梁 斌 教授
+Prof. LI, Lingfei 李 凌 飛 教授
+Prof. LIU, Weiliang 劉 偉 亮 教 授
+Prof. LIU, Xunying 劉 循 英 教授
+Prof. LONG, Zhuoyu, Daniel 龍 卓 瑜 教授
+Prof. MENG, Mei Ling, Helen 蒙 美 玲 教授
+Dr. NG, Chi Kong 伍 志 剛 博 士
+Prof. SO, Man Cho, Anthony 蘇 文 藻 教授
+Prof. NGUYEN, Viet Anh 阮 越 英 教授
+Prof. WAI, Hoi To 韋 凱 滔 教授
+Prof. WANG, Liming 汪 黎 明 教 授
+Prof. WANG, Sibo 王 思 博 教授
+Prof. WONG, Kam Fai 黃 錦 輝 教授
+Prof. WU, Xixin 吳 錫 欣 教授
+Prof. XU, Huifu 徐 慧 福 教授
+Prof. YANG, Chen 楊 晨 教授
+Professional Staff
+Prof. CHAN, Chun Kwong 陳 俊 光 教授
+Honorary Appointments
+Prof. CAI, Xiaoqiang 蔡 小 強 教 授
+Prof. GONG, Xiting 龔 錫 挺 教 授
+Prof. LEE, Ho Man, Jimmy 李 浩 文 教 授
+Prof. HON, Hsiao Wuen 洪 小 文 教授
+Prof. LEUNG, May Yee, Janny 梁 美 兒 教授
+Prof. LUM, Yu Sun, Vincent 林 耀 燊 教 授
+Prof. LUO, Zhi Quan, Tom 羅 智 泉 教授
+Prof. WONG, Wing Shing 黃 永 成 教 授
+Prof. YAN Houmin 嚴 厚 民 教授
+Prof. YU, Xu, Jeffrey 于 旭 教授
+Prof. ZHOU, Xiang, Sean 周 翔 教 授
+Administrative Staff
+Technical Support Staff
+Programmes
+Undergraduate Programmes
+FINTECH Undergraduate Programme
+SEEM Undergraduate Programme
+Minor Programme in LSCM
+Postgraduate Programmes
+Research Postgraduate Programmes
+Message from the Head of Graduate Division
+Qualifications for Admission
+Graduate School’s English Language Proficiency Requirement
+General Information
+M.Phil.–Ph.D. Programme : Graduate Courses
+M.Phil. Stream
+Ph.D. Stream
+M.Phil.–Ph.D. Programme : Finanical Aid
+Postgraduate Programmes : Tuition Fees
+Relaxation of Employment Restriction for Non-local Students
+Taught Postgraduate Programmes
+M.Sc. Programme in SEEM
+M.Sc. Programme in E-Commerce and Logistics Technologies
+Student Life
+Internship Sharing
+Exchange Sharing
+Research
+Financial Engineering
+Information Systems
+Logistics and Supply Chain Management
+Operations Research
+Service Engineering and Management
+Project Demos
+ACT: Automatic Chinese Typo Detection System
+RoboAdvisor
+Smart City
+Video analytics for trolley tracking and management at Hong Kong International Airport
+Smart traffic lights system
+Laboratories
+E-Services Laboratory
+Financial Engineering Laboratory
+Human-Computer Communications Laboratory
+Information Systems Laboratory (Key Laboratory of High Confidence Software Technologies)
+News
+Recent News
+News Archive
+Seminar
+Scholarships
+Activities Gallery
+Careers
+Placement and Internship Programme
+Industry-type Final Year Projects
+Careers of Systems Engineers
+Listen to industry leaders…
+Testimonials
+Apply
+Job Vacancies
+Prof. JIA, Yanwei 賈 顏 瑋 教授
+Home
+»
+People
+»
+Academic Staff
+»
+Prof. JIA, Yanwei 賈 顏 瑋 教授
+Prof. JIA, Yanwei 賈 顏 瑋 教授
+Assistant Professor
+Ph.D., National University of Singapore
+B.Sc., Tsinghua University
+Research Interests :
+* Decision Analysis in Financial Engineering
+* Reinforcement Learning
+* Information Aggregation and Wisdom of the Crowd
+Office:
+Room 805, William M.W. Mong Engineering Building
+Tel:
+(852) 3943-8241
+Email:
+ywjia@se.cuhk.edu.hk
+=>
+Prof. Jia’s personal home page
+Biography
+Dr. Yanwei Jia obtained his Ph.D. degree from the National University of Singapore in 2020, and B.Sc. from Tsinghua University in 2016. Prior joining the Department of Systems Engineering and Engineering Management at the Chinese University of Hong Kong in 2023, he was an associate research scientist and adjunct assistant professor in the Department of Industrial Engineering and Operations Research at Columbia University. His research interest falls broadly into financial engineering and decision making problems, focusing on FinTech and data analytics. His recent research aims to develop fundamental theory on continuous-time reinforcement learning, and to solve problems in financial engineering, such as asset allocation and algorithmic trading. He also uses the structural estimation approach to study the information aggregation mechanism and the wisdom of the crowd.
+Selected Publications
+Min Dai, Yanwei Jia, and Steven Kou (2021). “The Wisdom of the Crowd and Prediction Markets”. Journal of Econometrics.
+Yanwei Jia and Xun Yu Zhou (2022a). “Policy Evaluation and Temporal-Difference Learning in Continuous Time and Space: A Martingale Approach”. Journal of Machine Learning Research.
+Yanwei Jia and Xun Yu Zhou (2022b). “Policy Gradient and Actor-Critic Learning in Continuous Time and Space: Theory and Algorithms”. Journal of Machine Learning Research.
+Yanwei Jia, Jussi Keppo, and Ville Satopaa (2023). “Herding in Probabilistic Forecasts”. Management Science.
+Min Dai, Yuchao Dong, and Yanwei Jia (2023). “Learning Equilibrium Mean-Variance Strategy”. Mathematical Finance.
+Yanwei Jia and Xun Yu Zhou (2023).“q-learning in Continuous Time”. Journal of Machine Learning Research.
+Last Updated on September 7, 2023
+FinTech Programme Leaflet 26-27 (PDF)
+SEEM Programme Leaflet 26-27 (PDF)
+Prof. LIU Weiliang has received the 2026 INFORMS Service Science Best Cluster Paper Award
+November 18, 2026
+Prof. JIA Yanwei was awarded the 2026 INFORMS Early Career Award in Financial Engineering and FinTech
+November 18, 2026
+FinTech 新星挑戰賽 (List of Awardees 獲獎者名單)
+October 23, 2026
+The Chinese University of Hong Kong
+The Faculty of Engineering
+The Department of Systems Engineering and Engineering Management
+Department of Systems Engineering and Engineering Management
+Room 609, William M.W. Mong Engineering Building,
+The Chinese University of Hong Kong,
+Shatin, N.T., Hong Kong
+RECRUIT
+|
+STAFF-ONLY
+|
+STUDENT SOCIETY
+|
+INTRANET
+|
+WEBMAIL
+Contact Us
+Site Map
+Disclaimer
+Privacy
+Copyright 2026. All rights reserved.
+Department of Systems Engineering and Engineering Management
+. |
+The Chinese University of Hong Kong
+.
+About Us
+The Department
+SEEM Mission Statement
+Accolades
+Students
+Faculty
+Advisory Committee
+Scope of Research and Education
+People
+Academic Staff
+Prof. AHN, Dohyun 安 濤 賢 教授
+Prof. CHEN, Nan 陳 南 教授
+Prof. CHENG, Hong 程 鴻 教授
+Prof. GAO, Xuefeng 高 雪 峰 教授
+Prof. HE, Xuedong 何 雪 冬 教授
+Dr. HO, Sin Cheung 何 倩 璋 博 士
+Prof. JIA, Yanwei 賈 顏 瑋 教授
+Prof. LAM, Wai 林 偉 教授
+Prof. LIANG, Bin 梁 斌 教授
+Prof. LI, Lingfei 李 凌 飛 教授
+Prof. LIU, Weiliang 劉 偉 亮 教 授
+Prof. LIU, Xunying 劉 循 英 教授
+Prof. LONG, Zhuoyu, Daniel 龍 卓 瑜 教授
+Prof. MENG, Mei Ling, Helen 蒙 美 玲 教授
+Dr. NG, Chi Kong 伍 志 剛 博 士
+Prof. SO, Man Cho, Anthony 蘇 文 藻 教授
+Prof. NGUYEN, Viet Anh 阮 越 英 教授
+Prof. WAI, Hoi To 韋 凱 滔 教授
+Prof. WANG, Liming 汪 黎 明 教 授
+Prof. WANG, Sibo 王 思 博 教授
+Prof. WONG, Kam Fai 黃 錦 輝 教授
+Prof. WU, Xixin 吳 錫 欣 教授
+Prof. XU, Huifu 徐 慧 福 教授
+Prof. YANG, Chen 楊 晨 教授
+Professional Staff
+Prof. CHAN, Chun Kwong 陳 俊 光 教授
+Honorary Appointments
+Prof. CAI, Xiaoqiang 蔡 小 強 教 授
+Prof. GONG, Xiting 龔 錫 挺 教 授
+Prof. LEE, Ho Man, Jimmy 李 浩 文 教 授
+Prof. HON, Hsiao Wuen 洪 小 文 教授
+Prof. LEUNG, May Yee, Janny 梁 美 兒 教授
+Prof. LUM, Yu Sun, Vincent 林 耀 燊 教 授
+Prof. LUO, Zhi Quan, Tom 羅 智 泉 教授
+Prof. WONG, Wing Shing 黃 永 成 教 授
+Prof. YAN Houmin 嚴 厚 民 教授
+Prof. YU, Xu, Jeffrey 于 旭 教授
+Prof. ZHOU, Xiang, Sean 周 翔 教 授
+Administrative Staff
+Technical Support Staff
+Programmes
+Undergraduate Programmes
+FINTECH Undergraduate Programme
+SEEM Undergraduate Programme
+Minor Programme in LSCM
+Postgraduate Programmes
+Research Postgraduate Programmes
+Taught Postgraduate Programmes
+Student Life
+Internship Sharing
+Exchange Sharing
+Research
+Financial Engineering
+Information Systems
+Logistics and Supply Chain Management
+Operations Research
+Service Engineering and Management
+Project Demos
+ACT: Automatic Chinese Typo Detection System
+RoboAdvisor
+Smart City
+Video analytics for trolley tracking and management at Hong Kong International Airport
+Smart traffic lights system
+Laboratories
+E-Services Laboratory
+Financial Engineering Laboratory
+Human-Computer Communications Laboratory
+Information Systems Laboratory (Key Laboratory of High Confidence Software Technologies)
+News
+Recent News
+News Archive
+Seminar
+Scholarships
+Activities Gallery
+Careers
+Placement and Internship Programme
+Industry-type Final Year Projects
+Careers of Systems Engineers
+Listen to industry leaders…
+Testimonials
+Apply
+Job Vacancies
+CUHK
+ENG. FACULTY
+CUSIS
+WebMail
+INTRANET
+STAFF-ONLY
+SITEMAP

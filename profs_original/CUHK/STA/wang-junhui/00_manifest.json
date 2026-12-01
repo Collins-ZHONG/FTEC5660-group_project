@@ -1,0 +1,1691 @@
+{
+  "id": "cuhk-sta-wang-junhui",
+  "name_en": "Prof. WANG, Junhui",
+  "name_zh": "王軍輝",
+  "university": "CUHK",
+  "department": "Statistics and Data Science",
+  "bucket": "data_science",
+  "folder": "profs_original/CUHK/STA/wang-junhui",
+  "built_at": "2026-12-01T17:17:09+08:00",
+  "policy": {
+    "follow_depth": 1,
+    "max_extra_pages": 3,
+    "follow_rules": "personal homepage (~ or sites.google.com), publications, recruitment/vacancies",
+    "never_fetch": "pdf/doc/zip, scholar.google, researchgate, linkedin, doi.org, mailto",
+    "note": "One URL = one snapshot. Quotes must substring-match main_text."
+  },
+  "snapshots": [
+    {
+      "n": 1,
+      "role": "profile",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "final_url": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "status": 200,
+      "bytes": 196731,
+      "fetched_at": "2026-12-01T17:17:13+08:00",
+      "title": "WANG, Junhui - STA, CUHK",
+      "sha256": "de8a51b3ad6fbd4b0405e6ea3b23a52d897479e70d90270312f821b002995184",
+      "html": "01_profile.html",
+      "text": "01_profile.txt",
+      "main_text": "01_profile.main.txt",
+      "chars_full": 7851,
+      "chars_main": 5397,
+      "chrome_strip": "ok",
+      "links_found": 138
+    },
+    {
+      "n": 2,
+      "role": "cited",
+      "url": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "final_url": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "status": 200,
+      "bytes": 193480,
+      "fetched_at": "2026-12-01T17:17:17+08:00",
+      "title": "Faculty - STA, CUHK",
+      "sha256": "10d764ad963d59a037e77fe8ebad2fd6b3faf49a30130ebead9c79df6404e6d9",
+      "html": "02_cited.html",
+      "text": "02_cited.txt",
+      "main_text": "02_cited.main.txt",
+      "chars_full": 7613,
+      "chars_main": 5331,
+      "chrome_strip": "ok",
+      "links_found": 337
+    },
+    {
+      "n": 3,
+      "role": "homepage",
+      "url": "https://sites.google.com/site/junhuiwang",
+      "final_url": "https://sites.google.com/site/junhuiwang",
+      "status": 200,
+      "bytes": 131239,
+      "fetched_at": "2026-12-01T17:17:21+08:00",
+      "title": "Junhui Wang",
+      "sha256": "8a19600b8f71781a9d967ea335076e1e78b24f1f0fd4d4b6bfbfb981c5435c28",
+      "html": "03_homepage.html",
+      "text": "03_homepage.txt",
+      "main_text": "03_homepage.main.txt",
+      "chars_full": 1594,
+      "chars_main": 1490,
+      "chrome_strip": "ok",
+      "links_found": 30
+    }
+  ],
+  "link_index": [
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Contact Us",
+      "href": "https://www.sta.cuhk.edu.hk/contact-us/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Job Vacancies",
+      "href": "https://www.sta.cuhk.edu.hk/job-vacancies",
+      "kind": "recruitment",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "",
+      "href": "mailto: statdept@cuhk.edu.hk",
+      "kind": "external",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/statistics-sitemap/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "",
+      "href": "https://www.cuhk.edu.hk/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "The Chinese University of Hong Kong Department of Statistics and Data Science",
+      "href": "https://www.sta.cuhk.edu.hk/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "About Us",
+      "href": "https://www.sta.cuhk.edu.hk/about-us/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Chair’s Message",
+      "href": "https://www.sta.cuhk.edu.hk/about-us/chair-message/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Department History",
+      "href": "https://www.sta.cuhk.edu.hk/about-us/department-history/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Newsletters",
+      "href": "https://www.sta.cuhk.edu.hk/about-us/newsletters/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Honours and Awards",
+      "href": "https://www.sta.cuhk.edu.hk/about-us/honours-and-awards/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Contact Us",
+      "href": "https://www.sta.cuhk.edu.hk/about-us/contact-us/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "News & Events",
+      "href": "https://www.sta.cuhk.edu.hk/news-and-events/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Job Vacancies",
+      "href": "https://www.sta.cuhk.edu.hk/about-us/job-vacancies/",
+      "kind": "recruitment",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "People",
+      "href": "https://www.sta.cuhk.edu.hk/people/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Faculty",
+      "href": "https://www.sta.cuhk.edu.hk/people/faculty",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Staff",
+      "href": "https://www.sta.cuhk.edu.hk/people/staff/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "PhD/MPhil Students",
+      "href": "https://www.sta.cuhk.edu.hk/people/phd-mphil-students/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Visitors/ Postdoctoral Fellows",
+      "href": "https://www.sta.cuhk.edu.hk/people/visitors-postdoctoral-fellows/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Academic",
+      "href": "https://www.sta.cuhk.edu.hk/programmes/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Undergraduate Studies",
+      "href": "https://www.sta.cuhk.edu.hk/programmes/1",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Postgraduate Studies",
+      "href": "https://www.sta.cuhk.edu.hk/programmes/2",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Admission",
+      "href": "https://www.sta.cuhk.edu.hk/programmes/3",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Research",
+      "href": "https://www.sta.cuhk.edu.hk/research/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Research Areas",
+      "href": "https://www.sta.cuhk.edu.hk/research/1",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Impact Showcase",
+      "href": "https://www.sta.cuhk.edu.hk/research#dos-tab5",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Faculty Research",
+      "href": "https://www.sta.cuhk.edu.hk/research/2",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Grants & Funding",
+      "href": "https://www.sta.cuhk.edu.hk/research/3",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Journal Editorship",
+      "href": "https://www.sta.cuhk.edu.hk/research/4",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Resources",
+      "href": "https://www.sta.cuhk.edu.hk/resources/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Computational Matters",
+      "href": "https://www.sta.cuhk.edu.hk/resources/1",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Data Resources",
+      "href": "https://www.sta.cuhk.edu.hk/resources/2",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Career & Professional Development Resources",
+      "href": "https://www.sta.cuhk.edu.hk/resources/3",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Alumni Association",
+      "href": "https://www.sta.cuhk.edu.hk/alumni/alumni-association/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Alumni Whereabouts",
+      "href": "https://www.sta.cuhk.edu.hk/alumni/alumni-whereabouts/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Consulting",
+      "href": "https://www.sta.cuhk.edu.hk/consulting/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Intranet",
+      "href": "https://www.sta.cuhk.edu.hk/job",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Undergraduate",
+      "href": "https://www.sta.cuhk.edu.hk/programmes#undergraduate-studies",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Research Area",
+      "href": "https://www.sta.cuhk.edu.hk/research#dos-tab1",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/job/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Staff",
+      "href": "https://www.sta.cuhk.edu.hk/people/staff",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Faculty",
+      "href": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "junhuiwang [at] cuhk.edu.hk",
+      "href": "mailto:junhuiwang [at] cuhk.edu.hk",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "https://sites.google.com/site/junhuiwang",
+      "href": "https://sites.google.com/site/junhuiwang",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": true
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "New Publication in Journal of the American Statistical Association:",
+      "href": "https://www.tandfonline.com/doi/full/10.1080/01621459.2021.1887742",
+      "kind": "publications",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Causal Inference",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/causal-inference/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Network Modelling",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/network-modelling-network/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Statistical Machine Learning",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-machine-learning/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Unstructured Data Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/unstructured-data-analysis-statistical-machine-learning/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "statdept@cuhk.edu.hk",
+      "href": "mailto:statdept@cuhk.edu.hk",
+      "kind": "external",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Privacy Policy",
+      "href": "http://www.cuhk.edu.hk/policy/pdo/en/",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "anchor": "Disclaimer",
+      "href": "http://www.cuhk.edu.hk/english/disclaimer.html",
+      "kind": "cuhk_other",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistical Machine Learning",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-machine-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Network Modelling",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/network-modelling-network",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Unstructured Data Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/unstructured-data-analysis-statistical-machine-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Causal Inference",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/causal-inference",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistical Modeling and Computing",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-modeling-and-computing-statistical-computing",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Computational Biology & Bioinformatics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/computational-biology-bioinformatics-biostatistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Pattern Recognition and Classification Methods",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/pattern-recognition-and-classification-methods-statistical-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "High Dimensional Inference",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/high-dimensional-inference",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Semiparametric Inference",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/semiparametric-inference",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Structural Equation Models",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/structural-equation-models-missing-data-and-latent-variables",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Marketing Research",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/marketing-research-statistical-design",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Ranking Data",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/ranking-data-robust-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Influence Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/influence-analysis-robust-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Categorical Data",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/categorical-data",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Life-time Data Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/life-time-data-analysis-survival-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Risk Management and Statistical Finance",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Latent Variable Models",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/latent-variable-models-missing-data-and-latent-variables",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Bayesian Method",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/bayesian-method-bayesian-inference",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistical Computing",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-computing",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Nonparametric and Semiparametric Methods",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/nonparametric-and-semiparametric-methods-non-parametric-methods",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Survival Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/survival-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistical Diagnostics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-diagnostics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistical Genomics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-genomics-biostatistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Data Integration",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/data-integration",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Bayesian Statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/bayesian-statistics-bayesian-inference",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Big Data",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/big-data",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Derivatives Pricing",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/derivatives-pricing-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Mathematical Finance",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/mathematical-finance-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Financial Risk Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/financial-risk-analysis-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Actuarial Science",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/actuarial-science",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Stochastic Control",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/stochastic-calculus",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Applied Mathematics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/applied-mathematics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Probability Theory and Stochastic Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/probability-theory-and-stochastic-analysis-stochasitc-processes",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistical Theory and Applications",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-theory-and-applications-probability-theory",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Time Series",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/time-series",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Change-Point Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/change-point-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Spatial Statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/spatial-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Environmental Statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/environmental-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Extreme Value Theory",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/extreme value theory",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Composite Likelihood",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/Composite Likelihood",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/kwchan/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Missing data",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/missing-data-missing-data-and-latent-variables",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Multiple imputation",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/multiple-imputation-missing-data-and-latent-variables",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Multi-phase inference",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/multi-phase-inference-data-integration",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Non-parametric methods",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/non-parametric-methods-non-parametric-methods",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Covariance matrix estimation",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/covariance-matrix-estimation",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/xfang/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Stein's Method for Probability Approximations",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/steins-method-for-probability-approximations-probability-theory",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Asymptotic Theory in Probability and Statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/asymptotic-theory-in-probability-and-statistics-probability-theory",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistical Machine Learning & Applications",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistical-machine-learning-statistical-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Machine Learning",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/machine-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Optimization",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/optimization",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Fisher Consistency",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/fisher-consistency",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Segmentation",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/segmentation",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Convex Optimization",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/convex-optimization",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Reinforcement Learning",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/reinforcement-learning-statistical-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Generative AI",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/generative-ai-statistical-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "High-dimensional and Large-scale Statistical Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/high-dimensional-and-large-scale-statistical-analysis-high-dimensional-multivariate-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Deep Learning",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/deep-learning-statistical-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Quantile Regression",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/quantile-regression-robust-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/jawright/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Financial mathematics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/financial-mathematics-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Option pricing and sensitivities",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/option-pricing-and-sensitivities-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Malliavin calculus",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/malliavin-calculus-stochastic-calculus",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Multivariate statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/multivariate-statistics-high-dimensional-and-large-scale-statistical-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/cmchan/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Heavy Tailed Distributions",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/heavy-tailed-distributions",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Stochastic Volatility Models",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/stochastic-volatility-models-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/simonkc/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Network Data Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/network-data-analysis-network",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/kwho/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Financial Risk Management",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/financial-risk-management-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/shleung/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Forecasting under Instability",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/forecasting-under-instability-time-series",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/kyliu/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Longitudinal Data Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/longitudinal-data-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Functional Data Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/functional-data-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Computational Statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/computational-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/ouyangming/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Semiparametric Methods",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/semiparametric-methods-semiparametric-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Hidden Markov Models",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/hidden-markov-models-missing-data-and-latent-variables",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/twwong/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Stochastic Control",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/stochastic-control-stochastic-calculus",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Order Statistics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/order-statistics-robust-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Analysis of Censored Data",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/analysis-of-censored-data-survival-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Robustness",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/robustness-robust-statistics",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/shcheung/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Multiple Comparisons",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/multiple-comparisons-high-dimensional-and-large-scale-statistical-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Simultaneous Prediction and Forecasting",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/simultaneous-prediction-and-forecasting-high-dimensional-and-large-scale-statistical-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Adaptive Design",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/adaptive-design-statistical-design",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/plleung/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Multivariate Analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/multivariate-analysis-high-dimensional-and-large-scale-statistical-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Decision-Theoretic Estimation",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/decision-theoretic-estimation",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Data Mining",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/data-mining-statistical-learning",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/khli/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Imputation",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/imputation-missing-data-and-latent-variables",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Nonuniform Random Numbers",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/nonuniform-random-numbers-monte-carlo-method",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Optimal Design",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/optimal-design-statistical-design",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/khwu/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Benchmarking",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/benchmarking-statistical-design",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/mazhiming/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/xu-zongben/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/whho/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/qmshao/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Self-normalized limit theory",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/self-normalized-limit-theory-probability-theory",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "High-dimensional and large-scale statistical analysis",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/high-dimensional-and-large-scale-statistical-analysis-high-dimensional-and-large-scale-statistical-analysis",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Stein’s method for normal and non-normal approximation",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/steins-method-for-normal-and-non-normal-approximation-probability-theory",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/wing-hung-wong/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "",
+      "href": "https://www.sta.cuhk.edu.hk/peoples/nhchan/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Finance and Econometrics",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/finance-and-econometrics-risk-management-and-statistical-finance",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Oceanography",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/oceanography",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "anchor": "Inference for Stochastic Processes",
+      "href": "https://www.sta.cuhk.edu.hk/ptag/inference-for-stochasitc-processes-stochasitc-processes",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "",
+      "href": "https://sites.google.com/site/junhuiwang/Home",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "People",
+      "href": "https://sites.google.com/site/junhuiwang/people",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Publications",
+      "href": "https://sites.google.com/site/junhuiwang/publications",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "",
+      "href": "https://sites.google.com/site/junhuiwang#h.p_gAfuk79zhzlD",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "",
+      "href": "https://sites.google.com/site/junhuiwang#h.p_nPHIt_eWh1e1",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "University of Minnesota",
+      "href": "http://www.umn.edu/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Peking University",
+      "href": "http://www.pku.edu.cn/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "",
+      "href": "https://sites.google.com/site/junhuiwang#h.p_eni59gRwh1e2",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "",
+      "href": "https://sites.google.com/site/junhuiwang#h.at1xuflxx0by",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "",
+      "href": "https://sites.google.com/site/junhuiwang#h.fp9x4ifyy1h7",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "",
+      "href": "https://sites.google.com/site/junhuiwang#h.uiovhn99li3l",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "HK RGC Physical Sciences Panel (JRS)",
+      "href": "https://www.ugc.edu.hk/eng/rgc/about/membership/ppanel/jrs.html",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Journal of the American Statistical Association - T&M",
+      "href": "https://www.tandfonline.com/action/journalInformation?show=editorialBoard&journalCode=uasa20&cookieSet=1",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Journal of Computational and Graphical Statistics",
+      "href": "https://www.tandfonline.com/action/journalInformation?show=editorialBoard&journalCode=ucgs20",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Annals of Applied Statistics",
+      "href": "https://imstat.org/journals-and-publications/annals-of-applied-statistics/annals-of-applied-statistics-editorial-board/",
+      "kind": "publications",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Statistica Sinica",
+      "href": "http://www3.stat.sinica.edu.tw/statistica/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Statistics and Its Interface",
+      "href": "https://www.intlpress.com/site/pub/pages/journals/items/sii/_home/_main/index.php",
+      "kind": "publications",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Annals of Institute of Statistical Mathematics",
+      "href": "http://www.springer.com/statistics/journal/10463/PSE?detailsPage=editorialBoard",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/site/junhuiwang",
+      "anchor": "Cookie Policy",
+      "href": "https://www.google.com/policies/technologies/cookies/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://researchfit.local/schema/supervisor.schema.json",
+  "title": "SupervisorRecord",
+  "description": "One public-page-derived supervisor record. Every non-null factual field must be traceable to an entry in `sources`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "university", "department", "bucket", "name_en", "title",
+    "profile_url", "research_topics", "phd_recruitment", "sources", "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)+$",
+      "description": "Stable slug, e.g. cuhk-seem-jia-yanwei"
+    },
+    "university": { "enum": ["CUHK", "HKUST", "HKU", "PolyU"] },
+    "department": { "type": "string", "minLength": 2 },
+    "bucket": { "enum": ["data_science", "fintech"] },
+    "name_en": { "type": "string", "minLength": 3 },
+    "name_zh": { "type": ["string", "null"] },
+    "title": {
+      "type": "string",
+      "description": "As printed on the profile page, e.g. Professor / Associate Professor / Assistant Professor"
+    },
+    "profile_url": { "type": "string", "format": "uri" },
+    "lab_url": { "type": ["string", "null"], "format": "uri" },
+    "research_topics": {
+      "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 3 },
+      "description": "Phrased as the source page phrases it; do not paraphrase."
+    },
+    "methods": {
+      "type": "array", "items": { "type": "string" },
+      "description": "Normalised method tags for matching, e.g. deep RL, stochastic control, LLM, graph learning"
+    },
+    "representative_works": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "source"],
+        "properties": {
+          "title": { "type": "string", "minLength": 3 },
+          "venue": { "type": ["string", "null"] },
+          "year": { "type": ["integer", "null"], "minimum": 1990, "maximum": 2100 },
+          "doi": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"], "format": "uri" },
+          "source": { "enum": ["openalex", "profile_page", "google_scholar"] }
+        }
+      }
+    },
+    "phd_recruitment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["open", "closed", "unknown"] },
+        "evidence_url": { "type": ["string", "null"], "format": "uri" },
+        "quote": { "type": ["string", "null"] },
+        "note": {
+          "type": ["string", "null"],
+          "description": "Free text; must not upgrade 'unknown' into an implied vacancy."
+        }
+      },
+      "description": "Tri-state by policy. 'open' requires evidence_url + verbatim quote. Absence of information is 'unknown', never 'open'."
+    },
+    "fintech_relevance": { "type": ["string", "null"] },
+    "data_science_angle": { "type": ["string", "null"] },
+    "verification_agent": {
+      "enum": ["main", "subagent"],
+      "description": "Which agent fetched and confirmed this record's profile page."
+    },
+    "programme_window": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "label": { "type": "string" },
+        "opens": { "type": ["string", "null"], "format": "date" },
+        "closes": { "type": ["string", "null"], "format": "date" },
+        "source_url": { "type": "string", "format": "uri" }
+      },
+      "description": "Programme-level application window. Deliberately separate from phd_recruitment: the programme being open says nothing about this supervisor's capacity."
+    },
+    "sources": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "fetched_at", "kind"],
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "fetched_at": { "type": "string", "format": "date" },
+          "http_status": { "type": ["integer", "null"] },
+          "kind": { "enum": ["profile", "lab", "department_list", "publication_index", "recruitment"] },
+          "quote": {
+            "type": ["string", "null"],
+            "description": "Verbatim span from the fetched page; must substring-match the stored snapshot."
+          },
+          "snapshot_path": {
+            "type": ["string", "null"],
+            "description": "Local archived copy used to re-verify quotes offline."
+          }
+        }
+      }
+    },
+    "last_verified": { "type": "string", "format": "date" }
+  }
+}

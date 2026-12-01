@@ -1,0 +1,155 @@
+{
+  "id": "cuhk-cse-cheng-james",
+  "name_en": "CHENG, James",
+  "name_zh": null,
+  "university": "CUHK",
+  "department": "CSE",
+  "bucket": "data_science",
+  "folder": "profs_original/CUHK/CSE/cheng-james",
+  "built_at": "2026-12-01T17:15:33+08:00",
+  "policy": {
+    "follow_depth": 1,
+    "max_extra_pages": 3,
+    "follow_rules": "personal homepage (~ or sites.google.com), publications, recruitment/vacancies",
+    "never_fetch": "pdf/doc/zip, scholar.google, researchgate, linkedin, doi.org, mailto",
+    "note": "One URL = one snapshot. Quotes must substring-match main_text."
+  },
+  "snapshots": [
+    {
+      "n": 1,
+      "role": "profile",
+      "url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "final_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "status": 200,
+      "bytes": 8331,
+      "fetched_at": "2026-12-01T17:15:37+08:00",
+      "title": "James CHENG (CSE, CUHK, Hong Kong)",
+      "sha256": "c3f3770f00fed31fde48eef11b2983b888192f16c12cad723ab916eca80658d0",
+      "html": "01_profile.html",
+      "text": "01_profile.txt",
+      "main_text": "01_profile.main.txt",
+      "chars_full": 1516,
+      "chars_main": 1516,
+      "chrome_strip": "ok",
+      "links_found": 11
+    },
+    {
+      "n": 2,
+      "role": "cited",
+      "url": "https://www.cse.cuhk.edu.hk/~jcheng/vacancies.html",
+      "final_url": "https://www.cse.cuhk.edu.hk/~jcheng/vacancies.html",
+      "status": 200,
+      "bytes": 6003,
+      "fetched_at": "2026-12-01T17:15:40+08:00",
+      "title": "James CHENG (CSE, CUHK, Hong Kong)",
+      "sha256": "ef400d62ae4eae7f2894cb0d751f5c1201fe1caf5b2b3737832963a4cff57de9",
+      "html": "02_cited.html",
+      "text": "02_cited.txt",
+      "main_text": "02_cited.main.txt",
+      "chars_full": 3747,
+      "chars_main": 3747,
+      "chrome_strip": "ok",
+      "links_found": 15
+    },
+    {
+      "n": 3,
+      "role": "publications",
+      "url": "https://www.cse.cuhk.edu.hk/~jcheng/publications.html",
+      "final_url": "https://www.cse.cuhk.edu.hk/~jcheng/publications.html",
+      "status": 200,
+      "bytes": 2643,
+      "fetched_at": "2026-12-01T17:15:43+08:00",
+      "title": "James CHENG (CSE, CUHK, Hong Kong)",
+      "sha256": "f979a19ab122301e78baa95b266ccd2fe6b47be6e1d46594a0f68d9933280018",
+      "html": "03_publications.html",
+      "text": "03_publications.txt",
+      "main_text": "03_publications.main.txt",
+      "chars_full": 71,
+      "chars_main": 71,
+      "chrome_strip": "ok",
+      "links_found": 5
+    }
+  ],
+  "link_index": [
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "Projects",
+      "href": "https://www.cse.cuhk.edu.hk/~jcheng/projects.html",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "Publications",
+      "href": "https://www.cse.cuhk.edu.hk/~jcheng/publications.html",
+      "kind": "publications",
+      "inside_chrome": false,
+      "followed": true
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "Teaching",
+      "href": "https://www.cse.cuhk.edu.hk/~jcheng/teaching.html",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "Supervision",
+      "href": "https://www.cse.cuhk.edu.hk/~jcheng/advising.html",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "Vacancies",
+      "href": "https://www.cse.cuhk.edu.hk/~jcheng/vacancies.html",
+      "kind": "recruitment",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "Department of Computer Science and Engineering",
+      "href": "http://www.cse.cuhk.edu.hk/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "The Chinese University of Hong Kong (CUHK)",
+      "href": "http://www.cuhk.edu.hk/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "jcheng@cse.cuhk.edu.hk",
+      "href": "mailto:jcheng@cse.cuhk.edu.hk",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "anchor": "j.cheng@acm.org",
+      "href": "mailto:j.cheng@acm.org",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www.cse.cuhk.edu.hk/~jcheng/vacancies.html",
+      "anchor": "Home",
+      "href": "https://www.cse.cuhk.edu.hk/~jcheng/index.html",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    }
+  ]
+}

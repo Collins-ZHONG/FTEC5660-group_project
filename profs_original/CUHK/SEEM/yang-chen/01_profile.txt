@@ -1,0 +1,279 @@
+CUHK
+ENG. FACULTY
+CUSIS
+WebMail
+INTRANET
+STAFF-ONLY
+SITEMAP
+About Us
+The Department
+SEEM Mission Statement
+Accolades
+Students
+Faculty
+Advisory Committee
+Scope of Research and Education
+People
+Academic Staff
+Prof. AHN, Dohyun 安 濤 賢 教授
+Prof. CHEN, Nan 陳 南 教授
+Prof. CHENG, Hong 程 鴻 教授
+Prof. GAO, Xuefeng 高 雪 峰 教授
+Prof. HE, Xuedong 何 雪 冬 教授
+Dr. HO, Sin Cheung 何 倩 璋 博 士
+Prof. JIA, Yanwei 賈 顏 瑋 教授
+Prof. LAM, Wai 林 偉 教授
+Prof. LIANG, Bin 梁 斌 教授
+Prof. LI, Lingfei 李 凌 飛 教授
+Prof. LIU, Weiliang 劉 偉 亮 教 授
+Prof. LIU, Xunying 劉 循 英 教授
+Prof. LONG, Zhuoyu, Daniel 龍 卓 瑜 教授
+Prof. MENG, Mei Ling, Helen 蒙 美 玲 教授
+Dr. NG, Chi Kong 伍 志 剛 博 士
+Prof. SO, Man Cho, Anthony 蘇 文 藻 教授
+Prof. NGUYEN, Viet Anh 阮 越 英 教授
+Prof. WAI, Hoi To 韋 凱 滔 教授
+Prof. WANG, Liming 汪 黎 明 教 授
+Prof. WANG, Sibo 王 思 博 教授
+Prof. WONG, Kam Fai 黃 錦 輝 教授
+Prof. WU, Xixin 吳 錫 欣 教授
+Prof. XU, Huifu 徐 慧 福 教授
+Prof. YANG, Chen 楊 晨 教授
+Professional Staff
+Prof. CHAN, Chun Kwong 陳 俊 光 教授
+Honorary Appointments
+Prof. CAI, Xiaoqiang 蔡 小 強 教 授
+Prof. GONG, Xiting 龔 錫 挺 教 授
+Prof. LEE, Ho Man, Jimmy 李 浩 文 教 授
+Prof. HON, Hsiao Wuen 洪 小 文 教授
+Prof. LEUNG, May Yee, Janny 梁 美 兒 教授
+Prof. LUM, Yu Sun, Vincent 林 耀 燊 教 授
+Prof. LUO, Zhi Quan, Tom 羅 智 泉 教授
+Prof. WONG, Wing Shing 黃 永 成 教 授
+Prof. YAN Houmin 嚴 厚 民 教授
+Prof. YU, Xu, Jeffrey 于 旭 教授
+Prof. ZHOU, Xiang, Sean 周 翔 教 授
+Administrative Staff
+Technical Support Staff
+Programmes
+Undergraduate Programmes
+FINTECH Undergraduate Programme
+SEEM Undergraduate Programme
+Minor Programme in LSCM
+Postgraduate Programmes
+Research Postgraduate Programmes
+Message from the Head of Graduate Division
+Qualifications for Admission
+Graduate School’s English Language Proficiency Requirement
+General Information
+M.Phil.–Ph.D. Programme : Graduate Courses
+M.Phil. Stream
+Ph.D. Stream
+M.Phil.–Ph.D. Programme : Finanical Aid
+Postgraduate Programmes : Tuition Fees
+Relaxation of Employment Restriction for Non-local Students
+Taught Postgraduate Programmes
+M.Sc. Programme in SEEM
+M.Sc. Programme in E-Commerce and Logistics Technologies
+Student Life
+Internship Sharing
+Exchange Sharing
+Research
+Financial Engineering
+Information Systems
+Logistics and Supply Chain Management
+Operations Research
+Service Engineering and Management
+Project Demos
+ACT: Automatic Chinese Typo Detection System
+RoboAdvisor
+Smart City
+Video analytics for trolley tracking and management at Hong Kong International Airport
+Smart traffic lights system
+Laboratories
+E-Services Laboratory
+Financial Engineering Laboratory
+Human-Computer Communications Laboratory
+Information Systems Laboratory (Key Laboratory of High Confidence Software Technologies)
+News
+Recent News
+News Archive
+Seminar
+Scholarships
+Activities Gallery
+Careers
+Placement and Internship Programme
+Industry-type Final Year Projects
+Careers of Systems Engineers
+Listen to industry leaders…
+Testimonials
+Apply
+Job Vacancies
+Prof. YANG, Chen 楊 晨 教授
+Home
+»
+People
+»
+Academic Staff
+»
+Prof. YANG, Chen 楊 晨 教授
+Prof. YANG, Chen 楊 晨 教授
+Associate Professor
+BSc (Zhejiang University)
+PhD (National University of Singapore)
+Research Interests :
+* Financial Technology
+* Mathematical Finance
+* Market Frictions
+Office:
+Room 511A, William M.W. Mong Engineering Building
+Tel:
+(852) 3943-8322
+Email:
+cyang@se.cuhk.edu.hk
+=>
+Prof. Yang’s personal home page
+Biography
+Chen Yang received a B.Sc. degree in Mathematics and Applied Mathematics from Zhejiang University in 2008, and his Ph.D. degree in Financial Mathematics from National University of Singapore in 2017. Prior to joining the Chinese University of Hong Kong, he was a postdoctoral researcher at ETH Zurich from 2017 to 2019.
+Chen Yang’s research interests include portfolio selection and asset pricing with market frictions, financial technology, and mathematical finance. His papers have been published in or accepted by leading journals such as The Review of Financial Studies, Management Science, Mathematics of Operations Research, and Mathematical Finance.
+Selected Publications
+Min Dai, Yaoting Lei, Hong Liu and Chen Yang, “Optimal Tax-Timing with Transaction Costs”, Management Science, Accepted for Publication.
+Yizhou Cao, Min Dai, Steven Kou, Lewei Li and Chen Yang, “Designing Stablecoins”, Mathematical Finance, 35(1):263-294, 2025.
+Johannes Muhle-Karbe, Xiaofei Shi and Chen Yang, “An Equilibrium Model for the Cross-Section of Liquidity Premia”, Mathematics of Operations Research, 48(3):1423-1453, 2023.
+Min Dai, Steven Kou, Mete Soner and Chen Yang, “Leveraged ETFs with Market Closure and Frictions”, Management Science, 69(4):2517-2535, 2023.
+Min Dai, Steven Kou and Chen Yang, “A Stochastic Representation for Nonlocal Parabolic PDEs with Applications”, Mathematics of Operations Research, 47(3):1707-1730, 2022.
+Sebastian Herrmann, Johannes Muhle-Karbe, Dapeng Shang and Chen Yang, “Inventory Management for High-frequency Trading with Imperfect Competition”, SIAM Journal on Financial Mathematics, 11(1):1-26, 2020.
+Min Dai, Hong Liu, Chen Yang and Yifei Zhong, “Optimal Tax-timing with Asymmetric Long-term/short-term Capital Gains Tax”, The Review of Financial Studies, 28:2687-2721, 2015.
+Last Updated on September 5, 2025
+FinTech Programme Leaflet 26-27 (PDF)
+SEEM Programme Leaflet 26-27 (PDF)
+Prof. LIU Weiliang has received the 2026 INFORMS Service Science Best Cluster Paper Award
+November 18, 2026
+Prof. JIA Yanwei was awarded the 2026 INFORMS Early Career Award in Financial Engineering and FinTech
+November 18, 2026
+FinTech 新星挑戰賽 (List of Awardees 獲獎者名單)
+October 23, 2026
+The Chinese University of Hong Kong
+The Faculty of Engineering
+The Department of Systems Engineering and Engineering Management
+Department of Systems Engineering and Engineering Management
+Room 609, William M.W. Mong Engineering Building,
+The Chinese University of Hong Kong,
+Shatin, N.T., Hong Kong
+RECRUIT
+|
+STAFF-ONLY
+|
+STUDENT SOCIETY
+|
+INTRANET
+|
+WEBMAIL
+Contact Us
+Site Map
+Disclaimer
+Privacy
+Copyright 2026. All rights reserved.
+Department of Systems Engineering and Engineering Management
+. |
+The Chinese University of Hong Kong
+.
+About Us
+The Department
+SEEM Mission Statement
+Accolades
+Students
+Faculty
+Advisory Committee
+Scope of Research and Education
+People
+Academic Staff
+Prof. AHN, Dohyun 安 濤 賢 教授
+Prof. CHEN, Nan 陳 南 教授
+Prof. CHENG, Hong 程 鴻 教授
+Prof. GAO, Xuefeng 高 雪 峰 教授
+Prof. HE, Xuedong 何 雪 冬 教授
+Dr. HO, Sin Cheung 何 倩 璋 博 士
+Prof. JIA, Yanwei 賈 顏 瑋 教授
+Prof. LAM, Wai 林 偉 教授
+Prof. LIANG, Bin 梁 斌 教授
+Prof. LI, Lingfei 李 凌 飛 教授
+Prof. LIU, Weiliang 劉 偉 亮 教 授
+Prof. LIU, Xunying 劉 循 英 教授
+Prof. LONG, Zhuoyu, Daniel 龍 卓 瑜 教授
+Prof. MENG, Mei Ling, Helen 蒙 美 玲 教授
+Dr. NG, Chi Kong 伍 志 剛 博 士
+Prof. SO, Man Cho, Anthony 蘇 文 藻 教授
+Prof. NGUYEN, Viet Anh 阮 越 英 教授
+Prof. WAI, Hoi To 韋 凱 滔 教授
+Prof. WANG, Liming 汪 黎 明 教 授
+Prof. WANG, Sibo 王 思 博 教授
+Prof. WONG, Kam Fai 黃 錦 輝 教授
+Prof. WU, Xixin 吳 錫 欣 教授
+Prof. XU, Huifu 徐 慧 福 教授
+Prof. YANG, Chen 楊 晨 教授
+Professional Staff
+Prof. CHAN, Chun Kwong 陳 俊 光 教授
+Honorary Appointments
+Prof. CAI, Xiaoqiang 蔡 小 強 教 授
+Prof. GONG, Xiting 龔 錫 挺 教 授
+Prof. LEE, Ho Man, Jimmy 李 浩 文 教 授
+Prof. HON, Hsiao Wuen 洪 小 文 教授
+Prof. LEUNG, May Yee, Janny 梁 美 兒 教授
+Prof. LUM, Yu Sun, Vincent 林 耀 燊 教 授
+Prof. LUO, Zhi Quan, Tom 羅 智 泉 教授
+Prof. WONG, Wing Shing 黃 永 成 教 授
+Prof. YAN Houmin 嚴 厚 民 教授
+Prof. YU, Xu, Jeffrey 于 旭 教授
+Prof. ZHOU, Xiang, Sean 周 翔 教 授
+Administrative Staff
+Technical Support Staff
+Programmes
+Undergraduate Programmes
+FINTECH Undergraduate Programme
+SEEM Undergraduate Programme
+Minor Programme in LSCM
+Postgraduate Programmes
+Research Postgraduate Programmes
+Taught Postgraduate Programmes
+Student Life
+Internship Sharing
+Exchange Sharing
+Research
+Financial Engineering
+Information Systems
+Logistics and Supply Chain Management
+Operations Research
+Service Engineering and Management
+Project Demos
+ACT: Automatic Chinese Typo Detection System
+RoboAdvisor
+Smart City
+Video analytics for trolley tracking and management at Hong Kong International Airport
+Smart traffic lights system
+Laboratories
+E-Services Laboratory
+Financial Engineering Laboratory
+Human-Computer Communications Laboratory
+Information Systems Laboratory (Key Laboratory of High Confidence Software Technologies)
+News
+Recent News
+News Archive
+Seminar
+Scholarships
+Activities Gallery
+Careers
+Placement and Internship Programme
+Industry-type Final Year Projects
+Careers of Systems Engineers
+Listen to industry leaders…
+Testimonials
+Apply
+Job Vacancies
+CUHK
+ENG. FACULTY
+CUSIS
+WebMail
+INTRANET
+STAFF-ONLY
+SITEMAP

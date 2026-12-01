@@ -22,6 +22,7 @@ https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/
 Wong, Hoi Ying
 https://www.sta.cuhk.edu.hk/peoples/hywong/
 
-Hyperlinks are not lost to copy-and-paste: these files are rendered from
-archived HTML by researchfit/tools/to_team_format.py, each link written as
-[anchor](url). Rebuild: archive_profs.py fetch && to_team_format.py
+Hyperlinks are not lost to copy-and-paste: these files were rendered from
+archived copies of the pages above, each link captured as [anchor](url) and
+resolved to an absolute URL. Fetched 2026-12-01; re-check before relying on
+recruitment status.

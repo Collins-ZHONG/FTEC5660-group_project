@@ -1,0 +1,63 @@
+Stephen M.S. Lee (李文昇) - HKU Professor Profile
+
+Compiled on: 2026-12-01
+
+1. Profile and Current Position
+
+Name: Prof. LEE, Stephen M.S. (李文昇)
+Title: Professor
+Degrees listed on the HKU profile: BA, PhD (Cantab)
+Administrative/teaching role: Programme Director of BStat
+Department: Department of Statistics and Actuarial Science, The University of Hong Kong
+Office: Room 227, Run Run Shaw Building, HKU
+Telephone: (852) 3917-8323
+Email: smslee@hku.hk
+
+2. Research Interests
+
+The HKU faculty profile lists the following research interests:
+- Bootstrap Resampling Methods
+- Statistical Theory: Asymptotics and Applications
+
+3. Education
+
+The researcher biography hosted by HKU Research Computing lists the following University of Cambridge degrees:
+- 1989: B.A.
+- 1990: Diploma in Mathematical Statistics
+- 1994: Ph.D.
+
+4. Selected Early Publications
+
+The following five publications are listed under “5 recent publications” in the HKU Research Computing biography. The biography appears to be historical; this list is provided as an early publication record and is not a complete or current publication list.
+
+1. Hall, P., Lee, S.M.S. and Young, G.A. (2000). “Importance of interpolation when constructing double-bootstrap confidence intervals.” Journal of the Royal Statistical Society: Series B, 62, 479-491.
+2. Chan, K.Y.F. and Lee, S.M.S. (2001). “An exact iterated bootstrap algorithm for small-sample bias reduction.” Computational Statistics and Data Analysis, 36, 1-13.
+3. Chung, K.H. and Lee, S.M.S. (2001). “Optimal bootstrap sample size in construction of percentile confidence bounds.” Scandinavian Journal of Statistics, 28, 225-239.
+4. Lee, S.M.S. and Wong, I.O.L. (2002). “A hybrid approach based on saddlepoint and importance sampling methods for bootstrap tail probability estimation.” Statistics and Computing, 12, 209-217.
+5. Lee, S.M.S. and Young, G.A. (2003). “Prepivoting by weighted bootstrap iteration.” Biometrika, 90, 393-410.
+
+5. Historical Research Project
+
+Project title: A Study of m out of n Bootstrap Procedures for General M-estimation
+Project page: Research Projects Supported by HKU's High Performance Computing Facilities
+Duration: 3 years (the page does not give specific start and end dates)
+
+Summary: The project studied the theoretical properties and practical performance of the m out of n bootstrap for general M-estimation problems, along with possible statistical applications. The project page describes extensive Monte Carlo simulations to support its theoretical findings and methods, using the high-performance computing cluster as a computational platform. Reported results include studying the limiting distributions of M-estimators under general conditions and establishing weak consistency of the m out of n bootstrap for the relevant limit law. This is a historical project description and does not indicate that the project is currently active.
+
+6. Official and Academic Sources
+
+HKU Department of Statistics and Actuarial Science faculty profile:
+https://saasweb.hku.hk/staff/smslee
+
+HKU Research Computing researcher biography (education and early publications):
+https://hpc.hku.hk/wp-content/uploads/projects/project/slee.html
+
+Historical research project description:
+https://hpc.hku.hk/wp-content/uploads/projects/project/slee_project.html
+
+Google Scholar profile (Google restricted access during this lookup, so detailed metrics could not be verified):
+https://scholar.google.com/citations?user=zFfvtfAAAAAJ&hl=en
+
+7. Scope and Notes
+
+Current role, research interests, and contact information are taken from the HKU Department of Statistics and Actuarial Science faculty profile. Education, the five early publications, and the research project summary are taken from archived HKU Research Computing pages. The sources cover different periods, so current profile details and historical records are presented separately. Google Scholar returned a traffic restriction page during this lookup; citation counts, h-index, and a complete publication list have therefore not been included.

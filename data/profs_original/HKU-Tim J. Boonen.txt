@@ -1,0 +1,265 @@
+Tim J. Boonen
+Department of Statistics and Actuarial Science
+School of Computing and Data Science
+The University of Hong Kong
+[Contact](https://saasresearch.hku.hk/~tjboonen/#div_contact) [Publications](https://saasresearch.hku.hk/~tjboonen/#div_publications) [Editorial work](https://saasresearch.hku.hk/~tjboonen/#div_ed) [Award](https://saasresearch.hku.hk/~tjboonen/#div_award)
+Contact
+Photo Tim BoonenTim J,. Boonen
+Associate Professor of Actuarial Science (with tenure)
+[Department of Statistics and Actuarial Science](https://saasweb.hku.hk/)
+[School of Computing and Data Science](https://www.cds.hku.hk/)
+[Faculty of Science](https://www.scifac.hku.hk/)
+[The University of Hong Kong](https://www.hku.hk/)
+Room 225, Run Run Shaw Building
+Email: tjboonen at hku dot hk
+URL: [Departmental website](https://saasweb.hku.hk/staff/tjboonen/)
+Google Scholar: [My profile](https://scholar.google.nl/citations?user=XmpGL40AAAAJ&hl=en)
+ 
+
+Education
+Ph.D. at the Department of Econometrics and Operations Research (2014), Tilburg University. Advisors: Prof. dr. A.M.B. De Waegenaere and Prof. dr. H.W. Norde.
+MSc. Master of Philosophy in Business: Finance track (2010), Tilburg University (cum laude).
+MSc. Quantitative Finance and Actuarial Sciences (2009), Tilburg University (cum laude).
+BSc. Econometrics and Operational Research (2008), Tilburg University.
+ 
+
+Research interests
+Actuarial science, capital allocation, game theory, insurance economics, longevity risk modelling, optimal (re)insurance, and risk sharing.
+ 
+
+Publications
+Peer-reviewed Journal Articles
+T.J. Boonen and W. Jiang. Robust insurance design with preference uncertainty.
+Mathematics and Financial Economics, forthcoming. On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5263438)
+T.J. Boonen. Optimal insurance with insurer default risk and a continuum of policyholders.
+Annals of Actuarial Science, forthcoming.
+In special issue on on the interplay between finance and insurance: In memory of Anna Rita Bacinello (1957–2024).
+T.J. Boonen and Y. Lu. Competitive insurance pricing with heterogeneous risks.
+ASTIN Bulletin, forthcoming. On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6181782)
+X. Fan and T.J. Boonen. Machine learning algorithms for credit card fraud detection: Cost-sensitive and ensemble learning enhancements.
+Asia-Pacific Journal of Risk and Insurance, forthcoming. [Open Access Journal link](https://doi.org/10.1515/apjri-2025-0025)
+T.J. Boonen, X. Fan, and Z. Quan. Fairness-aware insurance pricing: A multi-objective optimization approach.
+Journal of Risk and Insurance, forthcoming. On [Open Access Journal link](https://doi.org/10.1111/jori.70078)
+T.J. Boonen and Y. Chen. Low-rank tensor autoregressive models for mortality modeling.
+Journal of the Royal Statistical Society: Series A, forthcoming. [Open Access Journal link](https://doi.org/10.1093/jrsssa/qnag048)  [Replication Package](https://github.com/Greatknee/Replication_TAR)
+T.J. Boonen and L. Zheng (2026). Moral hazard in insurance markets with distortion risk measures.
+ASTIN Bulletin 56 (3), 951-988. [Open Access Journal link](https://doi.org/10.1017/asb.2026.10108)
+T.J. Boonen and K.L. Chiu (2026). Peer-to-peer risk sharing schemes with heterogeneous risks and infinite-mean losses.
+North American Actuarial Journal 30 (3), 679-700. [Journal link](https://doi.org/10.1080/10920277.2026.2612751)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BC-2026-NAAJ.pdf)
+W. Wang, T.J. Boonen, W. Jiang, and Y. Zhang (2026). Optimal insurance design under distortion risk measures with variance constraint.
+European Journal of Operational Research 333 (1), 261-278. [Journal link](https://doi.org/10.1016/j.ejor.2026.01.002)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/WBJZ-2026-EJOR.pdf)
+T.J. Boonen and E.J.C. Dela Vega (2026). Optimal ratcheting of dividends with irreversible reinsurance.
+Insurance: Mathematics and Economics 128, 103243. [Journal link](https://doi.org/10.1016/j.insmatheco.2026.103243)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BdV-2026-IME.pdf)
+T.J.Boonen, W. Jiang, and Y. Zhang (2026). Optimal reinsurance design under the moment-based premium principle: a representative reinsurer perspective.
+SIAM Journal of Financial Mathematics 17 (1), 154-186. [Journal link](https://doi.org/10.1137/23M1625093)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BJZ-2026-SIFIN.pdf)
+T.J. Boonen, B. Koo, F. Mourdoukoutas, and A.A. Pantelous (2026). Competitive insurance pricing in a duopoly.
+European Journal of Operational Research 330 (3), 972-994. [Journal link](https://doi.org/10.1016/j.ejor.2025.08.026)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BKMP-2025-EJOR.pdf)
+T.J. Boonen and Y. Chi (2026). Asymmetric Nash insurance bargaining between risk-averse parties.
+ASTIN Bulletin 56 (1), 243-269. [Open Access Journal link](https://doi.org/10.1017/asb.2025.10073)
+T.J. Boonen and Y. Chen (2026). VAR model with sparse group LASSO for multi-population mortality forecasting.
+International Journal of Forecasting 42 (1), 259-280. [Open Access Journal link](https://doi.org/10.1016/j.ijforecast.2025.03.004)  [Replication Package](https://github.com/Greatknee/Replication_SWVAR)
+T.J. Boonen, Z. Chen, and W. Hu (2025). Optimal design of fixed and variable costs in Peer-to-Peer insurance with heterogeneous risk.
+ASTIN Bulletin 55 (3), 721-746. [Journal link](https://doi.org/10.1017/asb.2025.10065)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BCH-2025-ASTIN.pdf)
+In special issue on risk sharing.
+T.J. Boonen, W. Jiang, Y. Yong, and Y. Zhang (2025). Optimal insurance design in the presence of disaster financial assistance and subsidies.
+Scandinavian Actuarial Journal 2025 (8), 804-832. [Journal link](https://doi.org/10.1080/03461238.2025.2471334)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BJYZ-2025-SAJ-accepted.pdf)
+F. Mourdoukoutas, T.J. Boonen, A.A. Pantelous, and G. Taylor (2025). Competitive insurance pricing strategies for multiple lines of business: A game-theoretic approach.
+Scandinavian Actuarial Journal 2025 (8), 741-767. [Journal link](https://doi.org/10.1080/03461238.2025.2460159)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/MBPT-2025-SAJ-accepted.pdf)
+T.J. Boonen, Y. Chen, X. Han, and Q. Wang (2025). Optimal insurance design with Lambda-Value-at-Risk.
+European Journal of Operational Research 327 (1), 323-346. [Journal link](https://doi.org/10.1016/j.ejor.2025.04.038)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BCHW-2025-EJOR.pdf)
+T.J. Boonen, Y. Feng, and Z. Tong (2025). Cybersecurity investments and cyber insurance purchases in a non-cooperative game.
+ASTIN Bulletin 55 (2), 426-448. [Journal link](https://doi.org/10.1017/asb.2024.40)  [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BFT-2025-ASTIN.pdf)
+T.J. Boonen and W. Jiang (2025). Pareto-optimal insurance under robust distortion risk measures.
+European Journal of Operational Research 324 (2), 690-705. [Open Access Journal link](https://doi.org/10.1016/j.ejor.2025.03.020)
+T.J. Boonen and M. Koster (2025). Axiomatic risk sharing and capital allocation.
+Insurance: Mathematics and Economics 121, 133-143. [Open Access Journal link](https://doi.org/10.1016/j.insmatheco.2025.01.005)
+T.J. Boonen and W. Jiang (2025). Distributionally robust insurance with the Wasserstein distance.
+Insurance: Mathematics and Economics 120, 61-78. [Open Access Journal link](https://doi.org/10.1016/j.insmatheco.2024.11.003)
+S. Abdikerimova, T.J. Boonen, and R. Feng (2024). Multi-period peer-to-peer risk sharing.
+Journal of Risk and Insurance 91 (4), 943-982. [Journal link](https://doi.org/10.1111/jori.12460)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/ABF-2024-JRI.pdf)
+Recognized as top-10 most-cited paper published by the journal in 2024.
+Q. Ma and T.J. Boonen (2024). Longevity risk modeling with the consumer price index.
+North American Actuarial Journal 28 (3), 593-610. [Journal link](https://doi.org/10.1080/10920277.2023.2242910)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/MaBoonen2023NAAJ-postprint.pdf)
+P. Beissner, T.J. Boonen, and M. Ghossoub (2024). (No-)Betting Pareto optima under rank-dependent utility.
+Mathematics of Operations Research 49 (3), 1451-1471. [Journal link](https://doi.org/10.1287/moor.2022.0317)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BBG-2024-MOR.pdf)
+F. Mourdoukoutas, T.J. Boonen, B. Koo, and A.A. Pantelous (2024). Optimal premium pricing in a competitive stochastic insurance market with incomplete information: A Bayesian game-theoretic approach.
+Insurance: Mathematics and Economics 119, 32-47. [Journal link](https://doi.org/10.1016/j.insmatheco.2024.07.006)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/MBKP-2024-IME.pdf)
+K. Cupido, P. Jevtić, and T.J. Boonen (2024). Space, mortality and economic growth.
+Journal of Forecasting 43 (5), 1321-1337. [Open Access Journal link](https://doi.org/10.1002/for.3086)
+T.J. Boonen and W. Jiang (2024). Robust insurance design with distortion risk measures.
+European Journal of Operational Research 316 (2), 694-706. [Open Access Journal link](https://doi.org/10.1016/j.ejor.2024.02.002)
+A. Asher, T.J. Boonen, L. Chang, G. Khemka, and S. Roberts (2024). Heterogeneity in needs and purchases in Australian retirees.
+Accounting and Finance 64 (2), 2209-2247. [Open Access Journal link](https://doi.org/10.1111/acfi.13211)
+T.J. Boonen and W. Jiang (2024). Bowley insurance with expected utility maximization of the policyholders.
+North American Actuarial Journal 28 (2), 407-425. [Journal link](https://doi.org/10.1080/10920277.2023.2213295)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BJ-2023-NAAJ.pdf)
+T.J. Boonen, W.F. Chong, and M. Ghossoub (2024). Pareto-efficient risk sharing in centralized insurance markets with application to flood risk.
+Journal of Risk and Insurance 91 (2), 449-488. [Open Access Journal link](http://doi.org/10.1111/jori.12468)
+In special issue on climate change and natural disasters. Recognized as top-10 most-cited paper published by the journal in 2024.
+T.J. Boonen and X. Han (2024). Optimal insurance with mean-deviation measures.
+Insurance: Mathematics and Economics 118, 1-24. [Journal link](https://doi.org/10.1016/j.insmatheco.2024.05.005)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BH-2024-IME.pdf)
+M. Zhu, M. Ghossoub, and T.J. Boonen (2023). Equilibria and efficiency in a reinsurance market.
+Insurance: Mathematics and Economics 113, 24-49. [Journal link](https://doi.org/10.1016/j.insmatheco.2023.07.004)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Zhu_etal_2023_IME_postprint.pdf)
+C. Birghila, T.J. Boonen, and M. Ghossoub (2023). Optimal insurance under maxmin-expected-utility.
+Finance and Stochastics 27, 467-501. [Journal link](https://doi.org/10.1007/s00780-023-00497-y)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Optimal_Insurance_MMEU_postprint.pdf)
+T.J. Boonen and W. Jiang (2023). Pareto-optimal reinsurance with default risk and solvency regulation.
+Probability in the Engineering and Informational Sciences 37 (2), 518-545. [Open Access Journal link](https://doi.org/10.1017/S0269964822000079)
+In special issue on probability and stochastic modeling in actuarial science and related fields.
+T.J. Boonen and M. Ghossoub (2023). Bowley vs. Pareto optima in reinsurance contracting.
+European Journal of Operational Research 307 (1), 382-391. [Journal link](https://doi.org/10.1016/j.ejor.2022.08.003)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BG_BowleyOptima_EJOR.pdf)
+T.J. Boonen and F. Liu (2022). Insurance with heterogeneous preferences.
+Journal of Mathematical Economics 102, 102742. [Open Access Journal link](https://doi.org/10.1016/j.jmateco.2022.102742)
+T.J. Boonen and W. Jiang (2022). Bilateral risk sharing in a comonotone market with rank-dependent utilities.
+Insurance: Mathematics and Economics 107, 361-378. [Open Access Journal link](https://doi.org/10.1016/j.insmatheco.2022.09.006)
+T.J. Boonen and Y. Zhang (2022). Bowley reinsurance with asymmetric information: A first-best solution.
+Scandinavian Actuarial Journal 2022 (6), 532-551. [Journal link](https://doi.org/10.1080/03461238.2021.1998922)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen-Zhang-2021-SAJ.pdf)
+T.J. Boonen and W. Jiang (2022). A marginal indemnity function approach to optimal reinsurance under the Vajda condition.
+European Journal of Operational Research 303 (2), 928-944. [Open Access Journal link](https://doi.org/10.1016/j.ejor.2022.03.020)
+T.J. Boonen and W. Jiang (2022). Mean-variance insurance design with counterparty risk and incentive compatibility.
+ASTIN Bulletin 52 (2), 645-667. [Journal link](https://dx.doi.org/10.1017/asb.2021.36)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen_Jiang-2021-ASTIN.pdf)
+T.J. Boonen, K.S. Tan, and S.C. Zhuang (2021). Optimal reinsurance with multiple reinsurers: Competitive pricing and coalition stability.
+Insurance: Mathematics and Economics 101 (part B), 302-319. [Journal link](https://doi.org/10.1016/j.insmatheco.2021.08.005)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BTZ_2021_postprint.pdf)
+T.J. Boonen, F. Liu, and R. Wang (2021). Competitive equilibria in a comonotone market.
+Economic Theory 72 (4), 1217-1255. [Open Access Journal link](https://doi.org/10.1007/s00199-020-01319-4)
+T.J. Boonen and M. Ghossoub (2021). Optimal reinsurance with multiple reinsurers: Distortion risk measures, distortion premium principles, and heterogeneous beliefs.
+Insurance: Mathematics and Economics 101 (part A), 23-37. [Open Access Journal link](https://doi.org/10.1016/j.insmatheco.2020.06.008)
+In special issue on behavioral insurance: mathematics and economics.
+T.J, Boonen, K.C. Cheung, and Y. Zhang (2021). Bowley reinsurance with asymmetric information on the insurer’s risk preferences.
+Scandinavian Actuarial Journal 2021 (7), 623-644. [Journal link](https://doi.org/10.1080/03461238.2020.1867631)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BCZ_SAJ_WP.pdf)
+A.V. Asimit, T.J. Boonen, Y. Chi, and W.F. Chong (2021). Risk sharing with multiple indemnity environments.
+European Journal of Operational Research 295 (2), 587-603. [Open Access Journal link](https://doi.org/10.1016/j.ejor.2021.03.012)
+T.J. Boonen and Y. Zhang (2021). Optimal reinsurance design with distortion risk measures and asymmetric information.
+ASTIN Bulletin 51 (2), 607-629. [Journal link](https://doi.org/10.1017/asb.2021.8)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen_Zhang_2021.pdf)
+F. Mourdoukoutas, T.J. Boonen, B. Koo and A.A. Pantelous (2021). Pricing in a competitive stochastic insurance market.
+Insurance: Mathematics and Economics 97, 44-56. [Open Access Journal link](https://doi.org/10.1016/j.insmatheco.2021.01.003)
+T.J. Boonen (2020). τ–value for risk capital allocation problems.
+Operations Research Letters 48 (6), 752-757. [Open Access Journal link](https://doi.org/10.1016/j.orl.2020.09.003)
+M. Anthropelos and T.J. Boonen (2020). Nash equilibria in optimal reinsurance bargaining.
+Insurance: Mathematics and Economics 93, 196-205. [Open Access Journal link](https://doi.org/10.1016/j.insmatheco.2020.05.001)
+T.J. Boonen and M. Ghossoub (2020). Bilateral risk sharing with heterogeneous beliefs and exposure constraints.
+ASTIN Bulletin 50 (1), 293-323. [Open Access Journal link](https://doi.org/10.1017/asb.2019.39)
+Nominated for the 2019 SCOR/EGRIE Young Economist Best Paper Award.
+T.J. Boonen, A.M.B. De Waegenaere, and H. Norde (2020). A generalization of the Aumann-Shapley value for risk capital allocation problems.
+European Journal of Operational Research 282 (1), 277-287. [Journal link](https://doi.org/10.1016/j.ejor.2019.09.022)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BoonenDeWaegenaereNorde_2019_full_version_with_appendix.pdf)
+T.J. Boonen (2019). Equilibrium recoveries in insurance markets with limited liability.
+Journal of Mathematical Economics 85, 38-45. [Journal link](https://doi.org/10.1016/j.jmateco.2019.09.001)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Bankruptcy_rules_SSRN.pdf)
+T.J. Boonen (2019). Static and dynamic risk capital allocations with the Euler rule.
+Journal of Risk 22 (1), 1-15. [Journal link](https://doi.org/10.21314/JOR.2019.420)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen-2019-JoR.pdf)
+T.J. Boonen and M. Ghossoub (2019). On the existence of a representative reinsurer under heterogeneous beliefs.
+Insurance: Mathematics and Economics 88, 209-225. [Journal link](https://doi.org/10.1016/j.insmatheco.2019.07.008)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BG-2019-IME.pdf)
+M. Koster and T.J. Boonen (2019). Constrained stochastic cost allocation.
+Mathematical Social Sciences 101, 20-30. [Journal link](https://doi.org/10.1016/j.mathsocsci.2019.06.002)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/KosterBoonen_2019_MSS.pdf)
+T.J. Boonen, M. Guillén, and M. Santolino (2019). Forecasting compositional risk allocations.
+Insurance: Mathematics and Economics 84, 79-86. [Journal link](https://doi.org/10.1016/j.insmatheco.2018.10.002)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/20181008Compositional_dynamic_allocation.pdf)
+Dataset available on [Mendeley Data](http://dx.doi.org/10.17632/mgwnm968x6.1).
+A.V. Asimit and T.J. Boonen (2018). Insurance with multiple insurers: a game-theoretic approach.
+European Journal of Operational Research 267 (2), 778-790. [Journal link](https://doi.org/10.1016/j.ejor.2017.12.026)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Asimit_Boonen_EJOR_2017_final_revision_SSRN.pdf)
+T.J. Boonen, A.A. Pantelous, and R. Wu (2018). Non-cooperative dynamic games for general insurance markets.
+Insurance: Mathematics and Economics 78,, 123-135. [Journal link](https://doi.org/10.1016/j.insmatheco.2017.12.001)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BoonenPantelousWu_IME_2018.pdf)
+T.J. Boonen (2017). Solvency II Solvency Capital Requirement for life insurance companies based on expected shortfall.
+European Actuarial Journal 7 (2), 405-434. [Open Access Journal link](https://doi.org/10.1007/s13385-017-0160-4)
+T.J. Boonen and H. Li (2017). Modeling and forecasting mortality with economic growth: a multipopulation approach.
+Demography 54 (5), 1921-1946. [Journal link](https://doi.org/10.1007/s13524-017-0610-2)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BL_demography.pdf)
+S.C. Zhuang, T.J. Boonen, K.S. Tan, and Z.Q. Xu (2017). Optimal insurance in the presence of reinsurance.
+Scandinavian Actuarial Journal 2017 (6), 535-554. [Open Access Journal link](https://doi.org/10.1080/03461238.2016.1184710)
+T.J. Boonen (2017). Risk sharing with expected and dual utilities.
+ASTIN Bulletin 47 (2), 391-415. [Journal link](https://doi.org/10.1017/asb.2017.5)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen-2017.pdf)
+T.J. Boonen and A.M.B. De Waegenaere (2017). Intergenerational risk sharing within closing pension funds.
+Insurance: Mathematics and Economics 74, 20-30. [Journal link](https://doi.org/10.1016/j.insmatheco.2017.02.002)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/IGS_02FEB2017.pdf)
+T.J. Boonen (2017). Risk redistribution games with dual utilities.
+ASTIN Bulletin 47 (1), 303-329. [Journal link](https://doi.org/10.1017/asb.2016.34)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/JMP_TU-WP.pdf)
+T.J. Boonen, A.M.B. De Waegenaere, and H. Norde (2017). Redistribution of longevity risk: The effect of heterogeneous mortality beliefs.
+Insurance: Mathematics and Economics 72, 175-188. [Journal link](https://doi.org/10.1016/j.insmatheco.2016.11.004)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen_etal_2016_IME.pdf)
+T.J. Boonen, A. Tsanakas, and M.V. Wüthrich (2017). Capital allocation for portfolios with non-linear risk aggregation.
+Insurance: Mathematics and Economics 72, 95-106. [Journal link](https://doi.org/10.1016/j.insmatheco.2016.11.003)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BTW_WP.pdf)
+T.J. Boonen, K.S. Tan, and S.C. Zhuang (2016). The role of a representative reinsurer in optimal reinsurance.
+Insurance: Mathematics and Economics 70, 196-204. [Journal link](https://doi.org/10.1016/j.insmatheco.2016.06.001)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/representative%20reinsurer_postprint.pdf)
+T.J. Boonen (2016). Optimal reinsurance with heterogeneous reference probabilities.
+Risks 4 (3), 26. [Open Access Journal link](https://doi.org/10.3390/risks4030026)
+T.J. Boonen, K.S. Tan, and S.C. Zhuang (2016). Pricing in reinsurance bargaining with monetary utility functions.
+ASTIN Bulletin 46 (2), 507-530. [Journal link](https://doi.org/10.1017/asb.2016.8)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/BoonenTanZhuang-2016-ASTIN%20postprint.pdf)
+T.J. Boonen (2016). Nash equilibria in Over-The-Counter bargaining for insurance risk redistributions: the role of a regulator.
+European Journal of Operational Research 250 (3), 955-965. [Journal link](https://doi.org/10.1016/j.ejor.2015.09.062)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen2016-EJOR.pdf)
+T.J. Boonen (2015). Competitive equilibria with distortion risk measures.
+ASTIN Bulletin 45 (3), 703-728. [Journal link](https://doi.org/10.1017/asb.2015.11)   [Postprint PDF](https://saasresearch.hku.hk/~tjboonen/files/Boonen-2015-ASTIN.pdf)
+Book Chapter
+H. Assa and T.J. Boonen (2022). Risk sharing and stochastic premiums in the presence of systematic risk: The case study of UK COVID-19 economic losses.
+In Pandemics: Insurance and Social Protection (editors: C. Boado-Penas, J. Eisenberg, and S. Sahin), 95-126, Springer. [Open Access link](https://doi.org/10.1007/978-3-030-78334-1_6)
+Working Papers
+T.J. Boonen and K.L. Chiu (2025). Serial risk sharing.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5373316)
+T.J. Boonen, E.J.C. Dela Vega, and B. Zou (2025). Optimal dividend, reinsurance, and capital injection strategies for an insurer with two collaborating business lines.
+On [ArXiv](https://arxiv.org/abs/2508.08130)
+B. Ling, D. Linders, J. Dhaene, and T.J. Boonen (2025). A decomposition framework for managing hybrid liabilities.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5450731)
+T.J. Boonen, T.W. Ng, and T. Nguyen (2025). Contractibility, Peer-to-Peer insurance, and moral hazard.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5647630)
+T.J. Boonen and E.J.C. Dela Vega (2025). Optimal dividend, reinsurance and capital injection strategies for collaborating business lines: The case of excess-of-loss reinsurance.
+On [Arxiv](https://arxiv.org/abs/2511.11383)
+T.J. Boonen, W. Li, and Z. Quan (2025). Monopoly pricing of weather index insurance.
+On [Arxiv](https://arxiv.org/abs/2512.01623)
+T.J. Boonen and X. Meng (2025). Stable risk sharing with Value-at-Risk.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5853244)
+T.J. Boonen, X. Han, P. Liu, and J. Wang (2025). Pareto-optimal reinsurance under dependence uncertainty.
+On [Arxiv](https://arxiv.org/abs/2512.11430)
+T.J. Boonen and Z. Zhou (2025). Robust peer-to-peer risk sharing in continuous time.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5957416)
+T.J. Boonen and L. Zheng (2025). Monopolistic insurance pricing with moral hazard.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5986514)
+T.J. Boonen, K.T.H. Ng, T.W. Ng, and T. Nguyen (2026). Pareto and Bowley reinsurance games in peer-to-peer insurance.
+On [Arxiv](https://arxiv.org/abs/2602.14223)
+P. Beissner, T.J. Boonen, and M. Ghossoub (2026). Betting under common beliefs: The effect of probability weighting.
+On [Arxiv](https://arxiv.org/abs/2602.24194)
+T.J. Boonen, E.J.C. Dela Vega, and L.P.D.M. Garces (2026). Optimal dividend, reinsurance, and capital injection for collaborating business lines under model uncertainty.
+On [Arxiv](http://arxiv.org/abs/2603.25350)
+T.J. Boonen, A. Braun, M. Eling, and M. Freyschmidt (2026). Optimal government intervention for extreme risks.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4620306)
+T.J. Boonen and K.L. Chiu (2026). Serial capital allocation.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7125098)
+T.J. Boonen, W.F. Chong, K.T.H. Ng, and T.W. Ng (2026). Nash Peer-to-Peer insurance bargaining under price fairness and coalitional stability.
+On [Arxiv](https://arxiv.org/abs/2608.09859)
+T.J.Boonen and Z. Wang (2026). Competitive insurance pricing in a multi-period stochastic duopoly: Open-loop and Markov-perfect equilibria.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7313420)
+T.J. Boonen, Y. Wu, and L. Zheng (2026). Optimal insurance contract design with moral hazard, auditing, and distortion risk measures.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7318938)
+T.J. Boonen and M. Gao (2026). Predicting recovery in group long-term disability insurance with optimized explainable machine learning.
+On [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7352605)
+Other Publications
+T.J. Boonen (2025). Actuarial education in Hong Kong: Comparison with The Netherlands (in Dutch, “Actuarieel Onderwijs in Hong Kong: Een Vergelijking met Nederland).
+De Actuaris 33 (1), 46-47. [PDF](https://saasresearch.hku.hk/~tjboonen/files/DA-33-1-art-Boonen.pdf)
+T.J. Boonen, E.C.K. Cheung, P. Shi, and J.K. Woo (2023). Preface of the special issue on “Probability and stochastic modeling in actuarial science and related fields”.
+Probability in the Engineering and Informational Sciences 37 (2). [Journal link](https://doi.org/10.1017/S0269964823000116)
+T.J. Boonen and R. Mooijer (2021). Premium competition for non-life insurers (in Dutch, “Competitie in premiestelling voor schadeverzekeraars”).
+De Actuaris 29(2), 33-35. [PDF](https://saasresearch.hku.hk/~tjboonen/files/BoonenMooijer-Actuaris.pdf)
+This article was based on the MSc. thesis of R. Mooijer under my supervision.
+T.J. Boonen (2021, Jan/Feb). Modelling: Volatile allocations.
+The Actuary, 20-23. [Link to (Open Access) Journal issue](https://www.theactuary.com/2021/02/03/january-february-2021-digital-issue)
+T.J. Boonen (2020). A discussion of ’Optimal reinsurance designs based on risk measures: A review’.
+Statistical Theory and Related Fields 4 (1), 14-15 (invited discussion paper). [Open Access Journal link](https://doi.org/10.1080/24754269.2020.1765128)
+T.J. Boonen (2020). Reinsurance: Why and how? (in Dutch, “Herverzekeren: Waarom en hoe?”).
+De Actuaris 27 (5), 16-17. [PDF](https://saasresearch.hku.hk/~tjboonen/files/45487-DA-27-5-art.Boonen.pdf)
+T.J. Boonen (2017). Expected Shortfall for regulation of insurers: Is it relevant? (in Dutch, “Expected Shortfall voor toezicht op verzekeraars: Is het relevant?”).
+Netspar Design Paper 80. [Link to PDF](https://www.netspar.nl//assets/uploads/Netspar-Design-Paper-80-WEB.pdf)
+T.J. Boonen (2016, Feb). Over-The-Counter trades in longevity risk.
+AENORM, 63-66.
+T.J. Boonen and A.M.B. De Waegenaere (2015). Effects of accounting standards on corporate pension funds; from IAS 19 to IAS 19R (in Dutch, “Boekhoudkundige regelgeving voor bedrijfspensioenfondsen; van IAS 19 naar IAS 19R”).
+Netspar NEA Paper 59. [Link to PDF](https://www.netspar.nl//assets/uploads/NEA_59_WEB.pdf).
+A.M.B. De Waegenaere, B. Melenberg, and T.J. Boonen (2012). Linking pension age and pension rights to life expectancy (in Dutch, “Het koppelen van pensioenleeftijd en pensioenaanspraken aan de levensverwachting”).
+Netspar Design Paper 12. [Link to PDF](https://www.netspar.nl//assets/uploads/NDP_12_WEB.pdf).
+Popular Article
+An interview with Tim Boonen. Expanding Horizons; the digital newsletter of the Society of Actuaries.
+November 2022. [Link](https://www.soa.org/sections/education-research/educ-research-newsletter/2022/november/eh-2022-11-interview/).
+ 
+
+Editorial Work
+I am a Co-Editor of:
+[European Actuarial Journal](https://www.springer.com/journal/13385) (since 2020)
+I am an Editorial Board member of:
+[ASTIN Bulletin, Journal of the International Actuarial Association](https://www.cambridge.org/core/journals/astin-bulletin-journal-of-the-iaa) (since 2023)
+[Probability in the Engineering and Informational Sciences](https://www.cambridge.org/core/journals/probability-in-the-engineering-and-informational-sciences) (since 2023)
+[Annals of Actuarial Science](https://www.cambridge.org/core/journals/annals-of-actuarial-science) (since 2024)
+[Asia-Pacific Journal of Risk and Insurance](https://www.degruyterbrill.com/journal/key/apjri/html?srsltid=AfmBOorUgWmED-eScYWmhiVqzYEL2J4nOOOCweiC3dli60lUaZLK-6q9) (since 2025)
+ 
+
+Awards
+2022 SOA Actuarial Science Early Career Award (US$5,000).
+2025 Best Reviewer Award for the Asia-Pacific Journal of Risk and Insurance (US$300).

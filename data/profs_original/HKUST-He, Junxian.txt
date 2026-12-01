@@ -1,0 +1,47 @@
+Junxian HE (何俊賢)
+The Hong Kong University of Science and Technology (HKUST), Hong Kong
+Checked on: 2026-12-02 (Asia/Hong_Kong)
+Record type: source-linked factual extract; research-interest excerpts retain source wording. Not a full-page archive.
+
+Profile
+Position: Assistant Professor
+Department: Department of Computer Science and Engineering
+Education: PhD in Language and Information Technologies, Carnegie Mellon University, 2022
+Email: junxianh@cse.ust.hk
+Identity/appointment sources: S1; additional cross-checks below.
+
+Research interests (verbatim source excerpts; whitespace normalized)
+[S1] Natural language processing
+[S2] long-horizon reasoning and planning of large language models
+
+Selected bibliographic examples
+This is a small verified sample, not a complete or necessarily latest publication list. No paper abstract is reproduced.
+
+1. CodeI/O: Condensing Reasoning Patterns via Code Input-Output Prediction
+Authors: Junlong Li; Daya Guo; Dejian Yang; Runxin Xu; Yu Wu; Junxian He
+Venue/date: ICML 2025, as listed on the author page and arXiv comments
+[Publication or author-list link](https://arxiv.org/abs/2502.07316)
+Evidence: S3; S4
+
+2. FELM: Benchmarking Factuality Evaluation of Large Language Models
+Authors: Shiqi Chen; Yiran Zhao; Jinghan Zhang; I-Chun Chern; Siyang Gao; Pengfei Liu; Junxian He
+Venue/date: NeurIPS 2023, Datasets and Benchmarks track
+[Publication or author-list link](https://arxiv.org/abs/2310.00741)
+Evidence: S3; S5
+
+Recruitment
+Status: confirmed_closed
+Status checked on: 2026-12-02 (Asia/Hong_Kong)
+Supporting statement [S2]: "I am not taking new students or visitors at this moment."
+Applies to: new students and visitors. End date: not stated.
+
+Sources (absolute links; consulted on the date above)
+[S1] [Department profile: identity, title and degree](https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh)
+[S2] [Author-maintained homepage: research and explicit recruitment statement](https://jxhe.github.io/)
+[S3] [Author-maintained selected publications: venue information](https://jxhe.github.io/publications/)
+[S4] [Author preprint: title, authors and ICML comment](https://arxiv.org/abs/2502.07316)
+[S5] [Author preprint: title, authors and NeurIPS acceptance comment](https://arxiv.org/abs/2310.00741)
+[S6] [Current department directory: email and appointment](https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview)
+
+Verification notes and limitations
+The current author homepage explicitly pauses new students and visitors. Older search results or archived recruiting statements must not override this observation. No end date is given; recheck before contacting. A current group-member list is not evidence that new places are open. The CodeI/O spelling follows the actual arXiv title rather than the CodeIO spelling on the personal bibliography.

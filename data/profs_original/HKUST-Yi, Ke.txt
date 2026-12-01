@@ -1,0 +1,37 @@
+Ke YI (易珂)
+The Hong Kong University of Science and Technology (HKUST), Hong Kong
+Checked on: 2026-12-02 (Asia/Hong_Kong)
+Record type: source-linked factual extract; research-interest excerpts retain source wording. Not a full-page archive.
+
+Profile
+Position: Professor
+Department: Department of Computer Science and Engineering
+Education: PhD in Computer Science, Duke University
+Email: yike@cse.ust.hk
+Identity/appointment sources: S1; additional cross-checks below.
+
+Research interests (verbatim source excerpts; whitespace normalized)
+[S1] Database theory and algorithms; Data security and privacy; Parallel and distributed algorithms; Sampling; Data streams
+
+Selected bibliographic examples
+This is a small verified sample, not a complete or necessarily latest publication list. No paper abstract is reproduced.
+
+1. Approximate Query Processing under Updates
+Authors: Binyang Dai; Ke Yi
+Venue/date: ACM SIGMOD International Conference on Management of Data, June 2026
+[Publication or author-list link](https://dl.acm.org/doi/10.1145/3769760)
+Evidence: S3
+
+Recruitment
+Status: unknown
+Status checked on: 2026-12-02 (Asia/Hong_Kong)
+No explicit, current opening or closure was verified in the consulted readable sources. This is not evidence that the professor is not recruiting. Degree-specific eligibility, funding, RA availability and intake must be checked separately.
+
+Sources (absolute links; consulted on the date above)
+[S1] [Department profile: identity, title, degree and research](https://cse.hkust.edu.hk/admin/people/faculty/profile/yike)
+[S2] [University-hosted personal page: research and system projects](https://cse.hkust.edu.hk/~yike/)
+[S3] [Author-maintained publication list: selected entry](https://cse.hkust.edu.hk/~yike/research.htm)
+[S4] [Current department directory: email and appointment](https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview)
+
+Verification notes and limitations
+The author page lists systems including DPSQL, SparkSQL+, SecYan and CROWN/Cquirrel. These are research prototypes, not current funded vacancies. Paper title, authors and venue were checked on the author page; the linked ACM endpoint returned HTTP 403, so publisher full text was not checked.

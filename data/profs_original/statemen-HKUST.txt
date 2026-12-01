@@ -1,0 +1,131 @@
+HKUST — 10 supervisors / faculty research profiles
+Checked on: 2026-12-02 (Asia/Hong_Kong)
+Scope: Hong Kong-campus Mathematics and Computer Science and Engineering; mathematical finance, statistics/ML, stochastic optimization, databases and language agents.
+
+Format: one professor per HKUST-<Name>.txt; absolute Markdown links retained.
+Important format distinction: these are source-linked factual extracts, not full-page archives. Research-interest excerpts now retain exact source wording (whitespace normalized); the former editorial summaries were removed after audit. Bibliographic fields are factual metadata and verification notes are collector commentary, not professor statements. Each record includes source IDs and limitations.
+Only institution-hosted pages, author-maintained pages and primary publication records are used as evidence. Search snippets and third-party recruitment compilations are not treated as verified openings.
+
+Recruitment observed in this batch:
+- confirmed_closed: He, Junxian (author homepage says no new students or visitors at this moment).
+- unknown: the other nine records; no verified current vacancy statement was established. Unknown does not mean closed.
+- confirmed_open: none established in this batch.
+Recheck all recruitment statements before use; access date is not the page's own update date or a guarantee of availability.
+
+Source index
+
+Li-Xin WU / Lixin Wu
+File: HKUST-Wu, Lixin.txt
+[S1] Department profile: identity, title, degree, email and research areas
+https://www.math.hkust.edu.hk/people/faculty/profile/malwu/
+[S2] Financial mathematics programme: finance-specific research areas
+https://mafm.hkust.edu.hk/node/77
+[S3] Coauthor-institution publication record: historical paper metadata
+https://research.polyu.edu.hk/en/publications/pricing-jump-risk-with-utility-indifference/
+
+Can YANG
+File: HKUST-Yang, Can.txt
+[S1] Department profile: identity, title, degree, contact and research areas
+https://www.math.hkust.edu.hk/people/faculty/profile/macyang/
+[S2] University research portal: affiliation and publication list
+https://researchportal.hkust.edu.hk/en/persons/can-yang/
+
+Yuan YAO
+File: HKUST-Yao, Yuan.txt
+[S1] Department profile: identity, title, degree, email and research areas
+https://www.math.hkust.edu.hk/people/faculty/profile/yuany/
+[S2] Author-maintained research bibliography linked from the personal site
+https://yao-lab.github.io/research.html
+[S3] Journal record: paper title, complete author list, venue and year
+https://jmlr.org/papers/v26/23-1160.html
+
+Jiheng ZHANG
+File: HKUST-Zhang, Jiheng.txt
+[S1] Department profile: identity, title, degree, email and research areas
+https://www.math.hkust.edu.hk/people/faculty/profile/jiheng/
+[S2] Another HKUST coauthor profile: independent author/venue listing
+https://facultyprofiles.hkust.edu.hk/profiles.php?profile=wei-you-weiyou
+
+James Tin-Yau KWOK / James Kwok
+File: HKUST-Kwok, James Tin-Yau.txt
+[S1] Department profile: identity, title, degree and research areas
+https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+[S2] University-hosted personal page: research and contact
+https://cse.hkust.edu.hk/~jamesk/
+[S3] Author-maintained publication list: selected bibliographic entry
+https://cse.hkust.edu.hk/~jamesk/publication.html
+[S4] Current department directory: role and email
+https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview
+
+Lei CHEN
+File: HKUST-Chen, Lei.txt
+[S1] Department profile: identity, title and degree
+https://cse.hkust.edu.hk/admin/people/faculty/profile/leichen
+[S2] University-hosted personal page: research, contact and selected paper
+https://cse.hkust.edu.hk/~leichen/
+[S3] Current department directory: appointment and email
+https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview
+
+Yangqiu SONG
+File: HKUST-Song, Yangqiu.txt
+[S1] Department profile: identity and appointment
+https://cse.hkust.edu.hk/admin/people/faculty/profile/yqsong
+[S2] University-hosted personal page: education, research and contact
+https://cse.hkust.edu.hk/~yqsong/
+[S3] HKUST Center for Artificial Intelligence for Law: research and selected publication
+https://cail.hkust.edu.hk/yangqiu-song.html
+[S4] Current department directory: appointment and email
+https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview
+
+Ke YI
+File: HKUST-Yi, Ke.txt
+[S1] Department profile: identity, title, degree and research
+https://cse.hkust.edu.hk/admin/people/faculty/profile/yike
+[S2] University-hosted personal page: research and system projects
+https://cse.hkust.edu.hk/~yike/
+[S3] Author-maintained publication list: selected entry
+https://cse.hkust.edu.hk/~yike/research.htm
+[S4] Current department directory: email and appointment
+https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview
+
+Raymond Chi-Wing WONG
+File: HKUST-Wong, Raymond Chi-Wing.txt
+[S1] Department profile: identity and appointment
+https://cse.hkust.edu.hk/admin/people/faculty/profile/raywong
+[S2] University-hosted personal page: biography, research and publications
+https://cse.hkust.edu.hk/~raywong/
+[S3] Author-hosted paper: title page, affiliation and bibliographic facts
+https://cse.hkust.edu.hk/~raywong/paper/sigmod25-autoTest-DataCleaning.pdf
+[S4] Current department directory: email and appointment
+https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview
+
+Junxian HE
+File: HKUST-He, Junxian.txt
+[S1] Department profile: identity, title and degree
+https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh
+[S2] Author-maintained homepage: research and explicit recruitment statement
+https://jxhe.github.io/
+[S3] Author-maintained selected publications: venue information
+https://jxhe.github.io/publications/
+[S4] Author preprint: title, authors and ICML comment
+https://arxiv.org/abs/2502.07316
+[S5] Author preprint: title, authors and NeurIPS acceptance comment
+https://arxiv.org/abs/2310.00741
+[S6] Current department directory: email and appointment
+https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview
+
+Quality notes
+- Excluded potentially misattributed entries in automatically aggregated bibliographies (notably circuit/wireless-power papers under Mathematics Yuan Yao). No name-only match was used to establish identity.
+- Jiheng Zhang: corrected the selected paper to final issue year 2026, Operations Research 74(2), 879-897, DOI 10.1287/opre.2025.1779, using the successfully fetched institutional record.
+- Direct HTTP audit: 36 distinct cited URLs tested; 33 returned HTTP 200, 3 DOI/publisher URLs returned HTTP 403 (10.1080/14697680701881771, 10.1145/3725396, 10.1145/3769760). All three have readable author/institution alternatives. The Can Yang, Jiheng Zhang and Yangqiu Song individual institutional publication records now load successfully; earlier tool redirect/cache failures were not proof of broken URLs. No publisher full-text verification is implied.
+- Conflicting office numbers are omitted; education and appointment do not imply admission eligibility.
+- Selected papers are examples, not ranked by citation impact or guaranteed to be the most recent. No citation counts, admission probabilities, stipend figures, deadlines or funding availability were inferred.
+- This addition does not change the existing CUHK/HKU records and does not introduce crawler code, JSON corpora or schemas into the repository.
+
+Audit additions
+Can Yang selected paper DOI: 10.1038/s41467-026-77500-5
+https://researchportal.hkust.edu.hk/en/publications/43ba2c44-b3f3-4f39-abee-37a20e00e469
+Jiheng Zhang final-issue record
+https://repository.hkust.edu.hk/ir/Record/1783.1-167863
+Yangqiu Song selected-paper record
+https://repository.hkust.edu.hk/ir/Record/1783.1-171993

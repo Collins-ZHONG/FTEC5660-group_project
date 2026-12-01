@@ -1,0 +1,37 @@
+Li-Xin WU / Lixin Wu (吳立昕)
+The Hong Kong University of Science and Technology (HKUST), Hong Kong
+Checked on: 2026-12-02 (Asia/Hong_Kong)
+Record type: source-linked factual extract; research-interest excerpts retain source wording. Not a full-page archive.
+
+Profile
+Position: Professor
+Department: Department of Mathematics
+Education: PhD, University of California, Los Angeles
+Email: malwu@ust.hk
+Identity/appointment sources: S1; additional cross-checks below.
+
+Research interests (verbatim source excerpts; whitespace normalized)
+[S1] Numerical analysis; computational fluid dynamics; finance mathematics
+[S2] Fixed-Income and Credit Derivatives Modeling
+
+Selected bibliographic examples
+This is a small verified sample, not a complete or necessarily latest publication list. No paper abstract is reproduced.
+
+1. Pricing jump risk with utility indifference
+Authors: Lixin Wu; Min Dai
+Venue/date: Quantitative Finance, 9(2), 177-186, March 2009
+[Publication or author-list link](https://doi.org/10.1080/14697680701881771)
+Evidence: S3
+
+Recruitment
+Status: unknown
+Status checked on: 2026-12-02 (Asia/Hong_Kong)
+No explicit, current opening or closure was verified in the consulted readable sources. This is not evidence that the professor is not recruiting. Degree-specific eligibility, funding, RA availability and intake must be checked separately.
+
+Sources (absolute links; consulted on the date above)
+[S1] [Department profile: identity, title, degree, email and research areas](https://www.math.hkust.edu.hk/people/faculty/profile/malwu/)
+[S2] [Financial mathematics programme: finance-specific research areas](https://mafm.hkust.edu.hk/node/77)
+[S3] [Coauthor-institution publication record: historical paper metadata](https://research.polyu.edu.hk/en/publications/pricing-jump-risk-with-utility-indifference/)
+
+Verification notes and limitations
+The paper is a historical example, not evidence of the current research agenda or a current opening. The department also lists an associate-director role for the MSc in Financial Mathematics. The linked personal homepage did not yield readable content through the research tool, so no additional biography or papers were filled in.

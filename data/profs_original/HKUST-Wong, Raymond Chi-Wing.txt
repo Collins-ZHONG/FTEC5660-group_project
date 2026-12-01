@@ -1,0 +1,37 @@
+Raymond Chi-Wing WONG (黃智榮)
+The Hong Kong University of Science and Technology (HKUST), Hong Kong
+Checked on: 2026-12-02 (Asia/Hong_Kong)
+Record type: source-linked factual extract; research-interest excerpts retain source wording. Not a full-page archive.
+
+Profile
+Position: Professor; Associate Head of Department (Education)
+Department: Department of Computer Science and Engineering
+Education: PhD in Computer Science and Engineering, The Chinese University of Hong Kong, 2008
+Email: raywong@cse.ust.hk
+Identity/appointment sources: S1; additional cross-checks below.
+
+Research interests (verbatim source excerpts; whitespace normalized)
+[S1] Big data; Data mining; Database systems
+
+Selected bibliographic examples
+This is a small verified sample, not a complete or necessarily latest publication list. No paper abstract is reproduced.
+
+1. Auto-Test: Learning Semantic-Domain Constraints for Unsupervised Error Detection in Tables
+Authors: Qixu Chen; Yeye He; Raymond Chi-Wing Wong; Weiwei Cui; Song Ge; Haidong Zhang; Dongmei Zhang; Surajit Chaudhuri
+Venue/date: Proceedings of the ACM on Management of Data, 3(3), article 133, June 2025
+[Publication or author-list link](https://doi.org/10.1145/3725396)
+Evidence: S2; S3
+
+Recruitment
+Status: unknown
+Status checked on: 2026-12-02 (Asia/Hong_Kong)
+No explicit, current opening or closure was verified in the consulted readable sources. This is not evidence that the professor is not recruiting. Degree-specific eligibility, funding, RA availability and intake must be checked separately.
+
+Sources (absolute links; consulted on the date above)
+[S1] [Department profile: identity and appointment](https://cse.hkust.edu.hk/admin/people/faculty/profile/raywong)
+[S2] [University-hosted personal page: biography, research and publications](https://cse.hkust.edu.hk/~raywong/)
+[S3] [Author-hosted paper: title page, affiliation and bibliographic facts](https://cse.hkust.edu.hk/~raywong/paper/sigmod25-autoTest-DataCleaning.pdf)
+[S4] [Current department directory: email and appointment](https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview)
+
+Verification notes and limitations
+The paper title page explicitly identifies Raymond Chi-Wing Wong with HKUST, resolving authorship beyond a name-only search. Only bibliographic facts are included; the full paper is not reproduced.

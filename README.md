@@ -15,10 +15,11 @@ ResearchFit — 证据可追溯的导师匹配（FTEC5660 Agentic AI for Busines
 data/profs_original/
 ├── HKU-*.txt        (7 位)
 ├── CUHK-*.txt       (10 位)
+├── HKUST-*.txt      (10 位)
 └── statemen-*.txt   # 每位教授的来源 URL
 ```
 
-`.txt` 是从网页归档渲染出来的，不是手抄：正文照录，链接保留为 `[anchor](url)` 并已补成绝对地址。所以页面上那些「复制粘贴会丢」的超链接都还在。
+CUHK 等网页归档文本保留页面正文及 `[anchor](url)` 绝对链接。HKUST 批次为来源核验后的事实摘录，并非完整网页归档；研究方向保留来源原文，论文为书目信息，另含采集者的核验说明。每批的来源与例外见对应 `statemen-<UNIV>.txt`。不要将核验说明当成导师研究内容，也不要将采集日期当成网页更新日期。
 
 ## 约定
 

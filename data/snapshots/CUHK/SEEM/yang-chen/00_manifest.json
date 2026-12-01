@@ -1,12 +1,12 @@
 {
-  "id": "cuhk-seem-gao-xuefeng",
-  "name_en": "Prof. GAO, Xuefeng",
-  "name_zh": "高雪峰",
+  "id": "cuhk-seem-yang-chen",
+  "name_en": "Prof. YANG, Chen",
+  "name_zh": "楊晨",
   "university": "CUHK",
   "department": "SEEM",
   "bucket": "fintech",
-  "folder": "profs_original/CUHK/SEEM/gao-xuefeng",
-  "built_at": "2026-12-01T17:15:53+08:00",
+  "folder": "data/snapshots/CUHK/SEEM/yang-chen",
+  "built_at": "2026-12-01T17:16:02+08:00",
   "policy": {
     "follow_depth": 1,
     "max_extra_pages": 3,
@@ -18,43 +18,43 @@
     {
       "n": 1,
       "role": "profile",
-      "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
-      "final_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
+      "final_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "status": 200,
-      "bytes": 113057,
-      "fetched_at": "2026-12-01T17:15:54+08:00",
-      "title": "Prof. GAO, Xuefeng 高 雪 峰 教授 - Department of Systems Engineering and Engineering Management, CUHK",
-      "sha256": "34f02ce43d38da8deb4775d80632716a281e4a48687859057e2c126f5f2c02b3",
+      "bytes": 112622,
+      "fetched_at": "2026-12-01T17:16:04+08:00",
+      "title": "Prof. YANG, Chen 楊 晨 教授 - Department of Systems Engineering and Engineering Management, CUHK",
+      "sha256": "7334084899e6cf12fdd09e3b1a378921fefc6d9239397df8630314bf827b7550",
       "html": "01_profile.html",
       "text": "01_profile.txt",
       "main_text": "01_profile.main.txt",
-      "chars_full": 8604,
-      "chars_main": 2472,
+      "chars_full": 8374,
+      "chars_main": 2246,
       "chrome_strip": "ok",
-      "links_found": 246
+      "links_found": 245
     },
     {
       "n": 2,
       "role": "homepage",
-      "url": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "final_url": "https://www1.se.cuhk.edu.hk/~xfgao/",
+      "url": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "final_url": "https://www1.se.cuhk.edu.hk/~cyang/",
       "status": 200,
-      "bytes": 24904,
-      "fetched_at": "2026-12-01T17:16:00+08:00",
-      "title": "",
-      "sha256": "c23b79b4d304e623961987c28fd29e5278b41f8d8ea12f6b8ec410c02baec570",
+      "bytes": 57020,
+      "fetched_at": "2026-12-01T17:16:09+08:00",
+      "title": "Homepage of YANG Chen @ SEEM, CUHK",
+      "sha256": "a58557c3b0f38af63074cb125b2361f657f0bbbd16b6c21719e507dfbcf17931",
       "html": "02_homepage.html",
       "text": "02_homepage.txt",
       "main_text": "02_homepage.main.txt",
-      "chars_full": 9945,
-      "chars_main": 9945,
+      "chars_full": 22098,
+      "chars_main": 22098,
       "chrome_strip": "ok",
-      "links_found": 97
+      "links_found": 52
     }
   ],
   "link_index": [
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "CUHK",
       "href": "https://www.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -62,7 +62,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "ENG. FACULTY",
       "href": "https://www.erg.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -70,7 +70,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "CUSIS",
       "href": "https://portal.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -78,7 +78,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "WebMail",
       "href": "http://webmail.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -86,7 +86,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "INTRANET",
       "href": "https://www.se.cuhk.edu.hk/intranet",
       "kind": "cuhk_other",
@@ -94,7 +94,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "STAFF-ONLY",
       "href": "https://www-ssl.se.cuhk.edu.hk/seem-staffonly/index.php/Main_Page",
       "kind": "cuhk_other",
@@ -102,7 +102,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "SITEMAP",
       "href": "https://www.se.cuhk.edu.hk/sitemap/",
       "kind": "cuhk_other",
@@ -110,7 +110,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "https://www.youtube.com/channel/UCPVHb7-moMENQVMjORw5tZw",
       "kind": "external",
@@ -118,7 +118,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "mailto:dept%5BNO%20SPAM%5D@se.cuhk.edu.hk",
       "kind": "external",
@@ -126,7 +126,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -134,7 +134,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "About Us",
       "href": "https://www.se.cuhk.edu.hk/about-us/",
       "kind": "cuhk_other",
@@ -142,7 +142,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "The Department",
       "href": "https://www.se.cuhk.edu.hk/about-us/welcome/",
       "kind": "cuhk_other",
@@ -150,7 +150,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "SEEM Mission Statement",
       "href": "https://www.se.cuhk.edu.hk/about-us/mission/",
       "kind": "cuhk_other",
@@ -158,7 +158,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Accolades",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/",
       "kind": "cuhk_other",
@@ -166,7 +166,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Students",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/students/",
       "kind": "cuhk_other",
@@ -174,7 +174,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Faculty",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/faculty/",
       "kind": "cuhk_other",
@@ -182,7 +182,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Advisory Committee",
       "href": "https://www.se.cuhk.edu.hk/about-us/advisory-committee/",
       "kind": "cuhk_other",
@@ -190,7 +190,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Scope of Research and Education",
       "href": "https://www.se.cuhk.edu.hk/about-us/scope-of-research-and-education/",
       "kind": "cuhk_other",
@@ -198,7 +198,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "People",
       "href": "https://www.se.cuhk.edu.hk/people/",
       "kind": "cuhk_other",
@@ -206,7 +206,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Academic Staff",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/",
       "kind": "cuhk_other",
@@ -214,7 +214,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. AHN, Dohyun 安 濤 賢 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-ahn-dohyun/",
       "kind": "cuhk_other",
@@ -222,7 +222,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. CHEN, Nan 陳 南 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-chen-nan/",
       "kind": "cuhk_other",
@@ -230,7 +230,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. CHENG, Hong 程 鴻 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/",
       "kind": "cuhk_other",
@@ -238,7 +238,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. GAO, Xuefeng 高 雪 峰 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
       "kind": "cuhk_other",
@@ -246,7 +246,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. HE, Xuedong 何 雪 冬 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-he-xuedong/",
       "kind": "cuhk_other",
@@ -254,7 +254,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Dr. HO, Sin Cheung 何 倩 璋 博 士",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/dr-ho-sin-cheung/",
       "kind": "cuhk_other",
@@ -262,7 +262,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. JIA, Yanwei 賈 顏 瑋 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
       "kind": "cuhk_other",
@@ -270,7 +270,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LAM, Wai 林 偉 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "kind": "cuhk_other",
@@ -278,7 +278,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LIANG, Bin 梁 斌 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liang-bin/",
       "kind": "cuhk_other",
@@ -286,7 +286,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LI, Lingfei 李 凌 飛 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "kind": "cuhk_other",
@@ -294,7 +294,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LIU, Weiliang 劉 偉 亮 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liu-weiliang/",
       "kind": "cuhk_other",
@@ -302,7 +302,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LIU, Xunying 劉 循 英 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liu-xunying/",
       "kind": "cuhk_other",
@@ -310,7 +310,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LONG, Zhuoyu, Daniel 龍 卓 瑜 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-long-zhuoyu-daniel/",
       "kind": "cuhk_other",
@@ -318,7 +318,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. MENG, Mei Ling, Helen 蒙 美 玲 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-meng-mei-ling-helen/",
       "kind": "cuhk_other",
@@ -326,7 +326,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Dr. NG, Chi Kong 伍 志 剛 博 士",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/dr-ng-chi-kong/",
       "kind": "cuhk_other",
@@ -334,7 +334,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. SO, Man Cho, Anthony 蘇 文 藻 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-so-man-cho-anthony/",
       "kind": "cuhk_other",
@@ -342,7 +342,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. NGUYEN, Viet Anh 阮 越 英 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-viet-anh-nguyen/",
       "kind": "cuhk_other",
@@ -350,7 +350,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. WAI, Hoi To 韋 凱 滔 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wai-hoi-to/",
       "kind": "cuhk_other",
@@ -358,7 +358,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. WANG, Liming 汪 黎 明 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wang-liming/",
       "kind": "cuhk_other",
@@ -366,7 +366,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. WANG, Sibo 王 思 博 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wang-sibo/",
       "kind": "cuhk_other",
@@ -374,7 +374,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. WONG, Kam Fai 黃 錦 輝 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wong-kam-fai/",
       "kind": "cuhk_other",
@@ -382,7 +382,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. WU, Xixin 吳 錫 欣 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wu-xixin/",
       "kind": "cuhk_other",
@@ -390,7 +390,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. XU, Huifu 徐 慧 福 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-xu-huifu/",
       "kind": "cuhk_other",
@@ -398,7 +398,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. YANG, Chen 楊 晨 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "kind": "cuhk_other",
@@ -406,7 +406,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Professional Staff",
       "href": "https://www.se.cuhk.edu.hk/people/professional-staff/",
       "kind": "cuhk_other",
@@ -414,7 +414,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. CHAN, Chun Kwong 陳 俊 光 教授",
       "href": "https://www.se.cuhk.edu.hk/people/professional-staff/prof-chan-chun-kwong/",
       "kind": "cuhk_other",
@@ -422,7 +422,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Honorary Appointments",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/",
       "kind": "cuhk_other",
@@ -430,7 +430,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. CAI, Xiaoqiang 蔡 小 強 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-cai-xiaoqiang/",
       "kind": "cuhk_other",
@@ -438,7 +438,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. GONG, Xiting 龔 錫 挺 教 授",
       "href": "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
       "kind": "cuhk_other",
@@ -446,7 +446,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LEE, Ho Man, Jimmy 李 浩 文 教 授",
       "href": "http://www.cse.cuhk.edu.hk/~jlee/",
       "kind": "homepage",
@@ -454,7 +454,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. HON, Hsiao Wuen 洪 小 文 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-hon-hsiao-wuen/",
       "kind": "cuhk_other",
@@ -462,7 +462,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LEUNG, May Yee, Janny 梁 美 兒 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-leung-may-yee-janny/",
       "kind": "cuhk_other",
@@ -470,7 +470,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LUM, Yu Sun, Vincent 林 耀 燊 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-lum-yu-sun-vincent/",
       "kind": "cuhk_other",
@@ -478,7 +478,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. LUO, Zhi Quan, Tom 羅 智 泉 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-luo-zhi-quan-tom/",
       "kind": "cuhk_other",
@@ -486,7 +486,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. WONG, Wing Shing 黃 永 成 教 授",
       "href": "http://www.ie.cuhk.edu.hk/people/wing.shtml",
       "kind": "cuhk_other",
@@ -494,7 +494,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. YAN Houmin 嚴 厚 民 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-yan-houmin/",
       "kind": "cuhk_other",
@@ -502,7 +502,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. YU, Xu, Jeffrey 于 旭 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/",
       "kind": "cuhk_other",
@@ -510,7 +510,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Prof. ZHOU, Xiang, Sean 周 翔 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/zhou-xiang-sean/",
       "kind": "cuhk_other",
@@ -518,7 +518,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Administrative Staff",
       "href": "https://www.se.cuhk.edu.hk/people/administrative-staff/",
       "kind": "cuhk_other",
@@ -526,7 +526,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Technical Support Staff",
       "href": "https://www.se.cuhk.edu.hk/people/technical-support-staff/",
       "kind": "cuhk_other",
@@ -534,7 +534,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/",
       "kind": "cuhk_other",
@@ -542,7 +542,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Undergraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/",
       "kind": "cuhk_other",
@@ -550,7 +550,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "FINTECH Undergraduate Programme",
       "href": "https://fintech.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -558,7 +558,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "SEEM Undergraduate Programme",
       "href": "https://seem.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -566,7 +566,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Minor Programme in LSCM",
       "href": "https://seem.se.cuhk.edu.hk/programme/minor-in-lscm/",
       "kind": "cuhk_other",
@@ -574,7 +574,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -582,7 +582,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Research Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -590,7 +590,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Message from the Head of Graduate Division",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/message-from-the-head-of-graduate-division/",
       "kind": "cuhk_other",
@@ -598,7 +598,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Qualifications for Admission",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission/",
       "kind": "cuhk_other",
@@ -606,7 +606,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Graduate School’s English Language Proficiency Requirement",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission/graduate-schools-english-language-proficiency-requirement/",
       "kind": "cuhk_other",
@@ -614,7 +614,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "General Information",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/general-information/",
       "kind": "cuhk_other",
@@ -622,7 +622,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "M.Phil.–Ph.D. Programme : Graduate Courses",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-ph-d-programme-graduate-courses/",
       "kind": "cuhk_other",
@@ -630,7 +630,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "M.Phil. Stream",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-stream/",
       "kind": "cuhk_other",
@@ -638,7 +638,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Ph.D. Stream",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/ph-d-stream/",
       "kind": "cuhk_other",
@@ -646,7 +646,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "M.Phil.–Ph.D. Programme : Finanical Aid",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-ph-d-programme-finanical-aid/",
       "kind": "cuhk_other",
@@ -654,7 +654,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Postgraduate Programmes : Tuition Fees",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/postgraduate-programmes-tuition-fees/",
       "kind": "cuhk_other",
@@ -662,7 +662,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Relaxation of Employment Restriction for Non-local Students",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/relaxation-of-employment-restriction-for-non-local-students/",
       "kind": "cuhk_other",
@@ -670,7 +670,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Taught Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/taught-postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -678,7 +678,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "M.Sc. Programme in SEEM",
       "href": "https://msc-seem.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -686,7 +686,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "M.Sc. Programme in E-Commerce and Logistics Technologies",
       "href": "http://www.logitsco.cuhk.edu.hk/msc-ecommerce/index.htm",
       "kind": "cuhk_other",
@@ -694,7 +694,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Student Life",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/",
       "kind": "cuhk_other",
@@ -702,7 +702,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Internship Sharing",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/internship-sharing/",
       "kind": "cuhk_other",
@@ -710,7 +710,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Exchange Sharing",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/exchange-sharing/",
       "kind": "cuhk_other",
@@ -718,7 +718,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Research",
       "href": "https://www.se.cuhk.edu.hk/research/",
       "kind": "cuhk_other",
@@ -726,7 +726,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Financial Engineering",
       "href": "https://www.se.cuhk.edu.hk/research/financial-engineering/",
       "kind": "cuhk_other",
@@ -734,7 +734,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Information Systems",
       "href": "https://www.se.cuhk.edu.hk/research/information-systems/",
       "kind": "cuhk_other",
@@ -742,7 +742,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Logistics and Supply Chain Management",
       "href": "https://www.se.cuhk.edu.hk/research/logistics-and-supply-chain-management/",
       "kind": "cuhk_other",
@@ -750,7 +750,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Operations Research",
       "href": "https://www.se.cuhk.edu.hk/research/operations-research/",
       "kind": "cuhk_other",
@@ -758,7 +758,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Service Engineering and Management",
       "href": "https://www.se.cuhk.edu.hk/research/service-engineering-and-management/",
       "kind": "cuhk_other",
@@ -766,7 +766,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Project Demos",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/",
       "kind": "cuhk_other",
@@ -774,7 +774,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "ACT: Automatic Chinese Typo Detection System",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/act-automatic-chinese-typo-detection-system/",
       "kind": "cuhk_other",
@@ -782,7 +782,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "RoboAdvisor",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/roboadvisor/",
       "kind": "cuhk_other",
@@ -790,7 +790,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Smart City",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/smart-city/",
       "kind": "cuhk_other",
@@ -798,7 +798,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Video analytics for trolley tracking and management at Hong Kong International Airport",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/video-analytics-for-trolley-tracking-and-management-at-hong-kong-international-airport/",
       "kind": "cuhk_other",
@@ -806,7 +806,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Smart traffic lights system",
       "href": "http://www.cpr.cuhk.edu.hk/cutv/detail/1049?lang=en",
       "kind": "cuhk_other",
@@ -814,7 +814,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Laboratories",
       "href": "https://www.se.cuhk.edu.hk/laboratories/",
       "kind": "cuhk_other",
@@ -822,7 +822,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "E-Services Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/e-services-laboratory/",
       "kind": "cuhk_other",
@@ -830,7 +830,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Financial Engineering Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/financial-engineering-laboratory/",
       "kind": "cuhk_other",
@@ -838,7 +838,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Human-Computer Communications Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/human-computer-communications-laboratory/",
       "kind": "cuhk_other",
@@ -846,7 +846,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Information Systems Laboratory (Key Laboratory of High Confidence Software Technologies)",
       "href": "https://www.se.cuhk.edu.hk/laboratories/information-systems-laboratory-key-laboratory-of-high-confidence-software-technologies/",
       "kind": "cuhk_other",
@@ -854,7 +854,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "News",
       "href": "https://www.se.cuhk.edu.hk/news-events/",
       "kind": "cuhk_other",
@@ -862,7 +862,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Recent News",
       "href": "https://www.se.cuhk.edu.hk/news-events/recent-news/",
       "kind": "cuhk_other",
@@ -870,7 +870,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "News Archive",
       "href": "https://www.se.cuhk.edu.hk/news-events/news-archive/",
       "kind": "cuhk_other",
@@ -878,7 +878,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Seminar",
       "href": "http://seminar.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -886,7 +886,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Scholarships",
       "href": "https://www.se.cuhk.edu.hk/news-events/scholarships/",
       "kind": "cuhk_other",
@@ -894,7 +894,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Activities Gallery",
       "href": "http://gallery.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -902,7 +902,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Careers",
       "href": "https://www.se.cuhk.edu.hk/careers/",
       "kind": "cuhk_other",
@@ -910,7 +910,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Placement and Internship Programme",
       "href": "https://www.se.cuhk.edu.hk/careers/placement-and-internship-programme/",
       "kind": "cuhk_other",
@@ -918,7 +918,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Industry-type Final Year Projects",
       "href": "https://www.se.cuhk.edu.hk/careers/industry-type-final-year-projects/",
       "kind": "cuhk_other",
@@ -926,7 +926,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Careers of Systems Engineers",
       "href": "https://www.se.cuhk.edu.hk/careers/careers-of-systems-engineers/",
       "kind": "cuhk_other",
@@ -934,7 +934,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Listen to industry leaders…",
       "href": "https://www.se.cuhk.edu.hk/careers/listen-to-industry-leaders/",
       "kind": "cuhk_other",
@@ -942,7 +942,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Testimonials",
       "href": "https://www.se.cuhk.edu.hk/careers/testimonials/",
       "kind": "cuhk_other",
@@ -950,7 +950,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Apply",
       "href": "https://www.se.cuhk.edu.hk/looking-for-a-study-programme/",
       "kind": "cuhk_other",
@@ -958,7 +958,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Job Vacancies",
       "href": "https://www.se.cuhk.edu.hk/news-events/job-opportunities/",
       "kind": "recruitment",
@@ -966,31 +966,23 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
-      "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2019/06/xfgao.png",
+      "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2019/08/cyang.png",
       "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
-      "anchor": "Prof. Gao’s Personal home page",
-      "href": "http://www1.se.cuhk.edu.hk/~xfgao/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
+      "anchor": "Prof. Yang’s personal home page",
+      "href": "http://www1.se.cuhk.edu.hk/~cyang/",
       "kind": "homepage",
       "inside_chrome": false,
       "followed": true
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
-      "anchor": "M.Sc. Programme in E-Commerce and Logistics Technologies",
-      "href": "https://msc-eclt.se.cuhk.edu.hk",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2026/10/26-SEEM-FinTech-Leaflet_final.pdf",
       "kind": "cuhk_other",
@@ -998,7 +990,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2026/10/26-SEEM-Leaflet_final.pdf",
       "kind": "cuhk_other",
@@ -1006,7 +998,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/prof-liu-weiliang-has-received-the-2026-informs-service-science-best-cluster-paper-award/",
       "kind": "cuhk_other",
@@ -1014,7 +1006,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
       "kind": "cuhk_other",
@@ -1022,7 +1014,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/fintech-competition-2026/",
       "kind": "cuhk_other",
@@ -1030,7 +1022,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "The Chinese University of Hong Kong",
       "href": "https://www.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -1038,7 +1030,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "The Faculty of Engineering",
       "href": "https://www.erg.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -1046,7 +1038,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "STUDENT SOCIETY",
       "href": "http://www.se.cuhk.edu.hk/~seemsoc",
       "kind": "homepage",
@@ -1054,7 +1046,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "INTRANET",
       "href": "http://www.se.cuhk.edu.hk/intranet",
       "kind": "cuhk_other",
@@ -1062,7 +1054,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "WEBMAIL",
       "href": "http://webmail.se.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -1070,7 +1062,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Contact Us",
       "href": "https://www.se.cuhk.edu.hk/contact",
       "kind": "cuhk_other",
@@ -1078,7 +1070,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Site Map",
       "href": "https://www.se.cuhk.edu.hk/sitemap",
       "kind": "cuhk_other",
@@ -1086,7 +1078,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Disclaimer",
       "href": "https://www.se.cuhk.edu.hk/disclaimer",
       "kind": "cuhk_other",
@@ -1094,7 +1086,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Privacy",
       "href": "https://www.se.cuhk.edu.hk/privacy",
       "kind": "cuhk_other",
@@ -1102,7 +1094,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "Department of Systems Engineering and Engineering Management",
       "href": "https://www.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -1110,562 +1102,426 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "anchor": "",
-      "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/#top",
+      "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/#top",
       "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Yufei Zhang",
-      "href": "https://yufei-zhang.github.io/",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Home",
+      "href": "https://www1.se.cuhk.edu.hk/~cyang/#home",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Teaching",
+      "href": "https://www1.se.cuhk.edu.hk/~cyang/#teaching",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Research",
+      "href": "https://www1.se.cuhk.edu.hk/~cyang/#research",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Service",
+      "href": "https://www1.se.cuhk.edu.hk/~cyang/#service",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Department of Systems Engineering and Engineering Management",
+      "href": "http://www.se.cuhk.edu.hk",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Faculty of Engineering",
+      "href": "https://www.erg.cuhk.edu.hk/erg/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "[Blackboard@CUHK]",
+      "href": "https://blackboard.cuhk.edu.hk",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/abstract=7090218",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://www1.se.cuhk.edu.hk/~xfgao/LQ",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Ningyuan Chen",
-      "href": "http://individual.utoronto.ca/ningyuanchen/",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5347630",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://www1.se.cuhk.edu.hk/~xfgao/CTJMDP2026",
-      "kind": "cuhk_other",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "arXiv",
+      "href": "https://arxiv.org/abs/2507.08302",
+      "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://www1.se.cuhk.edu.hk/~xfgao/BanditAR",
-      "kind": "cuhk_other",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Student Best Paper Award",
+      "href": "https://www.informs.org/Recognizing-Excellence/Community-Prizes/Section-on-Finance/Student-Best-Paper-Award",
+      "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Xunyu Zhou",
-      "href": "http://www.columbia.edu/~xz2574/",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5305617",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5263455",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "arXiv",
+      "href": "https://arxiv.org/abs/2505.16106",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Min Dai",
+      "href": "https://sites.google.com/view/mindai/home",
       "kind": "homepage",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://arxiv.org/pdf/2509.08731",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Linfeng Li",
+      "href": "https://sg.linkedin.com/in/linfeng-li-263843184",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Xuedong He",
-      "href": "https://sites.google.com/site/xuedonghepage/home",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://arxiv.org/abs/2509.22088",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5262988",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Yi Xiong",
-      "href": "https://sites.google.com/view/yixiong",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://arxiv.org/pdf/2405.17463",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4801468",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Sean Zhou",
-      "href": "https://www.bschool.cuhk.edu.hk/staff/zhou-sean-xiang/",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://www1.se.cuhk.edu.hk/~xfgao/STGZ",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://arxiv.org/pdf/2406.05358",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "arXiv",
+      "href": "https://arxiv.org/abs/2404.13291",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Lingfei Li",
-      "href": "https://sites.google.com/view/lingfeili/home",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://onlinelibrary.wiley.com/doi/10.1111/mafi.70027",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4801520",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://link.springer.com/article/10.1007/s00780-026-00589-5",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4671774",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://jmlr.org/papers/v26/24-1521.html",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5652190",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Lingjiong Zhu",
-      "href": "https://sites.google.com/view/lingjiongzhu",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://www.jmlr.org/papers/v26/24-0902.html",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4500965",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://www1.se.cuhk.edu.hk/~xfgao/Probability_flow_ODE_GZ",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://openreview.net/pdf?id=VD4PFpecG2",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "arXiv",
+      "href": "https://arxiv.org/abs/2307.02178",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://pubsonline.informs.org/doi/full/10.1287/moor.2022.0283",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://doi.org/10.1137/24M163164X",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4952040",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://doi.org/10.1287/mnsc.2023.03118",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3856569",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://doi.org/10.1111/mafi.12445",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3738500",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "arXiv",
+      "href": "https://arxiv.org/abs/2011.13625",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://pubsonline.informs.org/doi/abs/10.1287/moor.2022.1307",
       "kind": "publications",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://epubs.siam.org/doi/10.1137/23M1584101",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3856573",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Junfei Huang",
-      "href": "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://pubsonline.informs.org/doi/full/10.1287/moor.2021.0161",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2022.4407",
       "kind": "publications",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Jiheng Zhang",
-      "href": "https://ieda.ust.hk/eng/faculty-staff.php?catid=5&sid=15&id=16",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Gârleanu and Pedersen (2013)",
+      "href": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.12080",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://pubsonline.informs.org/doi/full/10.1287/opre.2022.2416",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3541591",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://pubsonline.informs.org/doi/abs/10.1287/moor.2020.1061",
       "kind": "publications",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Link",
-      "href": "https://proceedings.mlr.press/v202/xu23d/xu23d.pdf",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3232037",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://www.tandfonline.com/doi/full/10.1080/14697688.2023.2186257",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "arXiv",
+      "href": "http://arxiv.org/abs/1808.05169",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://onlinelibrary.wiley.com/doi/full/10.1111/poms.13778",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://epubs.siam.org/doi/abs/10.1137/18M1207776",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Published version",
-      "href": "https://proceedings.mlr.press/v151/chen22g/chen22g.pdf",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1786012",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Zuoquan Xu",
-      "href": "https://www.polyu.edu.hk/ama/profile/xu/",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Article",
+      "href": "https://academic.oup.com/rfs/article/28/9/2687/1581078",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://epubs.siam.org/doi/10.1137/21M1429424",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Digital Finance",
+      "href": "https://www.springer.com/journal/42521",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Mert Gurbuzbalaban",
-      "href": "http://mert-g.org",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Quantitative Finance Conference 2026",
+      "href": "https://quantitative-finance-conference-2026.pages.dev",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "https://arxiv.org/abs/1809.04618",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Workshop on Stochastic Control, Financial Technology, and Machine Learning",
+      "href": "https://events.polyu.edu.hk/scftml/home",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://pubsonline.informs.org/doi/10.1287/opre.2021.2162",
-      "kind": "publications",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "The 2nd ETH-HK-Imperial Joint Workshop on Quantitative Finance",
+      "href": "https://events.polyu.edu.hk/2ndjwqf/home",
+      "kind": "recruitment",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://www.sciencedirect.com/science/article/pii/S0165188921002220",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "MS54 Recent Advances in Quantitative Finance and FinTech",
+      "href": "https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=84092",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Published version",
-      "href": "https://proceedings.neurips.cc/paper/2021/file/240ac9371ec2671ae99847c3ae2e6384-Paper.pdf",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "First INFORMS Conference on Financial Engineering and FinTech",
+      "href": "https://events.polyu.edu.hk/icfe/home",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "https://www.jmlr.org/papers/volume22/21-0307/21-0307.pdf",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "Recent Advances on Quantitative Finance",
+      "href": "https://www.polyu.edu.hk/ama/news-and-events/events/2023/8/recent-advances-on-quantitative-finance/",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "https://arxiv.org/abs/1812.07725",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "MS5 Investment and Asset Pricing under Market Frictions",
+      "href": "https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=70910",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "https://arxiv.org/abs/1806.05849",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://www.tandfonline.com/doi/full/10.1080/14697688.2020.1741670",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Duan Li",
-      "href": "http://www.se.cuhk.edu.hk/people/dli.html",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://www.sciencedirect.com/science/article/pii/S016518891830191X",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "https://arxiv.org/abs/1710.01452",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://www.tandfonline.com/doi/abs/10.1080/14697688.2017.1403151",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "http://arxiv.org/abs/1607.06624",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://link.springer.com/article/10.1007/s11134-018-9570-5",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "http://arxiv.org/abs/1512.02155",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://www.sciencedirect.com/science/article/pii/S0304414917303071",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "https://www1.se.cuhk.edu.hk/~xfgao/LDP",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://projecteuclid.org/euclid.bj/1522051228",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Shijie Deng",
-      "href": "http://www2.isye.gatech.edu/people/faculty/Shijie_Deng/",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "https://www.cambridge.org/core/journals/probability-in-the-engineering-and-informational-sciences/article/div-classtitlehydrodynamic-limit-of-order-book-dynamicsdiv/92B6A9FEC3792B2DF8DADDF26BD9E748",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://www.cambridge.org/core/journals/probability-in-the-engineering-and-informational-sciences/article/hydrodynamic-limit-of-orderbook-dynamics/92B6A9FEC3792B2DF8DADDF26BD9E748",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "PDF",
-      "href": "https://www1.se.cuhk.edu.hk/~xfgao/lobSupplement",
-      "kind": "cuhk_other",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Jim Dai",
-      "href": "http://people.orie.cornell.edu/jdai/",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Ton Dieker",
-      "href": "http://www2.isye.gatech.edu/~adieker3/",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "The Hong Kong - Singapore Joint Seminar Series in Financial Mathematics/Engineering",
+      "href": "https://sites.google.com/view/hksgfinmatheng/home",
       "kind": "homepage",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "http://arxiv.org/abs/1306.5346",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://link.springer.com/article/10.1007/s11134-014-9394-x",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "http://arxiv.org/abs/1107.2871",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://projecteuclid.org/euclid.aoap/1403812366",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "http://arxiv.org/abs/1107.2873",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "published version",
-      "href": "https://projecteuclid.org/euclid.aoap/1371834029",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Mark Squillante",
-      "href": "http://researcher.watson.ibm.com/researcher/view.php?person=us-mss",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Download",
-      "href": "http://dl.acm.org/citation.cfm?id=2518027",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Stochasic Systems",
-      "href": "https://pubsonline.informs.org/page/stsy/editorial-statement",
-      "kind": "publications",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "http://www1.se.cuhk.edu.hk/~xfgao/",
-      "anchor": "Operations Research Letters",
-      "href": "https://www.sciencedirect.com/journal/operations-research-letters",
-      "kind": "external",
+      "from": "http://www1.se.cuhk.edu.hk/~cyang/",
+      "anchor": "CUHK Distinguished Lectures in Quantitative Finance",
+      "href": "https://www.cfe.cuhk.edu.hk/cuhkqf/",
+      "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     }

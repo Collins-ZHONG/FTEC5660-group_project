@@ -1,0 +1,206 @@
+Wong, Hoi Ying
+Home / People
+People
+WONG, Hoi Ying 王海嬰
+Position
+Professor
+Email
+hywong [at] cuhk.edu.hk
+ORCiD
+0000-0001-9743-1832
+Phone Number
+3943 8520
+Fax Number
+2603 5188
+Address
+LSB G20
+Homepage
+[https://www.sta.cuhk.edu.hk/hywong/](https://www.sta.cuhk.edu.hk/hywong/)
+Academic Background
+PhD (HKUST)
+MPhil (HKUST)
+BSc (HKBU)
+Research Interest
+[Actuarial Science](https://www.sta.cuhk.edu.hk/ptag/actuarial-science/)[Mathematical Finance](https://www.sta.cuhk.edu.hk/ptag/mathematical-finance-risk-management-and-statistical-finance/)[Monte Carlo Simulations](https://www.sta.cuhk.edu.hk/ptag/monte-carlo-simulations-monte-carlo-method/)[Statistical Machine Learning](https://www.sta.cuhk.edu.hk/ptag/statistical-machine-learning/)[Stochastic Control](https://www.sta.cuhk.edu.hk/ptag/stochastic-control-stochastic-calculus/)
+Selected Publication
+Book / Book Chapter:
+N.H. Chan and H.Y. Wong (2015). [Simulation Techniques in Financial Risk Management, 2nd Ed](http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118735811.html)., Wiley, New York. [Online materials](http://www.sta.cuhk.edu.hk/book/srms/).
+N.H. Chan and H.Y. Wong (2013). [Handbook of Financial Risk Management: Simulations and Case Studies](http://as.wiley.com/WileyCDA/WileyTitle/productCd-0470647159,descCd-tableOfContents.html), Wiley, New York. [Online materials](http://www.sta.cuhk.edu.hk/Book/HBS/dataset.html).
+Y.K. Kwok, K.S. Leung and H.Y. Wong (2012). [“Efficient Options Pricing Using the Fast Fourier Transform”](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1534544), Handbook of Computational Finance, J.C. Duan et al. (eds). Springer Handbooks of Computational Statistics (DOI 10.1007/978-3-642-17254-0_21), 579-604.
+H.Y. Wong (2008). “[Structural Models of Corporate Credit Risk](http://onlinelibrary.wiley.com/doi/10.1002/9781118445112.stat03755/abstract)“, Encyclopedia of Quantitative Risk Assessment and Analysis, Melnick, E. and Everitt, B. (eds). John Wiley & Sons Ltd, Chichester, UK, 1707-1711.
+Journal Articles (partial):
+J. Ye, H.Y. Wong and K. Park (2026+). Robust exploratory stopping under ambiguity in reinforcement learning ([archive version](https://arxiv.org/abs/2510.10260)), SIAM Journal on Control and Optimization (accepted).
+B. Jia, L. Wang and H.Y. Wong. [Generative Adversarial network stopping for robust surrendering](https://www.sciencedirect.com/science/article/pii/S0377221726006119), European Journal of Operational Research 335(3), 906-918, 2026.
+K. Chen, K. Park, and H.Y. Wong (2026+). Robust dividend policy: Equivalence of Epstein-Zin and Maenhout preferences ([archive version](https://arxiv.org/abs/2406.12305)). Finance and Stochastics, [forthcoming](https://link.springer.com/journal/780/updates/19991928).
+L. Wang, M.C. Chiu and H.Y. Wong. [Long-range dependent mortality modelling with cointegration](https://www.tandfonline.com/doi/full/10.1080/03461238.2025.2503290), Scandinavian Actuarial Journal 2026(1), 60-93, 2026.
+T. Yan, J. Yin, L. Wang and H.Y, Wong. [4/2 rough and smooth](https://www.sciencedirect.com/science/article/pii/S0378426625001803). Journal of Banking and Finance 181, 107560, 2025.
+B. Han, C.S. Pun and H.Y. Wong. [Robust time-inconsistent linear-quadratic stochastic controls: A stochastic differential game approach](https://link.springer.com/article/10.1007/s00245-025-10310-1). Applied Mathematics & Optimization 92(37), https://doi.org/10.1007/s00245-025-10310-1, 2025.
+K. Park, K. Chen and H.Y. Wong. [Irreversible consumption habit under ambiguity: Singular control and optimal G-stopping time](https://projecteuclid.org/journals/annals-of-applied-probability/volume-35/issue-4/Irreversible-consumption-habit-under-ambiguity--Singular-control-and-optimal/10.1214/25-AAP2177.full), Annals of Applied Probability 35(4), 2471-2525, 2025.
+M.Y. Tsang, T. Sit and H.Y. Wong. [Adaptive robust online portfolio selection](https://www.sciencedirect.com/science/article/pii/S0377221724006933), European Journal of Operational Research 321 (1), 214-230, 2025.
+B. Jia, L. Wang and H.Y. Wong. [Machine learning of surrender: Optimality and humanity](https://doi.org/10.1111/jori.12428), Journal of Risk and Insurance 91(4), 915-942, 2024.
+B. Jia and H.Y. Wong.[Deep impulse control: Application to interest rate intervention](https://www.tandfonline.com/doi/full/10.1080/14697688.2024.2305152), Quantitative Finance 24, 221-232, 2024.
+K. Chen and H.Y. Wong.[Duality in optimal consumption–investment problems with alternative data](https://link.springer.com/article/10.1007/s00780-024-00535-3), Finance and Stochastics 28, 709-758, 2024.
+T. Yan, M.C. Chiu and H.Y. Wong. [Portfolio liquidation with delayed information](https://doi.org/10.1016/j.econmod.2023.106398), Economic Modelling 126, 106398, 2023.
+K. Park and H.Y. Wong.[Robust retirement with return ambiguity: Optimal G-stopping time in dual space](https://epubs.siam.org/doi/10.1137/21M1459150), SIAM Journal on Control and Optimization 61, 1009-1037, 2023.
+K. Park, H.Y. Wong and T. Yan. [Robust retirement and life insurance with inflation risk and model ambiguity](https://www.sciencedirect.com/science/article/pii/S0167668723000094), Insurance: Mathematics and Economics.110, 1-30, 2023.
+L. Wang, K, Chen, M.C. Chiu and H.Y. Wong. [Optimal expansion of business opportunity](https://www.sciencedirect.com/science/article/pii/S0377221722010244), European Journal of Operational Research 309, 432-445, 2023.
+J. Yin and H.Y. Wong. [Bond portfolio optimization with long-range dependent credits](https://www.aimsciences.org/article/doi/10.3934/jimo.2022253). Journal of Industrial and Management Optimization 19, 7090-7104, 2023.
+J. Yin and H.Y. Wong. [Deep LOB trading: Half a second please!](https://doi.org/10.1016/j.eswa.2022.118899). Expert Systems with Applications 213, Part A, 118899, 2023.
+K. Chen, C.S. Pun and H.Y. Wong. [Efficient social distancing during the COVID-19 pandemic: Integrating economic and public health considerations](https://doi.org/10.1016/j.ejor.2021.11.012). European Journal of Operational Research 304, 84-98, 2023.
+T. Yan, K. Park and H.Y. Wong. [Irreversible reinsurance: A singular control approach](https://doi.org/10.1016/j.insmatheco.2022.09.004). Insurance: Mathematics and Economics, 107, 326-348, 2022.
+L. Wang, M.C. Chiu, and H.Y. Wong. [Time-consistent mean-variance reinsurance-investment problem with long-range dependent mortality rate](https://doi.org/10.1080/03461238.2022.2089050). Scandinavian Actuarial Journal, 2023(2), 123-152, 2023.
+B. Han, C.S. Pun and H.Y. Wong (2022). [Robust time-inconsistent stochastic linear-quadratic control with drift disturbance](https://link.springer.com/article/10.1007/s00245-022-09871-2). Applied Mathematics and Optimization, https://link.springer.com/article/10.1007/s00245-022-09871-2.
+M.Y. Tsang, T. Sit and H.Y. Wong (2022). [Robust portfolio optimization with respect to spectral risk measures under correlation uncertainty](https://link.springer.com/article/10.1007/s00245-022-09856-1). Applied Mathematics and Optimization, https://link.springer.com/article/10.1007/s00245-022-09856-1.
+K. Park, H.Y. Wong. [Robust consumption-investment with return ambiguity: A dual approach with volatility ambiguity.](https://epubs.siam.org/doi/10.1137/21M1440189) SIAM Journal on Financial Mathematics 13, 802-843, 2022.
+T. Yan, H.Y. Wong. [Equilibrium pairs-trading under delayed cointegration](https://doi.org/10.1016/j.automatica.2022.110498). Automatica 144, 110498, 2022.
+T. Yan, M.C. Chiu, H.Y. Wong. [Pairs trading under delayed cointegration](https://doi.org/10.1080/14697688.2022.2064760). Quantitative Finance 22, 1627-1648, 2022
+J. Yin, B. Han and H.Y. Wong. [COVID-19 and credit risk: A long memory perspective](https://doi.org/10.1016/j.insmatheco.2022.01.008). Insurance: Mathematics and Economics 104, 15-34, 2022.
+Y. Xing, T. Sit and H.Y. Wong. [Variance reduction for risk measures with importance sampling](https://www.tandfonline.com/doi/full/10.1080/14697688.2021.1985730). Quantitative Finance 22, 657-673, 2022.
+B. Han and H.Y. Wong. [Robust control in a rough environment](https://doi.org/10.1080/14697688.2021.1965193). Quantitative Finance 22, 481-500, 2022.
+K. Chen, J. Jeon and H.Y. Wong. [Optimal retirement under partial information](https://pubsonline.informs.org/doi/10.1287/moor.2021.1189). Mathematics of Operations Research 47, 1802-1832, 2022.
+B. Han and H.Y. Wong. [Time-inconsistency with rough volatility](https://epubs.siam.org/doi/abs/10.1137/20M136654X). SIAM Journal on Financial Mathematics 12, 1553-1593, 2021.
+Y. Xi and H.Y. Wong. [Discrete variance swap pricing in a rough volatility economy](https://doi.org/10.1002/fut.22242). Journal of Futures Markets 41,1640-1654, 2021.
+B. Han, C.S. Pun and H.Y. Wong. [Robust state-dependent mean-variance portfolio selection: A closed-loop approach](https://link.springer.com/article/10.1007/s00780-021-00457-4). Finance and Stochastics 25, 529-561. 2021.
+L. Wang and H.Y. Wong . [Time-consistent longevity hedging with long-range dependence](https://doi.org/10.1016/j.insmatheco.2021.03.004). Insurance: Mathematics and Economics 99, 25-41, 2021.
+L. Wang, M.C. Chiu and H.Y. Wong . [Volterra mortality model: Actuarial valuation and risk management with long-range dependence](https://doi.org/10.1016/j.insmatheco.2020.10.002). Insurance: Mathematics and Economics 96, 1-14, 2021.
+B. Han and H.Y. Wong. [Merton’s portfolio problem under Volterra Heston model](https://doi.org/10.1016/j.frl.2020.101580). Finance Research Letters 39, 101580, 2021.
+B. Han and H.Y. Wong. [Mean-variance portfolio selection with Volterra Heston model](https://doi.org/10.1007/s00245-020-09658-3). Applied Mathematics and Optimization 84, 683-710, 2021.
+K.H. Tsang and H.Y. Wong . [Deep-learning solution to portfolio selection with serially-dependent returns](https://doi.org/10.1137/19M1274924). SIAM Journal on Financial Mathematics 11(2), 593-619, 2020. (Featured article selected in July 2020)
+T. Yan , B. Han, C.S. Pun and H.Y. Wong. [Robust time-consistent mean-variance portfolio selection problem with multivariate stochastic volatility](https://doi.org/10.1007/s11579-020-00271-0). Mathematics and Financial Economics 14, 699-724, 2020.
+T. Yan and H.Y. Wong. [Open-loop equilibrium reinsurance-investment strategy under mean-variance criterion with stochastic volatility](https://doi.org/10.1016/j.insmatheco.2019.11.003). Insurance: Mathematics and Economics 90, 105-119, 2020.
+B. Han and H.Y. Wong. [Optimal investment-consumption problems under correlation ambiguity](https://doi.org/10.1093/imaman/dpz002). IMA Journal of Management Mathematics 31, 69-89, 2020.
+Z. Li, K.H. Tsang and H.Y. Wong. [Lasso-based simulation for high-dimensional portfolio optimization.](https://doi.org/10.1093/imaman/dpz013) IMA Journal of Management Mathematics, 31(3), 257-280, 2020.
+K. Chen, M.C. Chiu, Y.H. Shin and H.Y. Wong. [Stochastic volatility asymptotics for optimal subsistence consumption and investment with bankruptcy](https://epubs.siam.org/doi/abs/10.1137/19M124681X). SIAM Journal on Financial Mathematics 10, 977-1005, 2019.
+T. Yan and H.Y. Wong. [Open-loop equilibrium strategy for mean-variance portfolio problem under stochastic volatility](https://www.sciencedirect.com/science/article/pii/S0005109819302705). Automatica 107, 211-223, 2019.
+K. Chen, M.C. Chiu and H.Y. Wong. [Time-consistent mean-variance pairs-trading with regime-switching cointegration](https://epubs.siam.org/doi/abs/10.1137/18M1209611). SIAM Journal on Financial Mathematics 10(2), 632-665, 2019.
+J. Chen, T. Sit and H.Y. Wong. [Simulation-based value-at-risk for nonlinear portfolios](https://www.tandfonline.com/eprint/IPSfd5nefs5cA2kpuBgc/full?target=10.1080/14697688.2019.1598568). Quantitative Finance, 19(10), 1639-1658, 2019.
+C.S. Pun and H.Y. Wong. [A linear programming model for selecting sparse high-dimensional multi-period portfolios](https://www.sciencedirect.com/science/article/pii/S0377221718307203). European Journal of Operational Research 273(2), 754-771, 2019.
+K. Chen and H.Y. Wong. [Time-consistent mean-variance hedging of an illiquid asset with a cointegrated liquid asset](https://doi.org/10.1016/j.frl.2018.07.004). Finance Research Letters 29, 184-192, 2019.
+M.C. Chiu, H.Y. Wong and J. Zhao. [Dynamic safety-first expected utility model](https://www.sciencedirect.com/science/article/pii/S0377221718303771). European Journal of Operational Research 271(1), 141-154, 2018.
+M.C. Chiu and H.Y. Wong. [Robust dynamic pairs trading with cointegration](https://www.sciencedirect.com/science/article/pii/S0167637716302930). Operations Research Letters 46(2), 225-232, 2018.
+M.C. Chiu and H.Y. Wong. [Optimal investment for insurers with correlation risk: Risk aversion and investment horizon](https://doi.org/10.1093/imaman/dpx001). IMA Journal of Management Mathematics 29, 207-227, 2018. (IMA Journal of Management Mathematics 2018 Best Paper Prize)
+M.C. Chiu, C.S. Pun and H.Y. Wong. [Big data challenges of high-dimensional continuous-time mean-variance portfolio selection and a remedy](http://onlinelibrary.wiley.com/doi/10.1111/risa.12801/full). Risk Analysis 38(8), 1532-1549, 2017.
+F. Dong and H.Y. Wong. [Variance swap under the threshold Ornstein-Uhlenback model](http://onlinelibrary.wiley.com/doi/10.1002/asmb.2252/abstract). Applied Stochastic Models for Business and Industry 33(5), 507-521, 2017.
+Z. Chi, F. Dong and H.Y. Wong. [Option pricing with threshold mean reversion](http://onlinelibrary.wiley.com/doi/10.1002/fut.21795/full). Journal of Futures Markets 37(2), 107-131, 2017.
+C.S. Pun and H.Y. Wong. [Resolution of degeneracy in Merton’s portfolio problem](http://epubs.siam.org/doi/10.1137/16M1065021). SIAM Journal on Financial Mathematics 7, 786-811, 2016. (The SIFIN featured article in Jan-Feb., 2017; [download from SSRN](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2784244)).
+T.W. Wong, M.C. Chiu and H.Y. Wong. [Managing mortality risk with longevity bonds when mortality rates are cointegrated](http://onlinelibrary.wiley.com/doi/10.1111/jori.12110/abstract). Journal of Risk and Insurance 84, 987-1023, 2017.
+K.Y. Kwok, M.C. Chiu and H.Y. Wong. [Demand for longevity securities under relative performance concerns: Stochastic differential games with cointegration](http://www.sciencedirect.com/science/article/pii/S0167668716302992). Insurance: Mathematics and Economics 71, 353-366, 2016.
+J.P. Fouque, C.S. Pun and H.Y. Wong. [Portfolio optimization with ambiguous correlation and stochastic volatilities](http://epubs.siam.org/doi/abs/10.1137/15M1032533). SIAM Journal on Control and Optimization 54, 2309-2338, 2016. ([download from SSRN](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2479796))
+C.S. Pun, C.C. Siu and H.Y. Wong. [Non-zero-sum reinsurance games subject to ambiguous correlations](http://www.sciencedirect.com/science/article/pii/S0167637716300451). Operations Research Letters 44, 578-586, 2016.
+C.S. Pun and H.Y. Wong. [Robust non-zero-sum stochastic differential reinsurance game](http://www.sciencedirect.com/science/article/pii/S0167668715301475). Insurance: Mathematics and Economics 68, 169-177, 2016.
+F. Dong and H.Y Wong. [Longevity bond pricing under the threshold CIR model](http://www.sciencedirect.com/science/article/pii/S154461231500094X). Finance Research Letters 15, 195-207, 2015.
+M.C. Chiu and H.Y. Wong. [Dynamic cointegrated pairs trading: Mean-variance time-consistent strategies](http://www.sciencedirect.com/science/article/pii/S0377042715003234). Journal of Computational and Applied Mathematics, 290, 516-534, 2015.
+M.C. Chiu, H.Y. Wong and J. Zhao. [Commodity derivatives pricing with cointegration and stochastic covariances](http://www.sciencedirect.com/science/article/pii/S0377221715003847). European Journal of Operational Research 246(2), 476-486, 2015.
+C.S. Pun and H.Y. Wong. [Robust investment-reinsurance optimization with multiscale stochastic volatility](http://www.sciencedirect.com/science/article/pii/S0167668715000621). Insurance: Mathematics and Economics 62, 245-256, 2015.
+C.S. Pun, S.F. Chung and H.Y. Wong. [Variance swap with mean reversion, multifactor stochastic volatility and jumps](http://www.sciencedirect.com/science/article/pii/S0377221715002337). European Journal of Operational Research, 245(2), 571-580, 2015.
+M.C. Chiu and H.Y. Wong. [Mean-variance asset-liability management with asset correlation risk and insurance liability](http://www.sciencedirect.com/science/article/pii/S0167668714001309). Insurance: Mathematics and Economics 59, 300-310, 2014.
+S.F. Chung and H.Y. Wong. [Analytical pricing of discrete arithmetic Asian options with mean reversion and jumps](http://www.sciencedirect.com/science/article/pii/S037842661400137X). Journal of Banking and Finance 44, 130-140, 2014.
+T.W. Wong, M.C. Chiu and H.Y. Wong. [Time-consistent mean-variance hedging of longevity risk: Effect of cointegration](http://www.sciencedirect.com/science/article/pii/S0167668714000274). Insurance: Mathematics and Economics 56, 56-67, 2014.
+M.C. Chiu and H.Y. Wong. [Mean-variance portfolio selection with correlation risk](http://www.sciencedirect.com/science/article/pii/S0377042714000028). Journal of Computational and Applied Mathematics 263, 432-444, 2014.
+T.W. Wong and H.Y. Wong. [Valuation of stock loans using exponential phase-type Levy models](http://dx.doi.org/10.1016/j.amc.2013.07.049). Applied Mathematics and Computation 222(1), 275-289, 2013. (Detailed proofs are contained in [the first draft](http://www.sta.cuhk.edu.hk/hywong/stockloan2011.pdf), including the solution of hyper-exponential jump-diffusion model.)
+C.S. Pun and H.Y. Wong. [CEV asymptotics of American options](http://dx.doi.org/10.1016/j.jmaa.2013.02.036). Journal of Mathematical Analysis and Applications 403(2), 451-463, 2013.
+M.C. Chiu and H.Y. Wong. [Optimal investment for an insurer with cointegrated assets: CRRA utility](http://dx.doi.org/10.1016/j.insmatheco.2012.11.004). Insurance: Mathematics and Economics 52(1), 52-64, 2013.
+M.C. Chiu and H.Y. Wong . [Mean-variance principle of managing cointegrated risky assets and random liabilities](http://dx.doi.org/10.1016/j.orl.2012.11.013). Operations Research Letters 41(1), 98-106, 2013.
+K.S. Leung, H.Y. Wong and H.Y. Ng. [Currency option pricing with Wishart process](http://dx.doi.org/10.1016/j.cam.2012.08.029). Journal of Computational and Applied Mathematics 238, 156-170, 2013.
+M.C. Chiu, H.Y. Wong and D. Li. [Roy’s safety-first portfolio principle in financial risk management of disastrous events](http://onlinelibrary.wiley.com/doi/10.1111/j.1539-6924.2011.01751.x/abstract). Risk Analysis 32(11), 1856-1872, 2012.
+M.C. Chiu and H.Y. Wong. [Mean-variance asset-liability management: Cointegrated assets and insurance liabilities](http://dx.doi.org/10.1016/j.ejor.2012.07.009). European Journal of Operational Research 223(3), 785-793, 2012.
+T.W. Wong and H.Y. Wong. [Stochastic volatility asymtotics of stock loan: Valuation and optimal stopping](http://www.sciencedirect.com/science/article/pii/S0022247X12003368). Journal of Mathematical Analysis and Applications 394(1), 337-346, 2012.
+J. Zhao and H.Y. Wong. [A closed-form solution to American options under general diffusions](http://www.tandfonline.com/doi/abs/10.1080/14697680903193405). Quantitative Finance 12(5), 725-737, 2012.
+N.H. Chan, H.Y. Wong and J. Zhao. [Structural model of credit migration](http://dx.doi.org/10.1016/j.csda.2010.10.015). Computational Statistics and Data Analysis, 56(11), 3477-3491, 2012.
+H.Y. Wong, E.K.H. Cheung, and S.F. Wong. [Levy betas: Static hedging with index futures](http://dx.doi.org/10.1002/fut.20548). Journal of Futures Markets, 32(11), 1034-1059, 2012.
+H.Y. Wong and J. Zhao. [Optimal dividends and bankruptcy procedures: Analysis of Ornstein-Uhlenbeck processes](http://dx.doi.org/10.1016/j.cam.2011.06.014). Journal of Computational and Applied Mathematics 236(2), 150-166, 2011.
+M.C. Chiu, Y.W. Lo and H.Y. Wong. [Asymptotic expansion for pricing options on mean-reverting assets with multiscale stochastic volatility](http://dx.doi.org/10.1016/j.orl.2011.06.002). Operations Research Letters 39(4), 289-295, 2011.
+M.C. Chiu and H.Y. Wong. [Mean-variance portfolio selection of cointegrated assets](http://dx.doi.org/10.1016/j.jedc.2011.04.003). Journal of Economic Dynamics and Control 35(8), 1369-1385, 2011.
+H.Y. Wong and J. Zhao. [An artificial boundary method for the Hull-White model of American interest rate derivatives](http://dx.doi.org/10.1016/j.amc.2010.11.015). Applied Mathematics and Computation 217(9), 4627-4643, 2011.
+H.Y. Wong and P. Guan. [An FFT network for Levy option pricing](http://dx.doi.org/10.1016/j.jbankfin.2010.09.014). Journal of Banking and Finance 35(4), 988-999, 2011.
+H.Y. Wong and J. Zhao. [Valuing American options under the CEV model by Laplace-Carson transforms](http://www.sciencedirect.com/science/article/pii/S0167637710000854). Operations Research Letters 38(5), 474-481, 2010.
+H.Y. Wong and J. Zhao. [Currency option pricing: Mean reversion and multi-scale stochastic volatility](http://onlinelibrary.wiley.com/doi/10.1002/fut.20452/abstract). Journal of Futures Markets 30(10), 938-956, 2010.
+H.Y. Wong and K.W. Lam. [Valuation of discrete dynamic fund protection under Levy processes](http://www.soa.org/library/journals/north-american-actuarial-journal/2009/no-02/naaj-2009-vol13-no2-lam.pdf). North American Actuarial Journal 13(2), 202-216, 2009.
+H.Y. Wong and Y.W. Lo. [Option pricing with mean reversion and stochastic volatility](http://www.sciencedirect.com/science/article/pii/S0377221708004244). European Journal of Operational Research 197, 179-187, 2009.
+H.Y. Wong and T.W. Choi. [Estimating default barriers from market information](http://www.tandfonline.com/doi/abs/10.1080/14697680802047041#preview). Quantitative Finance 9(2), 187-196, 2009.
+H.Y. Wong and C.M. Chan. [Turbo warrants under stochastic volatility](http://www.tandfonline.com/doi/full/10.1080/14697680701691469#preview). Quantitative Finance 8(7), 739-751, 2008.
+H.Y. Wong and J. Zhao. [An artificial boundary method for American option pricing under the CEV model](http://epubs.siam.org/sinum/resource/1/sjnaam/v46/i4/p2183_s1). SIAM Journal on Numerical Analysis 46(4), 2183-2209, 2008.
+K.L. Li and H.Y. Wong. [Structural models of corporate bond pricing with maximum likelihood estimation](http://www.sciencedirect.com/science/article/pii/S0927539808000030). Journal of Empirical Finance 15(4), 751-777, 2008.
+H.Y. Wong and K.Y. Lau. [Analytical valuation of turbo warrants under double exponential jump diffusion](http://www.iijournals.com/doi/abs/10.3905/jod.2008.707211). Journal of Derivatives, Summer, 61-73, 2008.
+H.Y. Wong and K.Y. Lau. [Path-dependent currency options with mean reversion](http://onlinelibrary.wiley.com/doi/10.1002/fut.20306/abstract), The Journal of Futures Markets 28(3), 275-293, 2008.
+H.Y. Wong and C.M. Chan. [Lookback options and dynamic fund protection under multiscale stochastic volatility](http://www.sciencedirect.com/science/article/pii/S0167668706000825), Insurance: Mathematics and Economics 40(3), 357-385, 2007.
+N.H. Chan and H.Y. Wong. [Data mining of resilience indicators](http://www.tandfonline.com/doi/full/10.1080/07408170600899565), IIE Transactions 39(6), 617-627, 2007.
+H.Y. Wong and Y.L. Cheung, [Geometric Asian options: Valuation and calibration with stochastic volatility](http://www.tandfonline.com/doi/abs/10.1088/1469-7688/4/3/006), Quantitative Finance 4(3), 301-314, 2004.
+M. Dai, H.Y Wong and Y.K. Kwok, [Quanto lookback options](http://onlinelibrary.wiley.com/doi/10.1111/j.0960-1627.2004.00199.x/abstract), Mathematical Finance 14(3), 445-467, 2004.
+Refereed Proceeding Articles (partial):
+C.S. Pun, L. Wang and H.Y. Wong. “[Financial Thought Experiment: A GAN-based Approach to Vast Robust Portfolio Selection](https://www.ijcai.org/Proceedings/2020/637)“, Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI): Special Track on AI in FinTech, 4619-4625. https://doi.org/10.24963/ijcai.2020/637, 2020.
+H.Y. Wong and K.Y. Lau. “Quanto Pre-washing for Jump Diffusion Models”, Recent Advances in Financial Engineering: Proceedings of the 2008 Daiwa International Workshop on Financial Engineering, edited by M. Kijima, K. Tanaka, Y. Muromachi & M. Egami, 2009.
+J. Zhao and H.Y. Wong. A Numerical Method for American Option Pricing under CEV. Proceeding of IASTED conference on Financial Engineering and Applications, MIT, USA: ACTA Press, 2006.
+H.Y. Wong and K. L. Li. [On Bias of Testing Merton’s Model](https://www.sta.cuhk.edu.hk/peoples/hywong/wongli7.pdf) Proceeding of IASTED conference on Financial Engineering and Applications 9 pgs. Alberta, Canada: ACTA Press, 2004.
+Unpublished manuscripts:
+H.Y. Wong and C.P. Li. (2009). “[Estimating Jump Diffusion Structural Models of Credit Risk](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=942491)“.
+B. Han, H.Y. Wong (2019). “[Time-consistent mean-variance portfolio selection with unbounded random risk premium](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3182387)“.
+Professional Service
+Associate Editor, International Journal of Theoretical and Applied Finance, 2005 –
+Associate Editor, SIAM Journal on Financial Mathematics, 2016 – 2021.
+International Program Committee, IASTED International Conference on Financial Engineering and Applications, 2003, 2004, 2006 and 2007
+Reviewer for Mathematical Reviews of the American Mathematical Society
+Steering Committee, [Hong Kong Consortium of Quantitative Finance](http://hkqf.se.cuhk.edu.hk/)
+Teaching
+(Fall 2022)
+RMSC4007: Risk Management with Derivatives Concepts
+RMSC4202: Practicum
+(Spring 2023)
+RMSC4001: Simulation Techniques to Risk Management and Finance
+RMSC4202: Practicum
+RMSC6001: Interest Rates and Fixed Income Risk Management (MSc course)
+Graduate Students
+[My students](https://www.sta.cuhk.edu.hk/hywong/hyw-students/)
+Awards Received by My Graduate Students
+Research Exploration Award by Department of Statistics and Data Science, CUHK (2024/2025): Sixian Zhuang
+Vice-Chancellor’s PhD Scholarship Scheme (2024): Yulin Zhu
+Research Exploration Award by Department of Statistics and Data Science, CUHK (2021/2022): Jie Yin
+Science Faculty Postgraduate Research Output Awards 2020/2021: Tingjin Yan
+2021 Itarle Scholarship for quality PhD thesis: Tingjin Yan
+Hong Kong PhD Fellowship 2020: Bowen JIA
+The Best Teaching Assistant Award by Department of Statistics and Data Science, CUHK (2020): Kexin Chen
+The Best Teaching Assistant Award by Department of Statistics and Data Science, CUHK (2019): David Ka Ho TSANG and Peter XI
+Hong Kong PhD Fellowship 2018: Ling WANG
+Hong Kong PhD Fellowship 2017: Tingjin YAN
+2016 [Bruti-Liberati Prize](https://www.mate.polimi.it/brutiliberatiprize/) of the [Bachelier Finance Society](http://www.bachelierfinance.org/awards/bruti-liberati.html) for the best doctoral thesis in Quantitative Finance: Chi Seng PUN
+CUHK Young Scholar Thesis Award 2016: Chi Seng Pun
+[The Best Student Research Paper (The First Place Award)](https://www.informs.org/Community/Finance/Awards/Previous-Winners), INFORMS Financial Section 2015 [(CUHK press release)](http://www.cpr.cuhk.edu.hk/en/press_detail.php?id=2125) [(Wen Wei Po 17 Nov 2015)](http://paper.wenweipo.com/2015/11/17/ED1511170011.htm): Chi Seng PUN
+Visiting graduate researcher and invited fellow of IPAM at UCLA: Chi Seng PUN
+Hong Kong PhD Fellowship 2014: Fangyuan DONG
+The Best Teaching Assistant Award by Department of Statistics and Data Science, CUHK (2016): Menglu FENG
+The Best Teaching Assistant Award by Department of Statistics and Data Science, CUHK (2015): Kai Yin KWOK
+The Best Teaching Assistant Award by Department of Statistics and Data Science, CUHK (2014): Chi Seng PUN
+Grants
+[Research Grants / Funding](https://www.sta.cuhk.edu.hk/hywong/hyw-grants/)
+Invited Talks
+[Invited Talks](https://www.sta.cuhk.edu.hk/hywong/hyw-invited-talks/)
+Awards
+Kan Tong Po International Fellowship 2024 by Royal Society, UK.
+CUHK Outstanding Fellow of Faculty of Science 2019-2024, 2024-2029.
+IMA Journal of Management Mathematics 2018 Best Paper Prize.
+Vice-Chancellor’s Exemplary Teaching Award of CUHK 2015, 2020.
+Exemplary Teaching Awards, Faculty of Science, CUHK:2006, 2009, 2011, 2015, 2020.
+Outstanding Services Award, Department of Math, HKUST.
+The Best Teaching Assistant Awards (twice), Department of Math, HKUST.
+Sir Edward Youde Memorial Fellowships (twice).
+Scholastic Award, HKBU.
+Useful Links
+[Default Risk Modeling](http://www.defaultrisk.com)
+[European Journal of Operational Research](http://www.journals.elsevier.com/european-journal-of-operational-research/)
+[Finance and Stochastics](http://springerlink.metapress.com/content/101164/)
+[Hong Kong Monetary Authority](http://www.info.gov.hk/hkma/index.htm)
+[Insurance: Mathematics and Economics](http://www.elsevier.com/wps/find/journaldescription.cws_home/505554/description#description)
+[International Journal of Theoretical and Applied Finance](http://www.worldscinet.com/ijtaf/ijtaf.shtml)
+[Journal of Banking and Finance](http://www.elsevier.com/wps/find/journaldescription.cws_home/505558/description#description)
+[Journal of Economic Dynamics and Control](http://www.elsevier.com/wps/find/journaldescription.cws_home/505547/description#description)
+[Journal of Empirical Finance](http://www.elsevier.com/wps/find/journaldescription.cws_home/523106/description#description)
+[Journal of Finance](http://www.afajof.org/jofihome.shtml)
+[Journal of Financial Economics](http://jfe.rochester.edu/)
+[Journal of Risk and Insurance](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1539-6975)
+[Mathematical Finance](http://www.blackwellpublishing.com/journal.asp?ref=0960-1627)
+[Quant Code](http://www.quantcode.com/modules/mydownloads/)
+[Quantitative Finance](http://www.tandf.co.uk/journals/titles/14697688.asp)
+[Review of Derivatives Research](http://link.springer.com/journal/11147)
+[Review of Financial Studies](http://rfs.oupjournals.org/)
+[Risk Analysis: An International Journal](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1539-6924)
+[SIAM Journal on Financial Mathematics](https://www.siam.org/journals/sifin.php)

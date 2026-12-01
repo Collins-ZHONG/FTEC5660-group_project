@@ -1,12 +1,12 @@
 {
-  "id": "cuhk-seem-li-lingfei",
-  "name_en": "Prof. LI, Lingfei",
-  "name_zh": "李凌飛",
+  "id": "cuhk-seem-lam-wai",
+  "name_en": "Prof. LAM, Wai",
+  "name_zh": "林偉",
   "university": "CUHK",
   "department": "SEEM",
-  "bucket": "fintech",
-  "folder": "profs_original/CUHK/SEEM/li-lingfei",
-  "built_at": "2026-12-01T17:15:45+08:00",
+  "bucket": "data_science",
+  "folder": "data/snapshots/CUHK/SEEM/lam-wai",
+  "built_at": "2026-12-01T17:14:50+08:00",
   "policy": {
     "follow_depth": 1,
     "max_extra_pages": 3,
@@ -18,43 +18,43 @@
     {
       "n": 1,
       "role": "profile",
-      "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
-      "final_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
+      "final_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "status": 200,
-      "bytes": 114053,
-      "fetched_at": "2026-12-01T17:15:47+08:00",
-      "title": "Prof. LI, Lingfei 李 凌 飛 教授 - Department of Systems Engineering and Engineering Management, CUHK",
-      "sha256": "a418eb364f80ea7c0e59ed8b6b642e5db56baee130a3cd33e3739f7098f1cfb3",
+      "bytes": 114297,
+      "fetched_at": "2026-12-01T17:14:53+08:00",
+      "title": "Prof. LAM, Wai 林 偉 教授 - Department of Systems Engineering and Engineering Management, CUHK",
+      "sha256": "b903e71481748b44f7d3fadc9aaeaea9ad959bd0ee93281ee2818eb58ac9bcf2",
       "html": "01_profile.html",
       "text": "01_profile.txt",
       "main_text": "01_profile.main.txt",
-      "chars_full": 9614,
-      "chars_main": 3483,
+      "chars_full": 9837,
+      "chars_main": 3711,
       "chrome_strip": "ok",
       "links_found": 245
     },
     {
       "n": 2,
       "role": "lab",
-      "url": "https://sites.google.com/view/lingfeili/home",
-      "final_url": "https://sites.google.com/view/lingfeili/home",
+      "url": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "final_url": "https://www1.se.cuhk.edu.hk/~textmine/",
       "status": 200,
-      "bytes": 114814,
-      "fetched_at": "2026-12-01T17:15:51+08:00",
-      "title": "Lingfei Li",
-      "sha256": "d5db2ab0465aeb0bbf6bb19cc9f2e583d85e5521f5e767d994396b1d6dfe1c44",
+      "bytes": 7641,
+      "fetched_at": "2026-12-01T17:14:57+08:00",
+      "title": "CUHK Text Mining Group",
+      "sha256": "c18447c72d7627e3035dd494a6d4d4da41e89de753c1518d7622cd89740528b0",
       "html": "02_lab.html",
       "text": "02_lab.txt",
       "main_text": "02_lab.main.txt",
-      "chars_full": 841,
-      "chars_main": 705,
+      "chars_full": 2983,
+      "chars_main": 2894,
       "chrome_strip": "ok",
-      "links_found": 15
+      "links_found": 29
     }
   ],
   "link_index": [
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "CUHK",
       "href": "https://www.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -62,7 +62,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "ENG. FACULTY",
       "href": "https://www.erg.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -70,7 +70,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "CUSIS",
       "href": "https://portal.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -78,7 +78,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "WebMail",
       "href": "http://webmail.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -86,7 +86,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "INTRANET",
       "href": "https://www.se.cuhk.edu.hk/intranet",
       "kind": "cuhk_other",
@@ -94,7 +94,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "STAFF-ONLY",
       "href": "https://www-ssl.se.cuhk.edu.hk/seem-staffonly/index.php/Main_Page",
       "kind": "cuhk_other",
@@ -102,7 +102,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "SITEMAP",
       "href": "https://www.se.cuhk.edu.hk/sitemap/",
       "kind": "cuhk_other",
@@ -110,7 +110,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "https://www.youtube.com/channel/UCPVHb7-moMENQVMjORw5tZw",
       "kind": "external",
@@ -118,7 +118,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "mailto:dept%5BNO%20SPAM%5D@se.cuhk.edu.hk",
       "kind": "external",
@@ -126,7 +126,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -134,7 +134,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "About Us",
       "href": "https://www.se.cuhk.edu.hk/about-us/",
       "kind": "cuhk_other",
@@ -142,7 +142,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "The Department",
       "href": "https://www.se.cuhk.edu.hk/about-us/welcome/",
       "kind": "cuhk_other",
@@ -150,7 +150,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "SEEM Mission Statement",
       "href": "https://www.se.cuhk.edu.hk/about-us/mission/",
       "kind": "cuhk_other",
@@ -158,7 +158,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Accolades",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/",
       "kind": "cuhk_other",
@@ -166,7 +166,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Students",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/students/",
       "kind": "cuhk_other",
@@ -174,7 +174,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Faculty",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/faculty/",
       "kind": "cuhk_other",
@@ -182,7 +182,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Advisory Committee",
       "href": "https://www.se.cuhk.edu.hk/about-us/advisory-committee/",
       "kind": "cuhk_other",
@@ -190,7 +190,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Scope of Research and Education",
       "href": "https://www.se.cuhk.edu.hk/about-us/scope-of-research-and-education/",
       "kind": "cuhk_other",
@@ -198,7 +198,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "People",
       "href": "https://www.se.cuhk.edu.hk/people/",
       "kind": "cuhk_other",
@@ -206,7 +206,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Academic Staff",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/",
       "kind": "cuhk_other",
@@ -214,7 +214,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. AHN, Dohyun 安 濤 賢 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-ahn-dohyun/",
       "kind": "cuhk_other",
@@ -222,7 +222,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. CHEN, Nan 陳 南 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-chen-nan/",
       "kind": "cuhk_other",
@@ -230,7 +230,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. CHENG, Hong 程 鴻 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/",
       "kind": "cuhk_other",
@@ -238,7 +238,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. GAO, Xuefeng 高 雪 峰 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
       "kind": "cuhk_other",
@@ -246,7 +246,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. HE, Xuedong 何 雪 冬 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-he-xuedong/",
       "kind": "cuhk_other",
@@ -254,7 +254,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Dr. HO, Sin Cheung 何 倩 璋 博 士",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/dr-ho-sin-cheung/",
       "kind": "cuhk_other",
@@ -262,7 +262,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. JIA, Yanwei 賈 顏 瑋 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
       "kind": "cuhk_other",
@@ -270,7 +270,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LAM, Wai 林 偉 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "kind": "cuhk_other",
@@ -278,7 +278,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LIANG, Bin 梁 斌 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liang-bin/",
       "kind": "cuhk_other",
@@ -286,7 +286,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LI, Lingfei 李 凌 飛 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "kind": "cuhk_other",
@@ -294,7 +294,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LIU, Weiliang 劉 偉 亮 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liu-weiliang/",
       "kind": "cuhk_other",
@@ -302,7 +302,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LIU, Xunying 劉 循 英 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liu-xunying/",
       "kind": "cuhk_other",
@@ -310,7 +310,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LONG, Zhuoyu, Daniel 龍 卓 瑜 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-long-zhuoyu-daniel/",
       "kind": "cuhk_other",
@@ -318,7 +318,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. MENG, Mei Ling, Helen 蒙 美 玲 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-meng-mei-ling-helen/",
       "kind": "cuhk_other",
@@ -326,7 +326,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Dr. NG, Chi Kong 伍 志 剛 博 士",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/dr-ng-chi-kong/",
       "kind": "cuhk_other",
@@ -334,7 +334,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. SO, Man Cho, Anthony 蘇 文 藻 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-so-man-cho-anthony/",
       "kind": "cuhk_other",
@@ -342,7 +342,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. NGUYEN, Viet Anh 阮 越 英 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-viet-anh-nguyen/",
       "kind": "cuhk_other",
@@ -350,7 +350,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. WAI, Hoi To 韋 凱 滔 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wai-hoi-to/",
       "kind": "cuhk_other",
@@ -358,7 +358,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. WANG, Liming 汪 黎 明 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wang-liming/",
       "kind": "cuhk_other",
@@ -366,7 +366,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. WANG, Sibo 王 思 博 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wang-sibo/",
       "kind": "cuhk_other",
@@ -374,7 +374,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. WONG, Kam Fai 黃 錦 輝 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wong-kam-fai/",
       "kind": "cuhk_other",
@@ -382,7 +382,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. WU, Xixin 吳 錫 欣 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wu-xixin/",
       "kind": "cuhk_other",
@@ -390,7 +390,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. XU, Huifu 徐 慧 福 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-xu-huifu/",
       "kind": "cuhk_other",
@@ -398,7 +398,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. YANG, Chen 楊 晨 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "kind": "cuhk_other",
@@ -406,7 +406,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Professional Staff",
       "href": "https://www.se.cuhk.edu.hk/people/professional-staff/",
       "kind": "cuhk_other",
@@ -414,7 +414,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. CHAN, Chun Kwong 陳 俊 光 教授",
       "href": "https://www.se.cuhk.edu.hk/people/professional-staff/prof-chan-chun-kwong/",
       "kind": "cuhk_other",
@@ -422,7 +422,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Honorary Appointments",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/",
       "kind": "cuhk_other",
@@ -430,7 +430,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. CAI, Xiaoqiang 蔡 小 強 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-cai-xiaoqiang/",
       "kind": "cuhk_other",
@@ -438,7 +438,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. GONG, Xiting 龔 錫 挺 教 授",
       "href": "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
       "kind": "cuhk_other",
@@ -446,7 +446,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LEE, Ho Man, Jimmy 李 浩 文 教 授",
       "href": "http://www.cse.cuhk.edu.hk/~jlee/",
       "kind": "homepage",
@@ -454,7 +454,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. HON, Hsiao Wuen 洪 小 文 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-hon-hsiao-wuen/",
       "kind": "cuhk_other",
@@ -462,7 +462,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LEUNG, May Yee, Janny 梁 美 兒 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-leung-may-yee-janny/",
       "kind": "cuhk_other",
@@ -470,7 +470,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LUM, Yu Sun, Vincent 林 耀 燊 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-lum-yu-sun-vincent/",
       "kind": "cuhk_other",
@@ -478,7 +478,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. LUO, Zhi Quan, Tom 羅 智 泉 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-luo-zhi-quan-tom/",
       "kind": "cuhk_other",
@@ -486,7 +486,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. WONG, Wing Shing 黃 永 成 教 授",
       "href": "http://www.ie.cuhk.edu.hk/people/wing.shtml",
       "kind": "cuhk_other",
@@ -494,7 +494,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. YAN Houmin 嚴 厚 民 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-yan-houmin/",
       "kind": "cuhk_other",
@@ -502,7 +502,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. YU, Xu, Jeffrey 于 旭 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/",
       "kind": "cuhk_other",
@@ -510,7 +510,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Prof. ZHOU, Xiang, Sean 周 翔 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/zhou-xiang-sean/",
       "kind": "cuhk_other",
@@ -518,7 +518,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Administrative Staff",
       "href": "https://www.se.cuhk.edu.hk/people/administrative-staff/",
       "kind": "cuhk_other",
@@ -526,7 +526,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Technical Support Staff",
       "href": "https://www.se.cuhk.edu.hk/people/technical-support-staff/",
       "kind": "cuhk_other",
@@ -534,7 +534,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/",
       "kind": "cuhk_other",
@@ -542,7 +542,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Undergraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/",
       "kind": "cuhk_other",
@@ -550,7 +550,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "FINTECH Undergraduate Programme",
       "href": "https://fintech.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -558,7 +558,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "SEEM Undergraduate Programme",
       "href": "https://seem.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -566,7 +566,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Minor Programme in LSCM",
       "href": "https://seem.se.cuhk.edu.hk/programme/minor-in-lscm/",
       "kind": "cuhk_other",
@@ -574,7 +574,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -582,7 +582,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Research Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -590,7 +590,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Message from the Head of Graduate Division",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/message-from-the-head-of-graduate-division/",
       "kind": "cuhk_other",
@@ -598,7 +598,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Qualifications for Admission",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission/",
       "kind": "cuhk_other",
@@ -606,7 +606,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Graduate School’s English Language Proficiency Requirement",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission/graduate-schools-english-language-proficiency-requirement/",
       "kind": "cuhk_other",
@@ -614,7 +614,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "General Information",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/general-information/",
       "kind": "cuhk_other",
@@ -622,7 +622,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "M.Phil.–Ph.D. Programme : Graduate Courses",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-ph-d-programme-graduate-courses/",
       "kind": "cuhk_other",
@@ -630,7 +630,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "M.Phil. Stream",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-stream/",
       "kind": "cuhk_other",
@@ -638,7 +638,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Ph.D. Stream",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/ph-d-stream/",
       "kind": "cuhk_other",
@@ -646,7 +646,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "M.Phil.–Ph.D. Programme : Finanical Aid",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-ph-d-programme-finanical-aid/",
       "kind": "cuhk_other",
@@ -654,7 +654,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Postgraduate Programmes : Tuition Fees",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/postgraduate-programmes-tuition-fees/",
       "kind": "cuhk_other",
@@ -662,7 +662,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Relaxation of Employment Restriction for Non-local Students",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/relaxation-of-employment-restriction-for-non-local-students/",
       "kind": "cuhk_other",
@@ -670,7 +670,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Taught Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/taught-postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -678,7 +678,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "M.Sc. Programme in SEEM",
       "href": "https://msc-seem.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -686,7 +686,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "M.Sc. Programme in E-Commerce and Logistics Technologies",
       "href": "http://www.logitsco.cuhk.edu.hk/msc-ecommerce/index.htm",
       "kind": "cuhk_other",
@@ -694,7 +694,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Student Life",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/",
       "kind": "cuhk_other",
@@ -702,7 +702,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Internship Sharing",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/internship-sharing/",
       "kind": "cuhk_other",
@@ -710,7 +710,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Exchange Sharing",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/exchange-sharing/",
       "kind": "cuhk_other",
@@ -718,7 +718,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Research",
       "href": "https://www.se.cuhk.edu.hk/research/",
       "kind": "cuhk_other",
@@ -726,7 +726,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Financial Engineering",
       "href": "https://www.se.cuhk.edu.hk/research/financial-engineering/",
       "kind": "cuhk_other",
@@ -734,7 +734,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Information Systems",
       "href": "https://www.se.cuhk.edu.hk/research/information-systems/",
       "kind": "cuhk_other",
@@ -742,7 +742,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Logistics and Supply Chain Management",
       "href": "https://www.se.cuhk.edu.hk/research/logistics-and-supply-chain-management/",
       "kind": "cuhk_other",
@@ -750,7 +750,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Operations Research",
       "href": "https://www.se.cuhk.edu.hk/research/operations-research/",
       "kind": "cuhk_other",
@@ -758,7 +758,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Service Engineering and Management",
       "href": "https://www.se.cuhk.edu.hk/research/service-engineering-and-management/",
       "kind": "cuhk_other",
@@ -766,7 +766,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Project Demos",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/",
       "kind": "cuhk_other",
@@ -774,7 +774,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "ACT: Automatic Chinese Typo Detection System",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/act-automatic-chinese-typo-detection-system/",
       "kind": "cuhk_other",
@@ -782,7 +782,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "RoboAdvisor",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/roboadvisor/",
       "kind": "cuhk_other",
@@ -790,7 +790,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Smart City",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/smart-city/",
       "kind": "cuhk_other",
@@ -798,7 +798,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Video analytics for trolley tracking and management at Hong Kong International Airport",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/video-analytics-for-trolley-tracking-and-management-at-hong-kong-international-airport/",
       "kind": "cuhk_other",
@@ -806,7 +806,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Smart traffic lights system",
       "href": "http://www.cpr.cuhk.edu.hk/cutv/detail/1049?lang=en",
       "kind": "cuhk_other",
@@ -814,7 +814,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Laboratories",
       "href": "https://www.se.cuhk.edu.hk/laboratories/",
       "kind": "cuhk_other",
@@ -822,7 +822,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "E-Services Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/e-services-laboratory/",
       "kind": "cuhk_other",
@@ -830,7 +830,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Financial Engineering Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/financial-engineering-laboratory/",
       "kind": "cuhk_other",
@@ -838,7 +838,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Human-Computer Communications Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/human-computer-communications-laboratory/",
       "kind": "cuhk_other",
@@ -846,7 +846,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Information Systems Laboratory (Key Laboratory of High Confidence Software Technologies)",
       "href": "https://www.se.cuhk.edu.hk/laboratories/information-systems-laboratory-key-laboratory-of-high-confidence-software-technologies/",
       "kind": "cuhk_other",
@@ -854,7 +854,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "News",
       "href": "https://www.se.cuhk.edu.hk/news-events/",
       "kind": "cuhk_other",
@@ -862,7 +862,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Recent News",
       "href": "https://www.se.cuhk.edu.hk/news-events/recent-news/",
       "kind": "cuhk_other",
@@ -870,7 +870,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "News Archive",
       "href": "https://www.se.cuhk.edu.hk/news-events/news-archive/",
       "kind": "cuhk_other",
@@ -878,7 +878,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Seminar",
       "href": "http://seminar.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -886,7 +886,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Scholarships",
       "href": "https://www.se.cuhk.edu.hk/news-events/scholarships/",
       "kind": "cuhk_other",
@@ -894,7 +894,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Activities Gallery",
       "href": "http://gallery.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -902,7 +902,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Careers",
       "href": "https://www.se.cuhk.edu.hk/careers/",
       "kind": "cuhk_other",
@@ -910,7 +910,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Placement and Internship Programme",
       "href": "https://www.se.cuhk.edu.hk/careers/placement-and-internship-programme/",
       "kind": "cuhk_other",
@@ -918,7 +918,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Industry-type Final Year Projects",
       "href": "https://www.se.cuhk.edu.hk/careers/industry-type-final-year-projects/",
       "kind": "cuhk_other",
@@ -926,7 +926,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Careers of Systems Engineers",
       "href": "https://www.se.cuhk.edu.hk/careers/careers-of-systems-engineers/",
       "kind": "cuhk_other",
@@ -934,7 +934,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Listen to industry leaders…",
       "href": "https://www.se.cuhk.edu.hk/careers/listen-to-industry-leaders/",
       "kind": "cuhk_other",
@@ -942,7 +942,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Testimonials",
       "href": "https://www.se.cuhk.edu.hk/careers/testimonials/",
       "kind": "cuhk_other",
@@ -950,7 +950,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Apply",
       "href": "https://www.se.cuhk.edu.hk/looking-for-a-study-programme/",
       "kind": "cuhk_other",
@@ -958,7 +958,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Job Vacancies",
       "href": "https://www.se.cuhk.edu.hk/news-events/job-opportunities/",
       "kind": "recruitment",
@@ -966,23 +966,23 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
-      "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2019/06/lfli.png",
+      "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2019/06/wlam.png",
       "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
-      "anchor": "Prof . Li’s personal home page",
-      "href": "https://sites.google.com/view/lingfeili/home",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
+      "anchor": "Prof . Lam’s personal home page",
+      "href": "http://www1.se.cuhk.edu.hk/~textmine/",
       "kind": "homepage",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2026/10/26-SEEM-FinTech-Leaflet_final.pdf",
       "kind": "cuhk_other",
@@ -990,7 +990,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2026/10/26-SEEM-Leaflet_final.pdf",
       "kind": "cuhk_other",
@@ -998,7 +998,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/prof-liu-weiliang-has-received-the-2026-informs-service-science-best-cluster-paper-award/",
       "kind": "cuhk_other",
@@ -1006,7 +1006,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
       "kind": "cuhk_other",
@@ -1014,7 +1014,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/fintech-competition-2026/",
       "kind": "cuhk_other",
@@ -1022,7 +1022,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "The Chinese University of Hong Kong",
       "href": "https://www.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -1030,7 +1030,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "The Faculty of Engineering",
       "href": "https://www.erg.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -1038,7 +1038,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "STUDENT SOCIETY",
       "href": "http://www.se.cuhk.edu.hk/~seemsoc",
       "kind": "homepage",
@@ -1046,7 +1046,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "INTRANET",
       "href": "http://www.se.cuhk.edu.hk/intranet",
       "kind": "cuhk_other",
@@ -1054,7 +1054,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "WEBMAIL",
       "href": "http://webmail.se.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -1062,7 +1062,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Contact Us",
       "href": "https://www.se.cuhk.edu.hk/contact",
       "kind": "cuhk_other",
@@ -1070,7 +1070,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Site Map",
       "href": "https://www.se.cuhk.edu.hk/sitemap",
       "kind": "cuhk_other",
@@ -1078,7 +1078,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Disclaimer",
       "href": "https://www.se.cuhk.edu.hk/disclaimer",
       "kind": "cuhk_other",
@@ -1086,7 +1086,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Privacy",
       "href": "https://www.se.cuhk.edu.hk/privacy",
       "kind": "cuhk_other",
@@ -1094,7 +1094,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "Department of Systems Engineering and Engineering Management",
       "href": "https://www.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -1102,105 +1102,233 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "anchor": "",
-      "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/#top",
+      "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/#top",
       "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Biography",
-      "href": "https://sites.google.com/view/lingfeili/biography",
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "CUHK Text Mining Group",
+      "href": "https://www1.se.cuhk.edu.hk/~textmine/",
       "kind": "homepage",
       "inside_chrome": true,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Grants",
-      "href": "https://sites.google.com/view/lingfeili/grants",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Research",
-      "href": "https://sites.google.com/view/lingfeili/research",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Publications",
-      "href": "https://sites.google.com/view/lingfeili/research/publications",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Working Papers",
-      "href": "https://sites.google.com/view/lingfeili/research/working-papers",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Students",
-      "href": "https://sites.google.com/view/lingfeili/students",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Prospective Students",
-      "href": "https://sites.google.com/view/lingfeili/students/prospective-students",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Former Students",
-      "href": "https://sites.google.com/view/lingfeili/students/former-students",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Teaching",
-      "href": "https://sites.google.com/view/lingfeili/teaching",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Google Scholar profile",
-      "href": "https://scholar.google.com/citations?user=TNEUu8gAAAAJ&hl=en",
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "DBLP",
+      "href": "https://dblp.org/pid/48/1707.html",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Journal of the Operational Research Society",
-      "href": "https://www.tandfonline.com/journals/tjor20",
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Google Scholar",
+      "href": "http://scholar.google.com/citations?user=ewA4NAcAAAAJ&hl=en",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/lingfeili/home",
-      "anchor": "Learn more",
-      "href": "https://www.google.com/policies/technologies/cookies/",
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Datasets for semi-structured data record detection",
+      "href": "https://www1.se.cuhk.edu.hk/~textmine/dataset/tweb-tb/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Datasets for enterprise entity retrieval",
+      "href": "https://www1.se.cuhk.edu.hk/~textmine/dataset/entity-retrieval/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Datasets for reader-aware multi-document summarization",
+      "href": "https://www1.se.cuhk.edu.hk/~textmine/dataset/ra-mds/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Source code for Web page segmentation",
+      "href": "https://www1.se.cuhk.edu.hk/~textmine/code/segmentation/",
+      "kind": "cuhk_other",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Junpeng LIU",
+      "href": "https://junpliu.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Chulun ZHOU",
+      "href": "https://encyclomen.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Ting XU",
+      "href": "https://mizar77.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Xinye LI",
+      "href": "https://asdfo123.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Sen YANG",
+      "href": "https://ringos.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Chang GAO",
+      "href": "https://gao-xiao-bai.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Weiwen XU",
+      "href": "https://wwxu21.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Yang DENG",
+      "href": "https://dengyang17.github.io",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Yifei YUAN",
+      "href": "https://yfyuan01.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Deng CAI",
+      "href": "https://jcyk.github.io",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Wenxuan ZHANG",
+      "href": "http://isakzhang.github.io",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Zihao FU",
+      "href": "https://www.mmll.cam.ac.uk/zf268",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Xin LI",
+      "href": "https://lixin4ever.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Qian YU",
+      "href": "http://yqpub.github.io",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Xinshi LIN",
+      "href": "http://linxinshi.net",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Piji LI",
+      "href": "http://lipiji.com/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Yinqing XU",
+      "href": "http://bohite.com/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Mohammad Shoaib JAMEEL",
+      "href": "https://www.southampton.ac.uk/people/5zdg5y/doctor-shoaib-jameel",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Lidong BING",
+      "href": "https://lidongbing.github.io/",
+      "kind": "external",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Tak Lam WONG",
+      "href": "http://home.ied.edu.hk/~tlwong/",
+      "kind": "homepage",
+      "inside_chrome": false,
+      "followed": false
+    },
+    {
+      "from": "https://www1.se.cuhk.edu.hk/~textmine/",
+      "anchor": "Chunliang LU",
+      "href": "http://chunlianglyu.com/",
       "kind": "external",
       "inside_chrome": false,
       "followed": false

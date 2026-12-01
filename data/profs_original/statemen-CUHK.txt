@@ -1,0 +1,28 @@
+CUHK — 10 supervisors
+Source: public CUHK department pages, fetched 2026-12-01.
+
+Lam, Wai
+https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/
+Cheng, Hong
+https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/
+Wang, Junhui
+https://www.sta.cuhk.edu.hk/peoples/jwang/
+Li, Gen
+https://www.sta.cuhk.edu.hk/peoples/ligen/
+Cheng, James
+https://www.cse.cuhk.edu.hk/~jcheng/
+Li, Lingfei
+https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/
+Gao, Xuefeng
+https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/
+Yang, Chen
+https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/
+Jia, Yanwei
+https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/
+Wong, Hoi Ying
+https://www.sta.cuhk.edu.hk/peoples/hywong/
+
+Hyperlinks are not lost to copy-and-paste: data/snapshots/ holds the raw
+HTML of every page, and researchfit/tools/to_team_format.py renders these
+.txt files from it, emitting each link as [anchor](url).
+Re-run: python researchfit/tools/archive_profs.py fetch && python researchfit/tools/to_team_format.py

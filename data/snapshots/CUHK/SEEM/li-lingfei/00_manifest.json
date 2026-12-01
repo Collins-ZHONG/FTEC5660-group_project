@@ -1,12 +1,12 @@
 {
-  "id": "cuhk-seem-jia-yanwei",
-  "name_en": "Prof. JIA, Yanwei",
-  "name_zh": "賈顏瑋",
+  "id": "cuhk-seem-li-lingfei",
+  "name_en": "Prof. LI, Lingfei",
+  "name_zh": "李凌飛",
   "university": "CUHK",
   "department": "SEEM",
   "bucket": "fintech",
-  "folder": "profs_original/CUHK/SEEM/jia-yanwei",
-  "built_at": "2026-12-01T17:16:10+08:00",
+  "folder": "data/snapshots/CUHK/SEEM/li-lingfei",
+  "built_at": "2026-12-01T17:15:45+08:00",
   "policy": {
     "follow_depth": 1,
     "max_extra_pages": 3,
@@ -18,61 +18,43 @@
     {
       "n": 1,
       "role": "profile",
-      "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
-      "final_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "final_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "status": 200,
-      "bytes": 112813,
-      "fetched_at": "2026-12-01T17:16:12+08:00",
-      "title": "Prof. JIA, Yanwei 賈 顏 瑋 教授 - Department of Systems Engineering and Engineering Management, CUHK",
-      "sha256": "229eea9c64c35c71c016ff423125d378cfb1b8b3c29174d74d5990cf99dbde98",
+      "bytes": 114053,
+      "fetched_at": "2026-12-01T17:15:47+08:00",
+      "title": "Prof. LI, Lingfei 李 凌 飛 教授 - Department of Systems Engineering and Engineering Management, CUHK",
+      "sha256": "a418eb364f80ea7c0e59ed8b6b642e5db56baee130a3cd33e3739f7098f1cfb3",
       "html": "01_profile.html",
       "text": "01_profile.txt",
       "main_text": "01_profile.main.txt",
-      "chars_full": 8328,
-      "chars_main": 2197,
+      "chars_full": 9614,
+      "chars_main": 3483,
       "chrome_strip": "ok",
       "links_found": 245
     },
     {
       "n": 2,
       "role": "lab",
-      "url": "https://sites.google.com/view/yanwei-jia",
-      "final_url": "https://sites.google.com/view/yanwei-jia",
+      "url": "https://sites.google.com/view/lingfeili/home",
+      "final_url": "https://sites.google.com/view/lingfeili/home",
       "status": 200,
-      "bytes": 129005,
-      "fetched_at": "2026-12-01T17:16:15+08:00",
-      "title": "Yanwei Jia's Homepage",
-      "sha256": "aac9a130702db102fdaeea728273df961bfccc6204c722091f43f3880323a5f2",
+      "bytes": 114814,
+      "fetched_at": "2026-12-01T17:15:51+08:00",
+      "title": "Lingfei Li",
+      "sha256": "d5db2ab0465aeb0bbf6bb19cc9f2e583d85e5521f5e767d994396b1d6dfe1c44",
       "html": "02_lab.html",
       "text": "02_lab.txt",
       "main_text": "02_lab.main.txt",
-      "chars_full": 2681,
-      "chars_main": 2596,
+      "chars_full": 841,
+      "chars_main": 705,
       "chrome_strip": "ok",
-      "links_found": 16
-    },
-    {
-      "n": 3,
-      "role": "cited",
-      "url": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
-      "final_url": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
-      "status": 200,
-      "bytes": 127674,
-      "fetched_at": "2026-12-01T17:16:19+08:00",
-      "title": "Prof. JIA Yanwei was awarded the 2026 INFORMS Early Career Award in Financial Engineering and FinTech - Department of Systems Engineering and Engineering Management, CUHK",
-      "sha256": "8abb509db0df3ed0aaccbc6a91ede5192a5abb6d90139f534db10618f79766b0",
-      "html": "03_cited.html",
-      "text": "03_cited.txt",
-      "main_text": "03_cited.main.txt",
-      "chars_full": 6814,
-      "chars_main": 6814,
-      "chrome_strip": "fallback_full",
-      "links_found": 249
+      "links_found": 15
     }
   ],
   "link_index": [
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "CUHK",
       "href": "https://www.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -80,7 +62,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "ENG. FACULTY",
       "href": "https://www.erg.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -88,7 +70,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "CUSIS",
       "href": "https://portal.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -96,7 +78,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "WebMail",
       "href": "http://webmail.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -104,7 +86,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "INTRANET",
       "href": "https://www.se.cuhk.edu.hk/intranet",
       "kind": "cuhk_other",
@@ -112,7 +94,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "STAFF-ONLY",
       "href": "https://www-ssl.se.cuhk.edu.hk/seem-staffonly/index.php/Main_Page",
       "kind": "cuhk_other",
@@ -120,7 +102,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "SITEMAP",
       "href": "https://www.se.cuhk.edu.hk/sitemap/",
       "kind": "cuhk_other",
@@ -128,7 +110,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "https://www.youtube.com/channel/UCPVHb7-moMENQVMjORw5tZw",
       "kind": "external",
@@ -136,7 +118,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "mailto:dept%5BNO%20SPAM%5D@se.cuhk.edu.hk",
       "kind": "external",
@@ -144,7 +126,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -152,7 +134,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "About Us",
       "href": "https://www.se.cuhk.edu.hk/about-us/",
       "kind": "cuhk_other",
@@ -160,7 +142,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "The Department",
       "href": "https://www.se.cuhk.edu.hk/about-us/welcome/",
       "kind": "cuhk_other",
@@ -168,7 +150,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "SEEM Mission Statement",
       "href": "https://www.se.cuhk.edu.hk/about-us/mission/",
       "kind": "cuhk_other",
@@ -176,7 +158,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Accolades",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/",
       "kind": "cuhk_other",
@@ -184,7 +166,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Students",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/students/",
       "kind": "cuhk_other",
@@ -192,7 +174,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Faculty",
       "href": "https://www.se.cuhk.edu.hk/about-us/accolades/faculty/",
       "kind": "cuhk_other",
@@ -200,7 +182,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Advisory Committee",
       "href": "https://www.se.cuhk.edu.hk/about-us/advisory-committee/",
       "kind": "cuhk_other",
@@ -208,7 +190,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Scope of Research and Education",
       "href": "https://www.se.cuhk.edu.hk/about-us/scope-of-research-and-education/",
       "kind": "cuhk_other",
@@ -216,7 +198,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "People",
       "href": "https://www.se.cuhk.edu.hk/people/",
       "kind": "cuhk_other",
@@ -224,7 +206,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Academic Staff",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/",
       "kind": "cuhk_other",
@@ -232,7 +214,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. AHN, Dohyun 安 濤 賢 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-ahn-dohyun/",
       "kind": "cuhk_other",
@@ -240,7 +222,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. CHEN, Nan 陳 南 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-chen-nan/",
       "kind": "cuhk_other",
@@ -248,7 +230,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. CHENG, Hong 程 鴻 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/",
       "kind": "cuhk_other",
@@ -256,7 +238,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. GAO, Xuefeng 高 雪 峰 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-gao-xuefeng/",
       "kind": "cuhk_other",
@@ -264,7 +246,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. HE, Xuedong 何 雪 冬 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-he-xuedong/",
       "kind": "cuhk_other",
@@ -272,7 +254,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Dr. HO, Sin Cheung 何 倩 璋 博 士",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/dr-ho-sin-cheung/",
       "kind": "cuhk_other",
@@ -280,7 +262,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. JIA, Yanwei 賈 顏 瑋 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
       "kind": "cuhk_other",
@@ -288,7 +270,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LAM, Wai 林 偉 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/",
       "kind": "cuhk_other",
@@ -296,7 +278,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LIANG, Bin 梁 斌 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liang-bin/",
       "kind": "cuhk_other",
@@ -304,7 +286,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LI, Lingfei 李 凌 飛 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "kind": "cuhk_other",
@@ -312,7 +294,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LIU, Weiliang 劉 偉 亮 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liu-weiliang/",
       "kind": "cuhk_other",
@@ -320,7 +302,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LIU, Xunying 劉 循 英 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-liu-xunying/",
       "kind": "cuhk_other",
@@ -328,7 +310,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LONG, Zhuoyu, Daniel 龍 卓 瑜 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-long-zhuoyu-daniel/",
       "kind": "cuhk_other",
@@ -336,7 +318,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. MENG, Mei Ling, Helen 蒙 美 玲 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-meng-mei-ling-helen/",
       "kind": "cuhk_other",
@@ -344,7 +326,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Dr. NG, Chi Kong 伍 志 剛 博 士",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/dr-ng-chi-kong/",
       "kind": "cuhk_other",
@@ -352,7 +334,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. SO, Man Cho, Anthony 蘇 文 藻 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-so-man-cho-anthony/",
       "kind": "cuhk_other",
@@ -360,7 +342,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. NGUYEN, Viet Anh 阮 越 英 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-viet-anh-nguyen/",
       "kind": "cuhk_other",
@@ -368,7 +350,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. WAI, Hoi To 韋 凱 滔 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wai-hoi-to/",
       "kind": "cuhk_other",
@@ -376,7 +358,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. WANG, Liming 汪 黎 明 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wang-liming/",
       "kind": "cuhk_other",
@@ -384,7 +366,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. WANG, Sibo 王 思 博 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wang-sibo/",
       "kind": "cuhk_other",
@@ -392,7 +374,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. WONG, Kam Fai 黃 錦 輝 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wong-kam-fai/",
       "kind": "cuhk_other",
@@ -400,7 +382,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. WU, Xixin 吳 錫 欣 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-wu-xixin/",
       "kind": "cuhk_other",
@@ -408,7 +390,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. XU, Huifu 徐 慧 福 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-xu-huifu/",
       "kind": "cuhk_other",
@@ -416,7 +398,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. YANG, Chen 楊 晨 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yang-chen/",
       "kind": "cuhk_other",
@@ -424,7 +406,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Professional Staff",
       "href": "https://www.se.cuhk.edu.hk/people/professional-staff/",
       "kind": "cuhk_other",
@@ -432,7 +414,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. CHAN, Chun Kwong 陳 俊 光 教授",
       "href": "https://www.se.cuhk.edu.hk/people/professional-staff/prof-chan-chun-kwong/",
       "kind": "cuhk_other",
@@ -440,7 +422,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Honorary Appointments",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/",
       "kind": "cuhk_other",
@@ -448,7 +430,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. CAI, Xiaoqiang 蔡 小 強 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-cai-xiaoqiang/",
       "kind": "cuhk_other",
@@ -456,7 +438,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. GONG, Xiting 龔 錫 挺 教 授",
       "href": "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
       "kind": "cuhk_other",
@@ -464,7 +446,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LEE, Ho Man, Jimmy 李 浩 文 教 授",
       "href": "http://www.cse.cuhk.edu.hk/~jlee/",
       "kind": "homepage",
@@ -472,7 +454,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. HON, Hsiao Wuen 洪 小 文 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-hon-hsiao-wuen/",
       "kind": "cuhk_other",
@@ -480,7 +462,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LEUNG, May Yee, Janny 梁 美 兒 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-leung-may-yee-janny/",
       "kind": "cuhk_other",
@@ -488,7 +470,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LUM, Yu Sun, Vincent 林 耀 燊 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-lum-yu-sun-vincent/",
       "kind": "cuhk_other",
@@ -496,7 +478,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. LUO, Zhi Quan, Tom 羅 智 泉 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-luo-zhi-quan-tom/",
       "kind": "cuhk_other",
@@ -504,7 +486,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. WONG, Wing Shing 黃 永 成 教 授",
       "href": "http://www.ie.cuhk.edu.hk/people/wing.shtml",
       "kind": "cuhk_other",
@@ -512,7 +494,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. YAN Houmin 嚴 厚 民 教授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/prof-yan-houmin/",
       "kind": "cuhk_other",
@@ -520,7 +502,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. YU, Xu, Jeffrey 于 旭 教授",
       "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/",
       "kind": "cuhk_other",
@@ -528,7 +510,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Prof. ZHOU, Xiang, Sean 周 翔 教 授",
       "href": "https://www.se.cuhk.edu.hk/people/honorary-appointments/zhou-xiang-sean/",
       "kind": "cuhk_other",
@@ -536,7 +518,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Administrative Staff",
       "href": "https://www.se.cuhk.edu.hk/people/administrative-staff/",
       "kind": "cuhk_other",
@@ -544,7 +526,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Technical Support Staff",
       "href": "https://www.se.cuhk.edu.hk/people/technical-support-staff/",
       "kind": "cuhk_other",
@@ -552,7 +534,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/",
       "kind": "cuhk_other",
@@ -560,7 +542,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Undergraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/",
       "kind": "cuhk_other",
@@ -568,7 +550,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "FINTECH Undergraduate Programme",
       "href": "https://fintech.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -576,7 +558,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "SEEM Undergraduate Programme",
       "href": "https://seem.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -584,7 +566,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Minor Programme in LSCM",
       "href": "https://seem.se.cuhk.edu.hk/programme/minor-in-lscm/",
       "kind": "cuhk_other",
@@ -592,7 +574,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -600,7 +582,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Research Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -608,7 +590,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Message from the Head of Graduate Division",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/message-from-the-head-of-graduate-division/",
       "kind": "cuhk_other",
@@ -616,7 +598,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Qualifications for Admission",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission/",
       "kind": "cuhk_other",
@@ -624,7 +606,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Graduate School’s English Language Proficiency Requirement",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission/graduate-schools-english-language-proficiency-requirement/",
       "kind": "cuhk_other",
@@ -632,7 +614,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "General Information",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/general-information/",
       "kind": "cuhk_other",
@@ -640,7 +622,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "M.Phil.–Ph.D. Programme : Graduate Courses",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-ph-d-programme-graduate-courses/",
       "kind": "cuhk_other",
@@ -648,7 +630,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "M.Phil. Stream",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-stream/",
       "kind": "cuhk_other",
@@ -656,7 +638,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Ph.D. Stream",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/ph-d-stream/",
       "kind": "cuhk_other",
@@ -664,7 +646,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "M.Phil.–Ph.D. Programme : Finanical Aid",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-ph-d-programme-finanical-aid/",
       "kind": "cuhk_other",
@@ -672,7 +654,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Postgraduate Programmes : Tuition Fees",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/postgraduate-programmes-tuition-fees/",
       "kind": "cuhk_other",
@@ -680,7 +662,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Relaxation of Employment Restriction for Non-local Students",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/relaxation-of-employment-restriction-for-non-local-students/",
       "kind": "cuhk_other",
@@ -688,7 +670,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Taught Postgraduate Programmes",
       "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/taught-postgraduate-programmes/",
       "kind": "cuhk_other",
@@ -696,7 +678,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "M.Sc. Programme in SEEM",
       "href": "https://msc-seem.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -704,7 +686,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "M.Sc. Programme in E-Commerce and Logistics Technologies",
       "href": "http://www.logitsco.cuhk.edu.hk/msc-ecommerce/index.htm",
       "kind": "cuhk_other",
@@ -712,7 +694,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Student Life",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/",
       "kind": "cuhk_other",
@@ -720,7 +702,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Internship Sharing",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/internship-sharing/",
       "kind": "cuhk_other",
@@ -728,7 +710,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Exchange Sharing",
       "href": "https://www.se.cuhk.edu.hk/programmes/undergraduate-programmes/students-life/exchange-sharing/",
       "kind": "cuhk_other",
@@ -736,7 +718,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Research",
       "href": "https://www.se.cuhk.edu.hk/research/",
       "kind": "cuhk_other",
@@ -744,7 +726,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Financial Engineering",
       "href": "https://www.se.cuhk.edu.hk/research/financial-engineering/",
       "kind": "cuhk_other",
@@ -752,7 +734,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Information Systems",
       "href": "https://www.se.cuhk.edu.hk/research/information-systems/",
       "kind": "cuhk_other",
@@ -760,7 +742,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Logistics and Supply Chain Management",
       "href": "https://www.se.cuhk.edu.hk/research/logistics-and-supply-chain-management/",
       "kind": "cuhk_other",
@@ -768,7 +750,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Operations Research",
       "href": "https://www.se.cuhk.edu.hk/research/operations-research/",
       "kind": "cuhk_other",
@@ -776,7 +758,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Service Engineering and Management",
       "href": "https://www.se.cuhk.edu.hk/research/service-engineering-and-management/",
       "kind": "cuhk_other",
@@ -784,7 +766,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Project Demos",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/",
       "kind": "cuhk_other",
@@ -792,7 +774,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "ACT: Automatic Chinese Typo Detection System",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/act-automatic-chinese-typo-detection-system/",
       "kind": "cuhk_other",
@@ -800,7 +782,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "RoboAdvisor",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/roboadvisor/",
       "kind": "cuhk_other",
@@ -808,7 +790,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Smart City",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/smart-city/",
       "kind": "cuhk_other",
@@ -816,7 +798,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Video analytics for trolley tracking and management at Hong Kong International Airport",
       "href": "https://www.se.cuhk.edu.hk/research/project-demos/video-analytics-for-trolley-tracking-and-management-at-hong-kong-international-airport/",
       "kind": "cuhk_other",
@@ -824,7 +806,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Smart traffic lights system",
       "href": "http://www.cpr.cuhk.edu.hk/cutv/detail/1049?lang=en",
       "kind": "cuhk_other",
@@ -832,7 +814,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Laboratories",
       "href": "https://www.se.cuhk.edu.hk/laboratories/",
       "kind": "cuhk_other",
@@ -840,7 +822,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "E-Services Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/e-services-laboratory/",
       "kind": "cuhk_other",
@@ -848,7 +830,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Financial Engineering Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/financial-engineering-laboratory/",
       "kind": "cuhk_other",
@@ -856,7 +838,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Human-Computer Communications Laboratory",
       "href": "https://www.se.cuhk.edu.hk/laboratories/human-computer-communications-laboratory/",
       "kind": "cuhk_other",
@@ -864,7 +846,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Information Systems Laboratory (Key Laboratory of High Confidence Software Technologies)",
       "href": "https://www.se.cuhk.edu.hk/laboratories/information-systems-laboratory-key-laboratory-of-high-confidence-software-technologies/",
       "kind": "cuhk_other",
@@ -872,7 +854,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "News",
       "href": "https://www.se.cuhk.edu.hk/news-events/",
       "kind": "cuhk_other",
@@ -880,7 +862,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Recent News",
       "href": "https://www.se.cuhk.edu.hk/news-events/recent-news/",
       "kind": "cuhk_other",
@@ -888,7 +870,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "News Archive",
       "href": "https://www.se.cuhk.edu.hk/news-events/news-archive/",
       "kind": "cuhk_other",
@@ -896,7 +878,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Seminar",
       "href": "http://seminar.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -904,7 +886,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Scholarships",
       "href": "https://www.se.cuhk.edu.hk/news-events/scholarships/",
       "kind": "cuhk_other",
@@ -912,7 +894,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Activities Gallery",
       "href": "http://gallery.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -920,7 +902,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Careers",
       "href": "https://www.se.cuhk.edu.hk/careers/",
       "kind": "cuhk_other",
@@ -928,7 +910,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Placement and Internship Programme",
       "href": "https://www.se.cuhk.edu.hk/careers/placement-and-internship-programme/",
       "kind": "cuhk_other",
@@ -936,7 +918,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Industry-type Final Year Projects",
       "href": "https://www.se.cuhk.edu.hk/careers/industry-type-final-year-projects/",
       "kind": "cuhk_other",
@@ -944,7 +926,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Careers of Systems Engineers",
       "href": "https://www.se.cuhk.edu.hk/careers/careers-of-systems-engineers/",
       "kind": "cuhk_other",
@@ -952,7 +934,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Listen to industry leaders…",
       "href": "https://www.se.cuhk.edu.hk/careers/listen-to-industry-leaders/",
       "kind": "cuhk_other",
@@ -960,7 +942,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Testimonials",
       "href": "https://www.se.cuhk.edu.hk/careers/testimonials/",
       "kind": "cuhk_other",
@@ -968,7 +950,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Apply",
       "href": "https://www.se.cuhk.edu.hk/looking-for-a-study-programme/",
       "kind": "cuhk_other",
@@ -976,7 +958,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Job Vacancies",
       "href": "https://www.se.cuhk.edu.hk/news-events/job-opportunities/",
       "kind": "recruitment",
@@ -984,23 +966,23 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
-      "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2023/09/ywjia-profile.jpg",
+      "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2019/06/lfli.png",
       "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
-      "anchor": "Prof. Jia’s personal home page",
-      "href": "https://sites.google.com/view/yanwei-jia",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
+      "anchor": "Prof . Li’s personal home page",
+      "href": "https://sites.google.com/view/lingfeili/home",
       "kind": "homepage",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2026/10/26-SEEM-FinTech-Leaflet_final.pdf",
       "kind": "cuhk_other",
@@ -1008,7 +990,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/wp-content/uploads/2026/10/26-SEEM-Leaflet_final.pdf",
       "kind": "cuhk_other",
@@ -1016,7 +998,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/prof-liu-weiliang-has-received-the-2026-informs-service-science-best-cluster-paper-award/",
       "kind": "cuhk_other",
@@ -1024,7 +1006,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
       "kind": "cuhk_other",
@@ -1032,7 +1014,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
       "href": "https://www.se.cuhk.edu.hk/fintech-competition-2026/",
       "kind": "cuhk_other",
@@ -1040,7 +1022,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "The Chinese University of Hong Kong",
       "href": "https://www.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -1048,7 +1030,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "The Faculty of Engineering",
       "href": "https://www.erg.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -1056,7 +1038,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "STUDENT SOCIETY",
       "href": "http://www.se.cuhk.edu.hk/~seemsoc",
       "kind": "homepage",
@@ -1064,7 +1046,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "INTRANET",
       "href": "http://www.se.cuhk.edu.hk/intranet",
       "kind": "cuhk_other",
@@ -1072,7 +1054,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "WEBMAIL",
       "href": "http://webmail.se.cuhk.edu.hk/",
       "kind": "cuhk_other",
@@ -1080,7 +1062,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Contact Us",
       "href": "https://www.se.cuhk.edu.hk/contact",
       "kind": "cuhk_other",
@@ -1088,7 +1070,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Site Map",
       "href": "https://www.se.cuhk.edu.hk/sitemap",
       "kind": "cuhk_other",
@@ -1096,7 +1078,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Disclaimer",
       "href": "https://www.se.cuhk.edu.hk/disclaimer",
       "kind": "cuhk_other",
@@ -1104,7 +1086,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Privacy",
       "href": "https://www.se.cuhk.edu.hk/privacy",
       "kind": "cuhk_other",
@@ -1112,7 +1094,7 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "Department of Systems Engineering and Engineering Management",
       "href": "https://www.se.cuhk.edu.hk",
       "kind": "cuhk_other",
@@ -1120,146 +1102,106 @@
       "followed": false
     },
     {
-      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+      "from": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/",
       "anchor": "",
-      "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/#top",
+      "href": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-li-lingfei/#top",
       "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "Yanwei Jia's Homepage",
-      "href": "https://sites.google.com/view/yanwei-jia/home",
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Biography",
+      "href": "https://sites.google.com/view/lingfeili/biography",
       "kind": "homepage",
       "inside_chrome": true,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/yanwei-jia",
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Grants",
+      "href": "https://sites.google.com/view/lingfeili/grants",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/view/lingfeili/home",
       "anchor": "Research",
-      "href": "https://sites.google.com/view/yanwei-jia/home/research",
+      "href": "https://sites.google.com/view/lingfeili/research",
       "kind": "homepage",
       "inside_chrome": true,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/yanwei-jia",
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Publications",
+      "href": "https://sites.google.com/view/lingfeili/research/publications",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Working Papers",
+      "href": "https://sites.google.com/view/lingfeili/research/working-papers",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Students",
+      "href": "https://sites.google.com/view/lingfeili/students",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Prospective Students",
+      "href": "https://sites.google.com/view/lingfeili/students/prospective-students",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Former Students",
+      "href": "https://sites.google.com/view/lingfeili/students/former-students",
+      "kind": "homepage",
+      "inside_chrome": true,
+      "followed": false
+    },
+    {
+      "from": "https://sites.google.com/view/lingfeili/home",
       "anchor": "Teaching",
-      "href": "https://sites.google.com/view/yanwei-jia/home/teaching",
+      "href": "https://sites.google.com/view/lingfeili/teaching",
       "kind": "homepage",
       "inside_chrome": true,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "Interactive Tools",
-      "href": "https://sites.google.com/view/yanwei-jia/home/interactive-tools",
-      "kind": "homepage",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "",
-      "href": "https://sites.google.com/view/yanwei-jia#h.60nk8lu17445",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "",
-      "href": "https://sites.google.com/view/yanwei-jia#h.yp1o7b5mwqy",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "",
-      "href": "https://sites.google.com/view/yanwei-jia#h.14mevtyg5jsp",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "",
-      "href": "https://sites.google.com/view/yanwei-jia#h.fp91cv8cgdlm",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "2026 INFORMS Early Career Award in Financial Engineering and FinTech",
-      "href": "https://connect.informs.org/finance/home",
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Google Scholar profile",
+      "href": "https://scholar.google.com/citations?user=TNEUu8gAAAAJ&hl=en",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "Bachelier Finance Society Junior Scholar Paper Award",
-      "href": "https://www.bachelierfinance.org/bachelier-finance-society-junior-scholar-award",
+      "from": "https://sites.google.com/view/lingfeili/home",
+      "anchor": "Journal of the Operational Research Society",
+      "href": "https://www.tandfonline.com/journals/tjor20",
       "kind": "external",
       "inside_chrome": false,
       "followed": false
     },
     {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "INFORMS Decision Analysis Society 2020 Student Paper Award Runner-up",
-      "href": "https://www.informs.org/Recognizing-Excellence/Community-Prizes/Decision-Analysis-Society/DAS-Student-Paper-Award",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/yanwei-jia",
-      "anchor": "",
-      "href": "https://sites.google.com/view/yanwei-jia#h.xkezbcwx2xiq",
-      "kind": "homepage",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://sites.google.com/view/yanwei-jia",
+      "from": "https://sites.google.com/view/lingfeili/home",
       "anchor": "Learn more",
       "href": "https://www.google.com/policies/technologies/cookies/",
       "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
-      "anchor": "seadmin",
-      "href": "https://www.se.cuhk.edu.hk/author/seadmin/",
-      "kind": "cuhk_other",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
-      "anchor": "News",
-      "href": "https://www.se.cuhk.edu.hk/category/news/",
-      "kind": "cuhk_other",
-      "inside_chrome": true,
-      "followed": false
-    },
-    {
-      "from": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
-      "anchor": "2026 INFORMS Conference on Financial Engineering and Fintech",
-      "href": "https://www.stevens.edu/craft/2026-informs-conference-on-financial-engineering-and-fintech",
-      "kind": "external",
-      "inside_chrome": false,
-      "followed": false
-    },
-    {
-      "from": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/",
-      "anchor": "",
-      "href": "https://www.se.cuhk.edu.hk/prof-jia-yanwei-was-awarded-the-2026-informs-early-career-award-in-financial-engineering-and-fintech/#top",
-      "kind": "cuhk_other",
       "inside_chrome": false,
       "followed": false
     }

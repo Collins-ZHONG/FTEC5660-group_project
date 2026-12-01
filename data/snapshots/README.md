@@ -1,4 +1,4 @@
-# profs_original — 原始网页快照库
+# data/snapshots — 原始网页快照库
 
 这个文件夹**不是**手抄的笔记，而是**可复核的证据存档**。规则只有一条：
 
@@ -6,6 +6,15 @@
 > 任何写进产品的引文，都必须能在这里指出它来自哪个 URL 的哪个文件。
 
 采集日期：2026-12-01｜10 位 CUHK 教授｜26 个快照｜3.6 MB
+
+它与旁边 [`../profs_original/`](../profs_original/) 的关系：
+
+| 目录 | 形态 | 用途 |
+|---|---|---|
+| `data/profs_original/` | 一人一个 `.txt`（团队格式，含内联链接） | 人读、协作、组内共享 |
+| `data/snapshots/`（本目录） | 原始 HTML + manifest + sha256 | 机器校验、引文回溯、重跑 |
+
+`.txt` 是由本目录的 HTML **自动渲染**出来的（`researchfit/tools/to_team_format.py`），不是手抄的。
 
 ---
 
@@ -21,7 +30,7 @@
 ## 目录结构
 
 ```
-profs_original/
+data/snapshots/
 └── CUHK/
     ├── SEEM/                        # 院系
     │   └── lam-wai/                 # 一位教授一个文件夹（与 corpus 的 id 对应）
@@ -77,9 +86,11 @@ profs_original/
 ## 重跑方式
 
 ```bash
-python researchfit/tools/archive_profs.py fetch              # 全部 10 人
+python researchfit/tools/archive_profs.py fetch              # 抓取并更新快照
 python researchfit/tools/archive_profs.py fetch --only cuhk-seem-lam-wai
 python researchfit/tools/archive_profs.py verify            # 校验所有引文
+
+python researchfit/tools/to_team_format.py                  # 渲染成 data/profs_original/*.txt
 ```
 
 只依赖 Python 标准库。注意：这台机器上 `PowerShell Invoke-WebRequest` 和 `curl` 都被网络层挡住，**只有 Python 能出网**，所以别用 pwsh 手搓抓取。

@@ -56,7 +56,7 @@ James CHENG 的页面写：「Graduate student recruitment (for August 2027 entr
 
 ## 四、原始快照与引文校验
 
-每位教授的原始网页已存到 [`profs_original/`](../../profs_original/README.md)：一个 URL 一个快照（`.html` 原始字节 + `.txt` 全文 + `.main.txt` 去导航正文 + `00_manifest.json` 记录状态码/sha256/抓取时间/链接图），共 26 个快照、3.6 MB。
+每位教授的原始网页已存到 [`data/snapshots/`](../../data/snapshots/README.md)：一个 URL 一个快照（`.html` 原始字节 + `.txt` 全文 + `.main.txt` 去导航正文 + `00_manifest.json` 记录状态码/sha256/抓取时间/链接图），共 26 个快照、3.6 MB。团队格式的 `data/profs_original/CUHK-*.txt` 由这些快照自动渲染（`tools/to_team_format.py`），不是手抄。
 
 `python researchfit/tools/archive_profs.py verify` 的结果：**12 条引文全部通过**，且每条都命中它**自己声明的那个 URL**（不是文件夹里任意一页）。
 

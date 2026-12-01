@@ -2,7 +2,7 @@
 # ORDER MATTERS: in .gitattributes the LAST matching pattern wins, so the
 # general rule must come first and the snapshot override last.
 #
-# Every profs_original/**/00_manifest.json stores a sha256 computed over the
+# Every data/snapshots/**/00_manifest.json stores a sha256 computed over the
 # file as it existed on disk at fetch time. With core.autocrlf=true a normal
 # checkout rewrites LF -> CRLF, the hash no longer matches, and the evidence
 # chain breaks for everyone who did not do the fetching. "-text" disables all
@@ -13,4 +13,11 @@
 * text=auto
 
 # Snapshots stay byte-exact.
-profs_original/** -text
+data/snapshots/** -text
+
+# These .txt files are generated on every run by researchfit/tools/to_team_format.py
+# and written with LF. Without -text every regeneration would look like a diff
+# (LF in the working copy vs CRLF on checkout), so the "rebuild changes nothing"
+# check would never pass.
+data/profs_original/CUHK-*.txt -text
+data/profs_original/statemen-CUHK.txt -text

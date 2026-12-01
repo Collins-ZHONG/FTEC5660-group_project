@@ -5,7 +5,7 @@
   "university": "CUHK",
   "department": "CSE",
   "bucket": "data_science",
-  "folder": "profs_original/CUHK/CSE/cheng-james",
+  "folder": "data/snapshots/CUHK/CSE/cheng-james",
   "built_at": "2026-12-01T17:15:33+08:00",
   "policy": {
     "follow_depth": 1,

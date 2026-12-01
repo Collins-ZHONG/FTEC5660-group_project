@@ -1,0 +1,85 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.67in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=*,nosep,topsep=2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\question}[2]{\par\vspace{5pt}\textbf{Q#1. #2}\par\vspace{1pt}}
+
+\begin{document}
+\begin{center}
+{\Large\bfseries ResearchFit: Evidence-Grounded Supervisor Matching}\\[3pt]
+{\small FTEC5660: Agentic AI for Business and FinTech\quad |\quad Project Planning}
+\end{center}
+\vspace{-7pt}
+
+\question{1}{Members}
+\begin{tabular}{@{}ll@{}}
+\textbf{Name} & \textbf{Student ID} \\
+CAI, Yuquan & 1155268225 \\
+SUN, Yusu & 1155267751 \\
+ZHONG, Zewei & 1155272720
+\end{tabular}
+
+\question{2}{Project in one sentence}
+We aim to help students seeking research postgraduate study or research assistant (RA) opportunities in Hong Kong overcome fragmented supervisor information and difficult fit assessment, so that they can prepare an evidence-backed shortlist and personalized outreach drafts in less time, without unsupported factual claims.
+
+\question{3}{Ideal customer profile}
+Our primary customer segment is undergraduate and master's students preparing to contact potential supervisors in FinTech-related data science research at Hong Kong universities. They have a CV and some coursework or project experience, but limited familiarity with individual laboratories and research agendas. They manage applications themselves, work within an application cycle, and must assess research relevance under time and information constraints. The initial prototype will cover a small, curated set of supervisors at selected Hong Kong universities rather than all disciplines or destinations. Taught master's programme matching is outside the initial scope.
+
+\question{4}{Customer task, workflow, and required outcome}
+Students need to identify whom to contact, understand why their background is relevant, and explain that connection accurately. The problem occurs between choosing a broad research direction and writing the first outreach message: students must move among university pages, laboratory websites, and publications, then connect those materials to their own experience.
+
+The intended outcome is a shortlist the student can inspect and defend. Each recommendation will link a specific CV experience to a documented research topic or method, identify preparation gaps, and distinguish research fit from publicly stated recruitment availability. Missing recruitment information will be labelled ``unknown,'' not interpreted as an available position.
+
+The prototype workflow is: upload a CV; confirm extracted facts and preferences; review ranked candidates and source evidence; select a contact purpose and supporting research; and generate an editable English draft with a Chinese counterpart. Chinese edits will update the English version on request, with changes highlighted. Students retain responsibility for review and sending.
+
+\question{5}{One or two most important pain points}
+\textbf{Fragmented information and repeated screening.} Students may repeatedly inspect heterogeneous pages to establish research relevance and opportunity status. The hypothesized cost is time spent per usable candidate and missed relevant candidates. Frequency and magnitude remain unverified; we will measure them through recent application walkthroughs and timed prototype tasks.
+
+\textbf{Difficulty producing specific, accurate outreach.} Students may struggle to connect their actual experience to a supervisor's work without generic language, misinterpreted papers, or unsupported claims. The hypothesized consequence is additional revision effort and weaker communication. We will measure unsupported factual claims, source correctness, and the revisions required before a student considers a draft usable. We will not claim improved admission outcomes from these measures.
+
+\newpage
+
+\question{6}{Payer, purchase decision, and incentive}
+Primary payer: the student, who decides alone in the week before the first email; there is no procurement. The money comes from the same discretionary pool that covers IELTS retakes, CV editing and, for taught-master's applications, agency fees of roughly HKD 8,000--30,000---a reference price we will verify with two agencies, not evidence of willingness to pay. A HKD 300--800 one-off fits inside that pool; above about HKD 1,000 the decision usually involves a parent, which caps the price.
+
+Incentive: 25--50 hours saved and a shortlist that survives a professor's questions. Test: 20 seats at HKD 99 before the full build, paid conversions counted.
+
+\question{7}{Early prototype users and access}
+We plan to recruit approximately five to eight students who have recently contacted, or are preparing to contact, Hong Kong research supervisors. Potential channels include CUHK/CUHKSZ classmates, alumni, and student application groups accessible to team members. These are proposed recruitment channels, not confirmed participants. With consent, participants will review recommendations based on their backgrounds and give repeated feedback on shortlist relevance, evidence clarity, and draft usability. CVs will be used only with permission, and unnecessary personal identifiers will be excluded from matching inputs.
+
+\question{8}{Evidence and validation plan}
+At this stage, the proposal is a working hypothesis informed by team discussion; we have not yet completed customer interviews, timed workflow observations, or payment tests. Claims about time burden, outreach frequency, willingness to pay, and dissatisfaction with alternatives are therefore assumptions.
+
+We will first ask target users to reconstruct a recent supervisor search using their actual search notes or drafts where available. We will then compare manual preparation with the prototype on comparable tasks. Measures will include time to a usable shortlist, user-judged candidate relevance, accuracy of cited evidence, and substantive draft revisions. Task order will be varied where feasible. A small pilot will support iteration, not population-level or causal claims. We will separately ask users to choose between a free manual workflow and a concretely priced offer to obtain preliminary pricing feedback.
+
+\question{9}{Up to three important alternatives}
+\begin{itemize}
+\item \textbf{Manual research and spreadsheets:} university and laboratory pages, publication searches, saved links, and personal tracking sheets. We will investigate which sources students actually use and what they record.
+\item \textbf{General-purpose AI assistants:} students may paste CVs and research descriptions into a chatbot for comparison or writing help. We will test whether our evidence-linked workflow adds value over this baseline.
+\item \textbf{Human advice:} peers, senior students, academic advisers, or paid consultants. Their actual use, accessibility, and perceived value will be checked in interviews.
+\end{itemize}
+These are candidate substitutes to investigate; their prevalence in our target segment has not yet been established.
+
+\question{10}{Reason to switch or pay}
+Our proposed differentiation is a traceable path from a CV fact, to supervisor evidence, to an outreach claim. The agent will retrieve material from a bounded source set, assess whether evidence is sufficient, seek missing information when possible, and qualify or omit unsupported statements. Recommendation explanations will expose sources and information gaps rather than present an uncalibrated admission probability. Recruitment status will remain separate from research fit.
+
+Switching would be justified only if users obtain relevant, verifiable candidates with less effort than their existing workflow. We will assess this against manual research and a general-purpose AI baseline. A proposed pilot target is a 30\% reduction in median task time without a decline in evidence accuracy; this is a target to test, not an observed result. Payment remains unvalidated.
+
+\question{11}{Why us?}
+Three reasons. We are the customer: all three of us have searched for supervisors in this field, so we know which questions a shortlist has to answer. We can build the verification layer: our coursework produced extraction and cross-source checking pipelines in which a claim without a source is rejected. And we sit inside the user pool, so feedback is a weekly conversation rather than a recruitment problem.
+
+Constraint: about 40 supervisors in FinTech and data science across four Hong Kong universities, refreshed monthly. A deliberate starting point, not a national database.
+
+\end{document}

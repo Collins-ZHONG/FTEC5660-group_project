@@ -1,0 +1,274 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.67in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=*,nosep,topsep=2pt}
+\setlist[enumerate]{leftmargin=*,nosep,topsep=2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\begin{document}
+\begin{center}
+{\Large\bfseries ResearchFit: Working Plan}\\[3pt]
+{\small Evidence-Grounded Supervisor Matching \quad | \quad Technical Development Plan}
+\end{center}
+\vspace{-6pt}
+
+\noindent\small\textit{Note on structure: Sections 2--6 correspond to the original five-part framework (importing, analysing professors/projects, analysing student, matching, draft generation) and keep their titles. Sections 1, 7--9 are added as connective tissue: system-level design principles, evaluation, milestones and risks.}
+
+\section{System Overview and Core Design Principles}
+
+The system is a retrieval-and-synthesis pipeline, not a single similarity computation. The end-to-end flow is:
+
+\begin{flushleft}\ttfamily\small
+[CV upload] $\rightarrow$ [structured extraction] $\rightarrow$ [student confirms facts]\\
+$\rightarrow$ [query construction: semantic query + metadata filters]\\
+$\rightarrow$ [candidate recall over research chunks]\\
+$\rightarrow$ [reranking / scoring] $\rightarrow$ [evidence assembly]\\
+$\rightarrow$ [LLM synthesis: fit reason, evidence links, gaps, recruitment status]\\
+$\rightarrow$ [student selects purpose and supporting research]\\
+$\rightarrow$ [bilingual draft generation + claim verification] $\rightarrow$ [human sends]
+\end{flushleft}
+
+Four principles constrain every design decision below.
+
+\begin{enumerate}
+\item \textbf{Matching is an evidence-chain problem.} A recommendation must be traceable as
+\emph{CV experience $\rightarrow$ supervisor document chunk $\rightarrow$ outreach claim}.
+A single cosine similarity between a whole resume and a whole homepage cannot support this, because it has no addressable unit to cite.
+\item \textbf{Research fit and recruitment status are separate channels.} Recruitment availability is a symbolic fact, not a semantic one. It is stored as metadata, used only as a hard filter, and always displayed in its own field. ``Unknown'' is never rendered as ``possibly open''.
+\item \textbf{Every retrieval component must be justified by ablation.} With roughly 40 supervisors in the first release, equal-weight hybrid fusion can underperform pure vector retrieval while adding latency. Keyword retrieval and cross-encoder reranking are therefore treated as hypotheses to be tested against a labelled set, not as default components.
+\item \textbf{Humans confirm facts, machines propose drafts.} The student confirms extracted CV facts before matching, and the student reviews and sends every draft. The system never asserts admission probabilities or availability.
+\end{enumerate}
+
+\subsection{Data contracts (fixed before any agent code is written)}
+
+\textbf{Student side.} A Pydantic model \texttt{ResumeProfile} is produced by LLM structured extraction:
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.30\textwidth}p{0.40\textwidth}p{0.18\textwidth}@{}}
+\toprule
+\textbf{Field} & \textbf{Purpose} & \textbf{Embedded?} \\
+\midrule
+\texttt{education.level} & match against supervisor's stated student expectations & no \\
+\texttt{skills[]} & skill recall, keyword overlap & yes (as one chunk) \\
+\texttt{experiences[]} with \texttt{problem}, \texttt{method}, \texttt{outcome} & the evidence unit linking CV to a research chunk & yes (one vector each) \\
+\texttt{research\_interests[]} & intent alignment with research statements & yes \\
+\texttt{preferences} (theory vs.\ applied, method preference, target universities) & soft preference for reranking & no (filter/rerank signal) \\
+\texttt{confidence} per field & flags low-confidence extraction for human confirmation & no \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Supervisor side.} Two logical stores, distinguished by metadata:
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.26\textwidth}p{0.44\textwidth}p{0.20\textwidth}@{}}
+\toprule
+\textbf{Level} & \textbf{Fields} & \textbf{Use} \\
+\midrule
+Professor record & \texttt{professor\_id}, \texttt{university}, \texttt{department}, \texttt{recruitment\_status} (\texttt{confirmed\_open}/\texttt{confirmed\_closed}/\texttt{unknown}), \texttt{last\_refreshed}, \texttt{research\_areas[]} & hard filters, final synthesis context \\
+Document chunk & \texttt{source\_type}, \texttt{source\_url}, \texttt{professor\_id}, \texttt{section}, \texttt{year}, \texttt{fetched\_at} & semantic retrieval, citation \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The critical decision is that \texttt{recruitment\_status} is a professor-level field and is \textbf{never embedded}.
+
+\section{Information Importing of Professors and Projects}
+
+At the starting period we accept either a website link or pasted text / uploaded files, as originally planned. The refinement is to make provenance a first-class output of this stage.
+
+\subsection{Accepted sources per supervisor}
+\begin{itemize}
+\item Personal or lab homepage (research statement, current projects).
+\item Publication list, with abstracts for 3--5 representative papers.
+\item Recruitment / prospective-student page or paragraph, if one exists.
+\end{itemize}
+Each source is recorded with URL, fetch time and section label, because downstream citations depend on it.
+
+\subsection{Ingestion pipeline}
+\begin{enumerate}
+\item \textbf{Load.} LangChain document loaders: \texttt{WebBaseLoader} for URLs, \texttt{PyPDFLoader} / \texttt{Unstructured} for uploaded files, plain text passthrough for pasted content.
+\item \textbf{Normalise.} Strip navigation, boilerplate and duplicated headers; collapse whitespace; keep headings, since headings become \texttt{section} metadata.
+\item \textbf{Extract recruitment status.} A dedicated extraction step reads only the recruitment paragraph and outputs one of the three statuses plus the supporting sentence. If no such paragraph exists, the status is \texttt{unknown} with no inference.
+\item \textbf{Chunk.} Semantic rather than fixed-length chunking (see table).
+\item \textbf{Deduplicate and version.} Hash each chunk; on monthly refresh, re-embed only chunks whose hash changed.
+\end{enumerate}
+
+\subsection{Chunking policy}
+\begin{center}\small
+\begin{tabular}{@{}p{0.20\textwidth}p{0.42\textwidth}p{0.28\textwidth}@{}}
+\toprule
+\textbf{Source type} & \textbf{Chunk rule} & \textbf{Notes} \\
+\midrule
+Paper abstract & one chunk per abstract & typically a complete semantic unit; no overlap \\
+Research statement & split by research direction / method / open problem & 256--1024 tokens, 10--20\% overlap \\
+Project description & one chunk per project & keep project title in metadata \\
+Recruitment paragraph & \textbf{not chunked into the vector store} & written only to \texttt{recruitment\_status} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Over-large chunks dilute topical signal in the embedding; over-small chunks lose the ``problem--method'' unit that makes an experience matchable. The above split is the starting point and is revisited if recall is poor.
+
+\section{Analysing Information of Professors and Projects}
+
+The original plan allowed vectorisation, keyword extraction or other methods. The resolution is a \textbf{two-level representation} plus an explicit ablation plan.
+
+\subsection{Two-level representation}
+\begin{itemize}
+\item \textbf{Professor-level profile:} an LLM-generated summary of the supervisor's research agenda (2--3 sentences per direction), stored as one vector in \texttt{professor\_profiles}. Used for coarse recall and as compact context during synthesis.
+\item \textbf{Chunk-level vectors:} each research chunk embedded separately in \texttt{research\_chunks}. Used for fine-grained evidence retrieval and citation.
+\end{itemize}
+Having both levels avoids asking one vector to be simultaneously good at coarse filtering and precise citation.
+
+\subsection{Embedding model choice}
+First release uses a local multilingual / academic-friendly model (candidates: \texttt{BAAI/bge-m3}, \texttt{intfloat/multilingual-e5}) for three reasons: the corpus is bilingual (English sources, Chinese-speaking users), the corpus is small enough to re-index cheaply, and local inference keeps iteration cost near zero. A hosted embedding API is compared only if cross-lingual retrieval proves inadequate on the labelled set.
+
+\subsection{Keyword / BM25 path as an ablation, not a default}
+A BM25 index over chunk text supports exact method and tool names (``graph neural network'', ``limit order book'') that dense embeddings sometimes blur. Per the earlier caution about small-corpus fusion, this path is \textbf{built behind a flag} and enabled only if it improves Recall@$k$ or MRR on the labelled set by more than its latency cost.
+
+\subsection{Coarse research-area tags}
+Each professor receives 1--3 controlled-vocabulary area tags. These support cheap pre-filtering and give the user a browsable view, but they never substitute for chunk-level evidence in the final justification.
+
+\section{Analysing Student Resume and Interest}
+
+Same machinery as the previous section, with two additions: a human confirmation gate and explicit elicitation of interest.
+
+\subsection{Parsing and structured extraction}
+\texttt{DocumentLoader} $\rightarrow$ LLM extraction with \texttt{with\_structured\_output(ResumeProfile)}. Every extracted experience must be traceable to resume text; otherwise it is flagged \texttt{low\_confidence} rather than silently accepted. This is the first enforcement point of the ``no unsupported claim'' rule.
+
+\subsection{Confirmation gate}
+The student reviews and edits the extracted profile before matching. This corresponds to ``confirm extracted facts and preferences'' in the proposal and prevents an extraction error from propagating into every downstream recommendation.
+
+\subsection{Interest elicitation}
+Interest is not only what the student wrote in the CV. The interface additionally asks for:
+\begin{itemize}
+\item target research directions (free text),
+\item method preference (empirical / theoretical / systems),
+\item degree goal and application cycle,
+\item university or lab preferences.
+\end{itemize}
+These feed the intent vector and the soft-preference filters.
+
+\subsection{Multi-vector student representation}
+Rather than one averaged resume vector, the student is represented by three vector families: one per experience item, one for the skills/method summary, and one for stated research intent. Different granularities of question are matched in different spaces; averaging them into a single vector destroys exactly the addressability the evidence chain requires.
+
+\subsection{Privacy handling}
+Embeddings are computed only after removing unnecessary personal identifiers. CVs are stored with explicit consent, matched inputs exclude names, phone numbers and student IDs, and retention is stated to the participant. Consent and deletion are implemented as data operations, not policy text only.
+
+\section{Matching Student and Projects}
+
+This section replaces ``single similarity score'' with a staged pipeline. The key requirement from the original framework --- that the advantage of each candidate be articulated --- is met by \textbf{evidence assembly} at the end of the pipeline.
+
+\subsection{Stage A: hard filters}
+Applied as metadata filters before any vector search: university, degree level, and --- only if the user explicitly asks --- \texttt{recruitment\_status = confirmed\_open}. If the user does not ask, no recruitment filter is applied, but the status is still displayed separately.
+
+\subsection{Stage B: candidate recall}
+Dense retrieval over \texttt{research\_chunks}, aggregated to professor level. \texttt{SelfQueryRetriever} is a natural fit here because it splits the user's request into a semantic query and structured filters, keeping symbolic constraints out of the embedding space.
+
+\subsection{Stage C: scoring}
+For experience $e$ and professor $p$ with chunk set $C(p)$:
+\[
+s(e,p) = 0.7 \cdot \max_{c \in C(p)} \cos(v_e, v_c) + 0.3 \cdot \operatorname{mean}_{c \in \mathrm{top}\text{-}k}\cos(v_e, v_c)
+\]
+\[
+S(\text{student}, p) = \alpha \cdot \max_{e} s(e,p) + \beta \cdot \operatorname{mean}_{\mathrm{top}\text{-}3\, e} s(e,p) + \gamma \cdot \cos(v_{\text{intent}}, v_{\text{statement}_p})
+\]
+The $\max$ term prevents a supervisor with one strongly matching experience from being diluted by average; the top-$k$ mean term prevents a single lucky chunk from carrying the score. Initial weights $\alpha=0.5,\ \beta=0.2,\ \gamma=0.3$ are \textbf{placeholders} to be tuned on the labelled set.
+
+\subsection{Stage D: reranking features}
+Cheap, inspectable features are combined with the retrieval score: skill coverage against methods named in the supervisor's chunks, method-type overlap, recency of the supporting publications, and \emph{evidence diversity} (number of distinct chunks supporting the match). A cross-encoder reranker is added only if Stage C ranking is shown to be insufficient; on a 40-supervisor corpus the latency is hard to justify without evidence.
+
+\subsection{Stage E: evidence assembly}
+For each top-$N$ professor, select 2--3 supporting chunks and map each to the specific experience item that produced the score. The output record per professor is:
+\begin{flushleft}\small\ttfamily
+\{ professor\_id, research\_fit\_score, score\_breakdown,\\
+\ \ evidence[ \{chunk\_id, source\_url, quote, matched\_experience\_id\} ],\\
+\ \ gaps[], recruitment\_status, confidence \}
+\end{flushleft}
+
+\subsection{Stage F: gap identification}
+A gap is a method, dataset or skill that appears repeatedly in the supervisor's supporting chunks but has no counterpart in the student profile. Gaps are rendered as ``preparation suggestions'', never as ``you are unqualified''. This is also what allows the outreach draft to acknowledge a limitation credibly instead of overclaiming.
+
+\subsection{LangGraph orchestration}
+A single graph with conditional edges is sufficient for the first release: \texttt{retrieve} $\rightarrow$ \texttt{assess\_evidence} $\rightarrow$ \texttt{generate} $|$ \texttt{widen\_filters\_and\_retry} $|$ \texttt{mark\_gap}. If evidence is thin (e.g.\ one weak chunk only), the graph takes the gap branch and the recommendation is annotated rather than fabricated. Multi-agent collaboration is deliberately out of scope until the single graph is measured.
+
+\section{Generating Message Draft}
+
+\subsection{Inputs}
+The student selects a contact purpose (PhD inquiry, RA application, master's thesis supervision) and one or more supporting research items from the shortlist. Purpose changes the ask, not the evidence: the same evidence chain is reused, so the draft stays consistent with what the system can defend.
+
+\subsection{Draft structure}
+Subject line; brief self-introduction; two \emph{specific} linkage points, each anchored to a cited chunk and a cited CV experience; one honest gap or open question; a concrete, low-cost ask; attachment note. Generic praise is explicitly disallowed by the prompt and checked afterwards.
+
+\subsection{Claim verification loop}
+Generation is followed by a verifier node: each factual assertion in the draft is checked for support in the cited chunks and the confirmed CV profile. Unsupported assertions trigger one of three outcomes --- rewrite, soften, or drop. This implements the ``a claim without a source is rejected'' rule at the draft level rather than only at the recommendation level.
+
+\subsection{Bilingual handling}
+The English draft is primary; a Chinese counterpart is produced for the student's own comprehension. When the student edits the Chinese version, the English version is re-derived and the changed spans are highlighted, so the two versions cannot silently diverge.
+
+\subsection{Guardrails}
+No invented publication titles, no implied availability when \texttt{recruitment\_status} is \texttt{unknown}, no admission-probability language, no claim of prior contact. The final send action remains with the student.
+
+\section{Evaluation and Instrumentation}
+
+Development and evaluation proceed together; the labelled set is built in parallel with the index.
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.18\textwidth}p{0.42\textwidth}p{0.28\textwidth}@{}}
+\toprule
+\textbf{Layer} & \textbf{Metric} & \textbf{Purpose} \\
+\midrule
+Retrieval & Recall@$k$, MRR on labelled relevant supervisors & is vector / hybrid recall actually working \\
+Reranking & NDCG@10, supporting-chunk hit rate & is reranking worth its latency \\
+Generation & citation faithfulness, recruitment-status separation accuracy & guard against hallucination and field conflation \\
+End-to-end & time to a usable shortlist, substantive draft revisions & corresponds to the pilot target \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The labelled set is small by design: roughly 40 supervisors $\times$ 5--8 student profiles with human-judged relevance, enough to compare configurations and to detect regressions, not enough for population-level claims. Traces are recorded (LangSmith or equivalent) so that every recommendation can be replayed node by node.
+
+\section{Milestones}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.08\textwidth}p{0.20\textwidth}p{0.36\textwidth}p{0.24\textwidth}@{}}
+\toprule
+\textbf{Phase} & \textbf{Week} & \textbf{Deliverable} & \textbf{Check} \\
+\midrule
+0 & 1 & Pydantic schemas; seed corpus of 40 supervisors (homepages + 3--5 abstracts each) & schema covers every field used downstream \\
+1 & 2--3 & CV extraction + confirmation UI; multi-vector student representation & extraction accuracy; experience addressability \\
+2 & 3--4 & Supervisor index; pure-vector recall baseline & initial Recall@$k$, MRR \\
+3 & 5--6 & Matching graph (recall, score, evidence assembly); recruitment status as separate channel & citation coverage; status separation accuracy \\
+4 & 6--7 & Draft generation, verifier loop, bilingual sync; evaluation set & generation faithfulness; end-to-end pilot metrics \\
+5 & 8 & 5--8 early users; iteration from traces & preliminary evidence on the 30\% time target \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Risks and Open Questions}
+
+\begin{itemize}
+\item \textbf{Small-corpus retrieval.} With 40 supervisors, dense retrieval may be sufficient and hybrid fusion may hurt. Mitigation: baseline first, add components only on measured gain.
+\item \textbf{Recruitment information scarcity.} Many supervisors state nothing. Mitigation: \texttt{unknown} is a first-class state and is displayed as such; no probabilistic inference.
+\item \textbf{Cross-lingual extraction quality.} Chinese CVs against English sources. Mitigation: multilingual embedding model, explicit bilingual spot checks in the labelled set.
+\item \textbf{Extraction errors propagating.} Mitigation: confirmation gate plus \texttt{low\_confidence} flags before matching.
+\item \textbf{Privacy.} Mitigation: identifier stripping before embedding, consent-gated storage, stated retention and deletion.
+\item \textbf{Unvalidated willingness to pay.} The price test remains a separate experiment; the engineering plan makes no assumption about its outcome.
+\end{itemize}
+
+\end{document}

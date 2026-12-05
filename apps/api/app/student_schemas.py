@@ -43,6 +43,7 @@ class ExtractedFact(StrictModel):
     source: SourceLocation
     confidence: Literal["high", "medium", "low"]
     confirmed: bool = False
+    confirmed_text: str | None = None
 
 
 class ResumeExtraction(StrictModel):

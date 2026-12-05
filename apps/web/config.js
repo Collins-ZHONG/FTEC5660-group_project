@@ -1,2 +1,3 @@
-// Set to "/api/v1" once A/B and the draft service share this same-origin API.
-window.RESEARCHFIT_API = "";
+// FastAPI serves this page at /app/ and student/matching routes at /api/v1.
+// Opening index.html directly keeps the synthetic mock flow.
+window.RESEARCHFIT_API = location.pathname.startsWith("/app/") ? "/api/v1" : "";

@@ -1,6 +1,7 @@
 """Extract CV text with source positions, without writing an intermediate copy."""
 
 from dataclasses import dataclass
+from io import BytesIO
 from pathlib import Path
 
 
@@ -12,19 +13,41 @@ class TextBlock:
 
 
 def read_resume(path: Path) -> list[TextBlock]:
-    suffix = path.suffix.lower()
+    if path.suffix.lower() not in {".pdf", ".docx", ".txt"}:
+        raise ValueError("Unsupported CV format; use PDF, DOCX, or TXT")
+    try:
+        content = path.read_bytes()
+    except OSError as exc:
+        raise ValueError("Could not read CV file") from exc
+    return read_resume_bytes(path.name, content)
+
+
+def read_resume_bytes(filename: str, content: bytes) -> list[TextBlock]:
+    """Read an uploaded CV from memory without creating an intermediate file."""
+    suffix = Path(filename).suffix.lower()
+    if not content:
+        raise ValueError("The CV file is empty")
     if suffix == ".pdf":
         from pypdf import PdfReader
 
-        return [TextBlock(text=text.strip(), page=i) for i, page in enumerate(PdfReader(path).pages, 1)
-                if (text := page.extract_text()).strip()]
+        try:
+            return [TextBlock(text=text.strip(), page=i) for i, page in enumerate(PdfReader(BytesIO(content)).pages, 1)
+                    if (text := page.extract_text()).strip()]
+        except Exception:  # noqa: BLE001 - parser exceptions may contain uploaded CV excerpts
+            raise ValueError("Could not parse CV file") from None
     if suffix == ".docx":
         from docx import Document
 
-        return [TextBlock(text=text, paragraph=i) for i, paragraph in enumerate(Document(path).paragraphs, 1)
-                if (text := paragraph.text.strip())]
+        try:
+            return [TextBlock(text=text, paragraph=i) for i, paragraph in enumerate(Document(BytesIO(content)).paragraphs, 1)
+                    if (text := paragraph.text.strip())]
+        except Exception:  # noqa: BLE001 - parser exceptions may contain uploaded CV excerpts
+            raise ValueError("Could not parse CV file") from None
     if suffix == ".txt":
-        return blocks_from_text(path.read_text(encoding="utf-8"))
+        try:
+            return blocks_from_text(content.decode("utf-8-sig"))
+        except UnicodeDecodeError as exc:
+            raise ValueError("The CV text must use UTF-8 encoding") from exc
     raise ValueError("Unsupported CV format; use PDF, DOCX, or TXT")
 
 

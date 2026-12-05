@@ -19,10 +19,31 @@ test("mock verifies selected evidence, source version and session lifetime",asyn
 });
 test("HTTP adapter sends expected routes, methods, credentials and formats",async()=>{
   const calls=[];
-  const api=gateway(async(path,init)=>{calls.push({path,...init});return new Response(null,{status:204})}).http("/api/v1");
-  await api.resume({text:"fixture"});await api.profile({facts:[]});await api.questionnaire({goal:"RA"});await api.matches({questionId:"q1"});await api.draft({sessionId:"s1"});await api.translate({target:"en"});await api.clear();
-  assert.deepEqual(calls.map(c=>c.method+" "+c.path),["POST /api/v1/resumes","PATCH /api/v1/profile","PUT /api/v1/questionnaire","POST /api/v1/matches","POST /api/v1/drafts","POST /api/v1/drafts/translate","DELETE /api/v1/account/data"]);
-  assert.equal(calls[0].body.get("text"),"fixture");assert.deepEqual(JSON.parse(calls[3].body),{questionId:"q1"});
+  const response={algorithm_version:"test-v1",research_question_id:"q1",mode:"explore",results:[{
+    supervisor:{supervisor_id:"p1",display_name:"Synthetic Professor",institution:"Example University",department:"CS",profile_url:null},
+    E:null,I:0.73,S:0.73,evidence_status:"ok",recruitment:{state:"unknown",checked_at:"2026-01-01"},gaps:[],
+    evidence:[{student_input_type:"research_question",student_input_id:"q1",chunk_id:"chunk1",quote:"Graph research",source_url:"https://example.test/p1",source_version:"v1",char_start:3,char_end:17,similarity_r:0.73}]
+  }]};
+  const api=gateway(async(path,init)=>{
+    calls.push({path,...init});
+    if(path.endsWith("/account/data"))return new Response(null,{status:204});
+    if(path.endsWith("/matches"))return Response.json(response);
+    if(path.endsWith("/questionnaire"))return Response.json({questions:[{id:"q1",text:"Graph research?",detail:"Synthetic data."}]});
+    return Response.json({facts:[{id:"fact-1",kind:"experience",text:"Synthetic project",location:"Paragraph 1",confirmed:false}]});
+  }).http("/api/v1");
+  assert.throws(()=>api.resume({text:"fixture"}),/同意/);
+  await api.resume({text:"fixture",deepseekConsent:true});
+  await api.profile({facts:[{id:"fact-1",kind:"experience",text:"Synthetic project",location:"Paragraph 1",confirmed:true}]});
+  assert.throws(()=>api.questionnaire({questions:[]}),/同意/);
+  await api.questionnaire({questions:[{id:"q1",text:"Graph research?",detail:"Synthetic data."}],factIds:["fact-1"],goal:"RA",explore:false,methods:"",exclusions:"",deepseekConsent:true});
+  const mapped=await api.matches({questionId:"q1"});await api.clear();
+  assert.deepEqual(calls.map(c=>c.method+" "+c.path),["POST /api/v1/resumes","PATCH /api/v1/profile","PUT /api/v1/questionnaire","POST /api/v1/matches","DELETE /api/v1/account/data"]);
+  assert.equal(calls[0].body.get("text"),"fixture");assert.equal(calls[0].body.get("deepseek_consent"),"true");
+  assert.deepEqual(JSON.parse(calls[1].body),{facts:[{id:"fact-1",text:"Synthetic project",location:"Paragraph 1",confirmed:true}]});
+  assert.equal(JSON.parse(calls[2].body).deepseek_consent,true);
+  assert.deepEqual(JSON.parse(calls[3].body),{questionId:"q1"});
+  assert.equal(mapped.mode,"explore");assert.equal(mapped.rows[0].E,null);assert.equal(mapped.rows[0].score,73);
+  assert.equal(mapped.rows[0].evidence[0].chunkId,"chunk1");assert.equal(mapped.rows[0].evidence[0].url,"https://example.test/p1");
   assert.ok(calls.every(c=>c.credentials==="same-origin" && c.cache==="no-store"));
   const down=gateway(async()=>new Response(null,{status:410})).http("/api/v1");
   await assert.rejects(down.matches({questionId:"q1"}),/过期/);

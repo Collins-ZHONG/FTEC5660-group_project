@@ -1,4 +1,5 @@
 # LangChain's DeepSeek chat integration and structured prompt pipeline.
+fastapi>=0.110,<1
 langchain-core>=0.3,<2
 langchain-deepseek>=0.1,<2
 pydantic>=2.7,<3
@@ -9,5 +10,6 @@ pypdf>=5,<7
 python-docx>=1.1,<2
 
 # Local development checks.
+httpx>=0.27,<1
 pytest>=8,<10
 ruff>=0.6,<1

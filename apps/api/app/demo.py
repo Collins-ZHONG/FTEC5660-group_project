@@ -1,13 +1,10 @@
-"""A's offline vertical slice: TXT -> ProfessorRecord -> double-max ranking -> evidence edges.
+"""A's offline vertical slice: TXT -> in-memory matching -> evidence checks.
 
-No network access and no database writes. The `samples/` files it writes are synthetic fixtures for C
-(a development-time artifact, not something the service produces at runtime).
-Run: python -m app.demo   (working directory: apps/api)
+No network access or output files. Run: python -m app.demo (from apps/api).
 """
 
 from __future__ import annotations
 
-import json
 import pathlib
 import re
 
@@ -25,8 +22,6 @@ from .schemas import (
 )
 
 DATA_DIR = pathlib.Path(__file__).resolve().parents[3] / "data" / "profs_original"
-SAMPLES = pathlib.Path(__file__).resolve().parents[1] / "samples"
-
 LINK_RE = re.compile(r"\[([^\]\[]+)\]\([^)\s]+\)")
 
 
@@ -85,21 +80,20 @@ def synthetic_student() -> tuple[StudentProfile, QuestionnaireResponse]:
     return student, questionnaire
 
 
-def verify_scores(payload: list[dict]) -> tuple[int, int]:
+def verify_scores(responses: list[MatchResponse]) -> tuple[int, int]:
     """E and I must be recomputable from the returned evidence edges, and S must be 0.7E+0.3I."""
     ok = bad = 0
-    for case in payload:
-        resp = case["response"]
-        for r in resp["results"]:
-            exp = [e for e in r["evidence"] if e["student_input_type"] == "experience"]
-            q = [e for e in r["evidence"] if e["student_input_type"] == "research_question"]
+    for resp in responses:
+        for r in resp.results:
+            exp = [e for e in r.evidence if e.student_input_type == "experience"]
+            q = [e for e in r.evidence if e.student_input_type == "research_question"]
             good = True
-            if resp["mode"] == "explore":
-                good = r["E"] is None and r["S"] == r["I"] and not exp
+            if resp.mode == "explore":
+                good = r.E is None and r.S == r.I and not exp
             elif exp and q:
-                good = (abs(r["E"] - max(e["similarity_r"] for e in exp)) < 1e-6
-                        and abs(r["I"] - max(e["similarity_r"] for e in q)) < 1e-6
-                        and abs(r["S"] - (0.7 * r["E"] + 0.3 * r["I"])) < 1e-3)
+                good = (abs(r.E - max(e.similarity_r for e in exp)) < 1e-6
+                        and abs(r.I - max(e.similarity_r for e in q)) < 1e-6
+                        and abs(r.S - (0.7 * r.E + 0.3 * r.I)) < 1e-3)
             ok, bad = (ok + 1, bad) if good else (ok, bad + 1)
     return ok, bad
 
@@ -128,41 +122,19 @@ def run() -> int:
          MatchRequest(research_question_id="q1", selected_experience_ids=[], mode="explore")),
     ]
 
-    payload = []
+    responses: list[MatchResponse] = []
     print(f"Read {len(profiles)} supervisor files, skipped {len(statements)} statement files")
     print(f"{report.chunks_total} research chunks; offset check {ok} passed / {bad} failed")
     print(f"recruitment {report.recruitment}\n")
 
     for name, req in cases:
         resp: MatchResponse = matching.match(req, ctx)
-        payload.append({
-            "scenario": name,
-            "synthetic_student_data": True,
-            "contract_version": "0.1.0",
-            "request": req.model_dump(),
-            "response": resp.model_dump(),
-        })
+        responses.append(resp)
         print(f"{name}  mode={resp.mode}")
-        for r in resp.results[:5]:
-            e = "null" if r.E is None else f"{r.E:.3f}"
-            print(f"   {r.rank}. {r.supervisor.display_name:<22} E={e:<6} I={r.I:.3f} "
-                  f"S={r.S:.3f}  {r.recruitment.state.value}")
-        print()
+        print(f"   {len(resp.results)} candidates; {sum(len(r.evidence) for r in resp.results)} evidence edges")
 
-    SAMPLES.mkdir(parents=True, exist_ok=True)
-    score_ok, score_bad = verify_scores(payload)
+    score_ok, score_bad = verify_scores(responses)
     print(f"score recomputation {score_ok} passed / {score_bad} failed")
-    keep = {"Jia, Yanwei", "Wong, Hoi Ying", "Cheng, James"}
-    sample_records = [r.model_dump() for r in records if r.display_name in keep]
-    (SAMPLES / "professor_records_sample.json").write_text(
-        json.dumps({"sample_data": True, "records": sample_records},
-                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (SAMPLES / "match_results_sample.json").write_text(
-        json.dumps({"cases": payload}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (SAMPLES / "coverage_report.json").write_text(
-        json.dumps(report.as_dict(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
-    print(f"samples written to {SAMPLES}")
     return 0 if bad == 0 and score_bad == 0 else 1
 
 

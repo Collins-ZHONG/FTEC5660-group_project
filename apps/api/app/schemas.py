@@ -121,10 +121,9 @@ class MatchResponse(BaseModel):
 
 
 class MatchRequest(BaseModel):
-    """Request body for POST /api/v1/matches.
+    """A's internal matching request, built from the current student session.
 
-    The CV/profile and questionnaire are read from the authenticated account; this carries only the
-    choices the user made for this request.
+    The HTTP route accepts only a question ID; the other choices come from reviewed session data.
     """
 
     research_question_id: str = "q1"

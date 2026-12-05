@@ -1,0 +1,3 @@
+Major: Applied Mathematics
+Course: Synthetic Data Methods
+Project: Built a toy retrieval system using Python and evaluated it on invented records.

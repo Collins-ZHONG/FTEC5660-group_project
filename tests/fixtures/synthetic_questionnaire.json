@@ -1,0 +1,15 @@
+{
+  "research_questions": [
+    {
+      "id": "question-1",
+      "question": "How can synthetic records be searched reliably?",
+      "explanation": "Study retrieval quality using invented datasets."
+    }
+  ],
+  "contact_purpose": "PhD",
+  "method_or_data_preferences": null,
+  "exclusions": null,
+  "warnings": [],
+  "missing_required_fields": [],
+  "questionnaire_complete": true
+}

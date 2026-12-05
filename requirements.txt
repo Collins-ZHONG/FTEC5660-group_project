@@ -1,0 +1,13 @@
+# LangChain's DeepSeek chat integration and structured prompt pipeline.
+langchain-core>=0.3,<2
+langchain-deepseek>=0.1,<2
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+
+# Resume text extraction.
+pypdf>=5,<7
+python-docx>=1.1,<2
+
+# Local development checks.
+pytest>=8,<10
+ruff>=0.6,<1

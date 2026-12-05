@@ -11,11 +11,12 @@ import pathlib
 from fastapi import APIRouter, Depends, HTTPException
 
 from ... import faculty_extract, matching, source_reader
-from ...schemas import MatchRequest, MatchResponse, QuestionnaireResponse, StudentProfile
+from ...demo import synthetic_student
+from ...schemas import MatchRequest, MatchResponse
 
 router = APIRouter(prefix="/api/v1", tags=["matches"])
 
-DATA_DIR = pathlib.Path(__file__).resolve().parents[4] / "data" / "profs_original"
+DATA_DIR = pathlib.Path(__file__).resolve().parents[5] / "data" / "profs_original"
 
 ERROR_STATUS = {
     "invalid_experience_id": 400,
@@ -31,8 +32,8 @@ ERROR_STATUS = {
 def get_match_context() -> matching.MatchContext:
     """构建本次请求的内存上下文。
 
-    TODO: 学生画像与问卷改由 B 的 profiles 服务按认证上下文提供；
-    这里暂时从请求内塞入的 stub 读取，用于 A/C 联调。
+    TODO: 学生画像与问卷改由 B 的 profiles 服务按认证上下文提供。当前用合成学生
+    让接口可以直接调用，便于 C 联调；合成数据不含任何真实个人信息。
     """
     try:
         profiles, statements = source_reader.read_all(DATA_DIR)
@@ -40,9 +41,10 @@ def get_match_context() -> matching.MatchContext:
         raise HTTPException(status_code=ERROR_STATUS.get(e.code, 503), detail=e.code) from e
 
     records, _report = faculty_extract.extract_all(profiles, statements)
+    student, questionnaire = synthetic_student()
     return matching.MatchContext(
-        student=StudentProfile(student_id="stub", confirmed_facts=[]),
-        questionnaire=QuestionnaireResponse(research_questions=[]),
+        student=student,
+        questionnaire=questionnaire,
         professors=records,
     )
 

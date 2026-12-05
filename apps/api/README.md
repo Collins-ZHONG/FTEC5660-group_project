@@ -57,11 +57,3 @@ S(p)   = 0.7·E(p) + 0.3·I(p)
 | `research_question_not_found` | 404 | 问题 ID 不存在 |
 | `source_version_stale` | 409 | 来源版本已变（草稿复核时使用） |
 | `source_dir_missing` / `source_dir_empty` | 503 | 数据目录不可用 |
-
-## 已知限制
-
-1. `topic_lexicon` 是可审阅的工程起点，不是语义模型：同一维度命中会给出偏高相似度，排序只是
-   词表基线。换多语言 embedding 时只替换 `embed()`，`matching.py` 不动。
-2. `POST /api/v1/matches` 依赖 FastAPI，本地未安装，尚未跑通；核心链路已由 `app.demo` 覆盖。
-3. 学生画像与问卷目前由 `get_match_context()` 的 stub 提供，需接 B 的 profiles 服务。
-4. `r=(1+cos)/2` 把无关文本抬到 0.5 分，分数区间集中在 0.5–0.9，界面不宜显示为百分比。

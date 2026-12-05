@@ -1,7 +1,8 @@
-"""数据契约：ProfessorRecord / MatchResult 及周边对象。
+"""Data contract: ProfessorRecord / MatchResult and the objects around them.
 
-字段依据 development_guide.md 第 3 节；排序字段 E / I / S 的含义见 matching.py。
-导师对象只在请求内存在，任何字段都不得写库、写缓存或进日志。
+Fields follow development_guide.md section 3; the meaning of the scoring fields E / I / S is documented
+in matching.py. Supervisor objects exist only inside a request, and no field may be written to a
+database, a cache or a log.
 """
 
 from __future__ import annotations
@@ -13,16 +14,16 @@ from pydantic import BaseModel, Field
 
 
 class ExtractionDepth(str, Enum):
-    """采集深度。full_page=整页复制；fact_extract=事实摘录。"""
+    """How the source was captured: full_page = whole page copy, fact_extract = factual excerpt."""
 
     full_page = "full_page"
     fact_extract = "fact_extract"
 
 
 class RightsStatus(str, Enum):
-    quote_ok = "quote_ok"            # 可使用最小必要短引文
-    metadata_only = "metadata_only"  # 只展示链接与团队自写摘要
-    unknown = "unknown"              # 未核实，不进入公开结果
+    quote_ok = "quote_ok"            # a minimal, necessary short quote may be shown
+    metadata_only = "metadata_only"  # only the link and a team-written summary
+    unknown = "unknown"              # unverified, never enters public results
 
 
 class RecruitmentState(str, Enum):
@@ -37,7 +38,7 @@ class ReviewStatus(str, Enum):
 
 
 class ResearchChunk(BaseModel):
-    """一条研究块。char_start/char_end 指向来源 txt 的原始偏移。"""
+    """One research chunk. char_start/char_end point into the original source txt."""
 
     chunk_id: str
     quote: str
@@ -45,7 +46,7 @@ class ResearchChunk(BaseModel):
     char_end: int
     truncated: bool = False
     source_url: str | None = None
-    source_file: str | None = Field(None, description="来源 txt 文件名，供离线核对偏移")
+    source_file: str | None = Field(None, description="Source txt filename, for offline offset checks")
     source_version: str = ""
 
 
@@ -73,7 +74,7 @@ class ProfessorRecord(BaseModel):
 
 
 class SupervisorBrief(BaseModel):
-    """结果页展示用的导师摘要，避免把整份记录发给前端。"""
+    """Summary of a supervisor for the results page, so the full record is not sent to the client."""
 
     supervisor_id: str
     display_name: str
@@ -86,7 +87,7 @@ class SupervisorBrief(BaseModel):
 
 
 class EvidenceEdge(BaseModel):
-    """证据边：只连接一种学生输入与一条导师研究块。"""
+    """Evidence edge: connects exactly one kind of student input to one supervisor research chunk."""
 
     student_input_type: Literal["experience", "research_question"]
     student_input_id: str
@@ -102,9 +103,9 @@ class EvidenceEdge(BaseModel):
 class SupervisorResult(BaseModel):
     rank: int
     supervisor: SupervisorBrief
-    E: float | None = Field(None, description="经历分；探索模式为 null，不得写成 0")
-    I: float | None = Field(None, description="意向分")
-    S: float | None = Field(None, description="仅用于排序，不是概率")
+    E: float | None = Field(None, description="Experience score; null in explore mode, never 0")
+    I: float | None = Field(None, description="Intent score")
+    S: float | None = Field(None, description="Ranking value only; it is not a probability")
     evidence_status: Literal["ok", "insufficient_evidence"]
     recruitment: RecruitmentStatus
     evidence: list[EvidenceEdge] = Field(default_factory=list)
@@ -120,9 +121,10 @@ class MatchResponse(BaseModel):
 
 
 class MatchRequest(BaseModel):
-    """POST /api/v1/matches 的请求体。
+    """Request body for POST /api/v1/matches.
 
-    CV/profile 与问卷从已认证账户读取，这里只收用户本次的选择。
+    The CV/profile and questionnaire are read from the authenticated account; this carries only the
+    choices the user made for this request.
     """
 
     research_question_id: str = "q1"
@@ -134,7 +136,7 @@ class MatchRequest(BaseModel):
 
 
 class ResumeFact(BaseModel):
-    """已确认的 CV 事实（B 的契约，A 只消费）。未确认的不进入匹配。"""
+    """A confirmed CV fact (B's contract, A only consumes it). Unconfirmed facts never enter matching."""
 
     fact_id: str
     text: str
@@ -148,7 +150,7 @@ class ResearchQuestion(BaseModel):
 
 
 class QuestionnaireResponse(BaseModel):
-    """B 的契约，A 只消费。研究问题按优先级排序，1–3 个。"""
+    """B's contract, A only consumes it. Research questions are ordered by priority, 1 to 3 of them."""
 
     research_questions: list[ResearchQuestion] = Field(min_length=1, max_length=3)
     purpose: Literal["phd", "mphil", "ra"] = "phd"
@@ -157,7 +159,7 @@ class QuestionnaireResponse(BaseModel):
 
 
 class StudentProfile(BaseModel):
-    """B 的契约，A 只消费。只包含已确认的 ResumeFact。"""
+    """B's contract, A only consumes it. Contains confirmed ResumeFacts only."""
 
     student_id: str
     confirmed_facts: list[ResumeFact] = Field(default_factory=list)

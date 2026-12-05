@@ -1,7 +1,7 @@
-"""A01：只读 TXT 输入适配器。
+"""A01: read-only TXT input adapter.
 
-只读取 data/profs_original 下的档案，区分 27 位导师文件与 3 份 statemen-* 说明；
-不访问网络、不写文件、不把正文写进日志。
+Reads the profiles under data/profs_original and separates the 27 supervisor files from the 3
+`statemen-*` notes. No network access, no file writes, and the body text never reaches a log.
 """
 
 from __future__ import annotations
@@ -16,7 +16,7 @@ FILENAME_RE = re.compile(r"^(?P<institution>[A-Za-z]+)-(?P<name>.+)\.txt$")
 
 
 class SourceReadError(Exception):
-    """带错误码的读取失败，供 API 层直接转成响应。"""
+    """A read failure carrying an error code the API layer can map to a response."""
 
     def __init__(self, code: str, detail: str = "") -> None:
         super().__init__(f"{code}: {detail}")
@@ -79,7 +79,7 @@ def read_one(path: pathlib.Path) -> RawSource:
 
 
 def read_all(directory: pathlib.Path) -> tuple[list[RawSource], list[dict]]:
-    """返回 (导师档案, 说明文件)。读取失败抛 SourceReadError。"""
+    """Return (supervisor profiles, statement files). Raises SourceReadError on failure."""
     profiles: list[RawSource] = []
     statements: list[RawSource] = []
     for p in list_files(directory):

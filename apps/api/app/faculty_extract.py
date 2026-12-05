@@ -1,13 +1,14 @@
-"""A02/A03/A04：研究块抽取、归一化、招募状态与覆盖报告。
+"""A02/A03/A04: research chunk extraction, normalization, recruitment state, coverage report.
 
-三种来源格式（HKU/CUHK 网页复制、HKUST 事实摘录）各自有不同写法：
-  * 项目符号            `* Graph Mining and Query Processing`
-  * 连续 markdown 链接   `[Causal Inference](url)[Network Modelling](url)`
-  * 逗号分隔句子         `Actuarial science, capital allocation, ...`
-  * 事实摘录标记         `[S1] Machine learning; Deep learning`
-按优先级切分：项目符号 → 换行 → 分号 → 逗号（仅在明显是列表时）。
+The three source shapes (HKU/CUHK page copies, HKUST factual excerpts) each use a different layout:
+  * bullet items        `* Graph Mining and Query Processing`
+  * consecutive links   `[Causal Inference](url)[Network Modelling](url)`
+  * comma sentence      `Actuarial science, capital allocation, ...`
+  * excerpt marker      `[S1] Machine learning; Deep learning`
+Split priority: bullet -> newline -> semicolon -> comma (only when it is clearly a list).
 
-A03 的约束：每人最多 6 块；原句不截断；块数 < 2 记 sparse；抽不出记 needs_review。
+A03 constraints: at most 6 chunks per professor; source sentences are never truncated; fewer than 2
+chunks is recorded as sparse; an extraction that yields nothing is marked needs_review.
 """
 
 from __future__ import annotations
@@ -41,7 +42,7 @@ STOP_RE = re.compile(
 )
 DEPT_RE = re.compile(r"Department\s+(?:of\s+([A-Z][^\n]{3,70})|:\s*([^\n]{3,80}))")
 
-# --- A04 招募状态：先判“无法核实”，再判关闭，最后判开放 -------------------
+# --- A04 recruitment: check "could not verify" first, then closed, then open ---------------
 REC_UNVERIFIED_RE = re.compile(
     r"no\s+explicit[, ]+current\s+opening\s+or\s+closure\s+was\s+verified", re.I)
 REC_CLOSED_RE = re.compile(
@@ -88,13 +89,14 @@ class CoverageReport:
         }
 
 
-# --------------------------------------------------------------------- 文本清理
+# --------------------------------------------------------------------- text cleaning
 
 def _clean_pieces(pieces: list[tuple[int, str]]) -> tuple[str, list[int]]:
-    """把一段（可能由多个物理行拼成的）文本清成可展示形式，并记录偏移映射。
+    """Clean one block of text (possibly several physical lines joined) and keep an offset map.
 
-    pieces 的每项是 (该物理行在原文中的起始偏移, 行内容)。折行拼接时插入的分隔空格
-    映射到下一行的起点，保证后续还原的偏移仍指向原文。
+    Each item of `pieces` is (start offset of that physical line in the source, line content). The
+    separator space inserted when joining lines maps to the start of the next line, so the offsets
+    recovered later still point into the original text.
     """
     out: list[str] = []
     idx: list[int] = []
@@ -102,7 +104,7 @@ def _clean_pieces(pieces: list[tuple[int, str]]) -> tuple[str, list[int]]:
         if k > 0:
             out.append(" ")
             idx.append(base)
-        i = 1 if s.startswith("_") else 0        # `_Processing` 这类续行伪影
+        i = 1 if s.startswith("_") else 0        # `_Processing`: an artefact of wrapped lines
         while i < len(s):
             m = LINK_RE.match(s, i)
             if m:
@@ -118,7 +120,7 @@ def _clean_pieces(pieces: list[tuple[int, str]]) -> tuple[str, list[int]]:
 
 
 def _split_ranges(cleaned: str) -> list[tuple[int, int]]:
-    """在清理后的文本里按分隔符切出片段区间（不含分隔符）。"""
+    """Split the cleaned text on separators and return the piece ranges (separators excluded)."""
     comma_positions = [m.start() for m in re.finditer(r",", cleaned)]
     semis = [m.start() for m in re.finditer(r";", cleaned)]
 
@@ -141,9 +143,10 @@ def _split_ranges(cleaned: str) -> list[tuple[int, int]]:
 
 
 def _trim(text: str, ca: int, cb: int) -> tuple[str, int, int]:
-    """裁掉前导 and/or、首尾空白与尾随标点，并同步修正偏移。
+    """Strip a leading and/or, surrounding whitespace and trailing punctuation, adjusting offsets.
 
-    文本被改短时偏移必须一起改，否则 char_start/char_end 指不回原文。
+    Whenever the text gets shorter the offsets must shrink with it, otherwise char_start/char_end no
+    longer point back into the source.
     """
     t = text
     m = re.match(r"^(?:and|or)\s+", t, re.I)
@@ -153,7 +156,7 @@ def _trim(text: str, ca: int, cb: int) -> tuple[str, int, int]:
     lead = len(t) - len(t.lstrip())
     t = t.lstrip()
     ca += lead
-    if t.rstrip().endswith(":"):              # 引导句（"...include:"），不是研究块
+    if t.rstrip().endswith(":"):              # a lead-in such as "...include:", not a chunk
         return "", ca, cb
     core = t.rstrip()
     removed_tail = len(t) - len(core)
@@ -164,13 +167,14 @@ def _trim(text: str, ca: int, cb: int) -> tuple[str, int, int]:
     return t, ca, cb
 
 
-# --------------------------------------------------------------------- A02 抽取
+# --------------------------------------------------------------------- A02 extraction
 
 def research_section(text: str) -> tuple[int, int] | None:
-    """定位研究方向段落，返回原文的 [start, end) 区间。
+    """Locate the research interests section and return its [start, end) range in the source.
 
-    空行不结束段落：HKU/CUHK 多个页面在引导句（"My research interests include:"）之后
-    留一个空行才列条目。真正的结束条件是下一节标题或行数上限。
+    A blank line does not end the section: several HKU/CUHK pages put a lead-in
+    ("My research interests include:") followed by a blank line before the items. The real end is the
+    next section heading or a line-count cap.
     """
     m = HEADER_RE.search(text)
     if not m:
@@ -203,7 +207,7 @@ def extract_chunks(src: RawSource) -> list[ResearchChunk]:
     start, end = span
     section = src.text[start:end]
 
-    # 先合并物理折行：只有以 `_` 开头的续行才并入上一条（如 `_Processing`）
+    # Join wrapped lines first: only continuations starting with `_` belong to the previous item
     logical: list[list[tuple[int, str]]] = []
     pos = start
     for line in section.splitlines(keepends=True):
@@ -223,7 +227,7 @@ def extract_chunks(src: RawSource) -> list[ResearchChunk]:
 
     line_items: list[tuple[str, int, int]] = []
     for pieces in logical:
-        # 连续 markdown 链接：每个链接各自成为一块
+        # Consecutive markdown links: every link becomes its own chunk
         if len(pieces) == 1:
             base, content = pieces[0]
             links = list(LINK_RE.finditer(content))
@@ -275,7 +279,7 @@ def extract_chunks(src: RawSource) -> list[ResearchChunk]:
     return chunks[:MAX_CHUNKS]
 
 
-# --------------------------------------------------------------------- A04 状态
+# --------------------------------------------------------------------- A04 state
 
 def extract_recruitment(src: RawSource) -> RecruitmentStatus:
     for m in re.finditer(r"[^\n]+", src.text):
@@ -296,10 +300,10 @@ def extract_recruitment(src: RawSource) -> RecruitmentStatus:
 
 
 def _department(text: str) -> str:
-    """只在正文前 12 行找 `Department of ...` 或 `Department: ...`。
+    """Look for `Department of ...` or `Department: ...` in the first 12 lines only.
 
-    `Department Chairman` 这类头衔不算；截到第一个逗号为止，避免抓到
-    "... , Regensburg University" 这种履历片段。
+    Titles such as `Department Chairman` do not count, and the value is cut at the first comma so a
+    biography fragment like "... , Regensburg University" is not picked up.
     """
     m = DEPT_RE.search("\n".join(text.splitlines()[:12]))
     if not m:

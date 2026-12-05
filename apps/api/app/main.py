@@ -1,6 +1,7 @@
-"""FastAPI 应用入口：只挂载 A 负责的匹配路由。
+"""FastAPI application entry point: mounts only the matching route A owns.
 
-学生数据与草稿路由由 B/C 负责挂载；导师对象不建表、不在进程外留存。
+Student data and draft routes are mounted by B and C; supervisor objects get no table and are never
+persisted outside the request.
 """
 
 from __future__ import annotations

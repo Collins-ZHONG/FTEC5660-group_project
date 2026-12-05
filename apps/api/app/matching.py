@@ -1,14 +1,15 @@
-"""A05/A06/A07：临时向量、双 max 排序、证据边。
+"""A05/A06/A07: transient vectors, double-max ranking, evidence edges.
 
-排序契约（development_guide.md 第 3 节）：
+Scoring contract (development_guide.md section 3):
     r(a,b) = (1 + cos(a,b)) / 2
-    E(p)   = max_e max_c r(e,c)       e 仅来自学生选定的 1–2 项已确认经历
+    E(p)   = max_e max_c r(e,c)       e comes only from the 1-2 confirmed experiences the student selected
     I(p)   = max_c r(q,c)
     S(p)   = 0.7E + 0.3I
-同分按规范化官方 URL、再按姓名稳定排序；命中块数不参与打散。
-探索模式（转方向 / 无选定经历）只按 I 排，E 为 null，不得写成 0。
+Ties are broken by normalized official URL, then by name; the number of matched chunks does not take
+part. Explore mode (changing direction / no selected experience) ranks by I only, and E is null - it must
+never be written as 0.
 
-导师对象、向量与结果都只在本次调用内存在，不写库、不写缓存、不写日志。
+Supervisor objects, vectors and results exist only inside this call: no database, no cache, no log.
 """
 
 from __future__ import annotations
@@ -37,7 +38,7 @@ MAX_EDGES_PER_INPUT = 3
 
 
 class MatchError(Exception):
-    """带错误码的确定性失败，供 API 层直接映射状态码。"""
+    """A deterministic failure carrying an error code the API layer maps to a status code."""
 
     def __init__(self, code: str, detail: str = "") -> None:
         super().__init__(f"{code}: {detail}")
@@ -87,13 +88,13 @@ def _passes_filters(prof: ProfessorRecord, req: MatchRequest) -> bool:
 
 
 def _gaps(prof: ProfessorRecord, q_vec: list[float]) -> list[str]:
-    """研究问题涉及、但该导师档案完全未覆盖的主题。只作准备建议。"""
+    """Topics the research question touches that this profile does not cover at all. Advisory only."""
     topic_names = list(provider.TOPIC_LEXICON)
     chunk_vecs = [provider.embed(c.quote) for c in prof.research_chunks]
     gaps: list[str] = []
     for dim, name in enumerate(topic_names):
         if q_vec[dim] > 0 and not any(v[dim] > 0 for v in chunk_vecs):
-            gaps.append(f"该档案未出现「{name}」相关内容")
+            gaps.append(f"No coverage of topic: {name}")
     return gaps[:3]
 
 
@@ -103,7 +104,7 @@ def match(request: MatchRequest, ctx: MatchContext) -> MatchResponse:
 
     mode = request.mode
     if mode == "normal" and not facts:
-        mode = "explore"          # 转方向 / 无选定经历：只按 I 排，不伪造 E
+        mode = "explore"          # changing direction / no selected experience: rank by I only, no fake E
 
     q_vec = provider.embed(question.text)
     fact_vecs = [(f.fact_id, provider.embed(f.text)) for f in facts]
@@ -111,7 +112,7 @@ def match(request: MatchRequest, ctx: MatchContext) -> MatchResponse:
     results: list[SupervisorResult] = []
     for prof in ctx.professors:
         if prof.review_status is not ReviewStatus.approved:
-            continue                              # 未审核档案不进入公开结果
+            continue                              # unreviewed profiles never enter public results
         if prof.rights_status is not RightsStatus.quote_ok:
             continue
         if not prof.research_chunks:

@@ -1,7 +1,8 @@
-"""POST /api/v1/matches —— A07 的对外接口。
+"""POST /api/v1/matches -- the external interface for A07.
 
-路由只做三件事：解析请求、构建本次请求的内存上下文、把确定性错误映射成状态码。
-导师对象在请求结束时随上下文一起释放，不写库、不写缓存、不写日志。
+The route does three things: parse the request, build the in-memory context for this request, and map
+deterministic failures to status codes. Supervisor objects are released with the context when the
+request ends; nothing is written to a database, a cache or a log.
 """
 
 from __future__ import annotations
@@ -30,10 +31,11 @@ ERROR_STATUS = {
 
 
 def get_match_context() -> matching.MatchContext:
-    """构建本次请求的内存上下文。
+    """Build the in-memory context for one request.
 
-    TODO: 学生画像与问卷改由 B 的 profiles 服务按认证上下文提供。当前用合成学生
-    让接口可以直接调用，便于 C 联调；合成数据不含任何真实个人信息。
+    TODO: student profile and questionnaire should come from B's profiles service via the auth
+    context. For now the synthetic student makes the endpoint callable so C can integrate; the
+    synthetic data contains no real personal information.
     """
     try:
         profiles, statements = source_reader.read_all(DATA_DIR)

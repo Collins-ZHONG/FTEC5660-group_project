@@ -1,7 +1,8 @@
-"""A 的离线纵向模拟：TXT → ProfessorRecord → 双 max 排序 → 证据边。
+"""A's offline vertical slice: TXT -> ProfessorRecord -> double-max ranking -> evidence edges.
 
-不访问网络、不写数据库；输出的 samples/ 是交给 C 的合成样例（开发期产物）。
-运行：python -m app.demo   （工作目录 apps/api）
+No network access and no database writes. The `samples/` files it writes are synthetic fixtures for C
+(a development-time artifact, not something the service produces at runtime).
+Run: python -m app.demo   (working directory: apps/api)
 """
 
 from __future__ import annotations
@@ -36,14 +37,14 @@ def normalize_span(s: str) -> str:
 
 
 def verify_offsets(records: list[ProfessorRecord], data_dir: pathlib.Path) -> tuple[int, int]:
-    """每条研究块必须能在来源 txt 的 [char_start, char_end) 处定位。"""
+    """Every research chunk must locate at [char_start, char_end) in its source txt."""
     ok = bad = 0
     for rec in records:
         for chunk in rec.research_chunks:
             if not chunk.source_file:
                 bad += 1
                 continue
-            # 必须按字节读入：read_text() 会把 \r\n 转成 \n，偏移就错位了
+            # Read bytes, not text: read_text() turns \r\n into \n and shifts every offset.
             text = (data_dir / chunk.source_file).read_bytes().decode("utf-8", "replace")
             if normalize_span(text[chunk.char_start:chunk.char_end]) == normalize_span(chunk.quote):
                 ok += 1
@@ -53,26 +54,30 @@ def verify_offsets(records: list[ProfessorRecord], data_dir: pathlib.Path) -> tu
 
 
 def synthetic_student() -> tuple[StudentProfile, QuestionnaireResponse]:
-    """合成学生资料：不含任何真实个人信息。"""
+    """Synthetic student data: contains no real personal information."""
     student = StudentProfile(
         student_id="stu_synthetic_001",
         confirmed_facts=[
             ResumeFact(fact_id="exp_001",
-                       text="用 DQN 做投资组合权重分配，回测夏普比率提升 0.3", confirmed=True),
+                       text="Used DQN to allocate portfolio weights; backtest Sharpe improved by 0.3",
+                       confirmed=True),
             ResumeFact(fact_id="exp_002",
-                       text="用图神经网络检测交易网络中的资金环路，召回率 0.81", confirmed=True),
+                       text="Used a graph neural network to detect transaction cycles; recall 0.81",
+                       confirmed=True),
             ResumeFact(fact_id="exp_003",
-                       text="解析年报文本构建情绪因子，但尚未验证有效性", confirmed=False),
+                       text="Built a sentiment factor from annual report text, not yet validated",
+                       confirmed=False),
         ],
     )
     questionnaire = QuestionnaireResponse(
         research_questions=[
             ResearchQuestion(question_id="q1",
-                             text="想研究强化学习在资产配置与算法交易中的应用", priority=1),
+                             text="reinforcement learning for asset allocation and algorithmic trading",
+                             priority=1),
             ResearchQuestion(question_id="q2",
-                             text="想研究图挖掘在金融风控中的应用", priority=2),
+                             text="graph mining for financial risk control", priority=2),
             ResearchQuestion(question_id="q3",
-                             text="想研究自然语言处理在金融文本分析中的应用", priority=3),
+                             text="natural language processing for financial text analysis", priority=3),
         ],
         purpose="phd",
         method_preferences=["reinforcement learning", "graph"],
@@ -81,7 +86,7 @@ def synthetic_student() -> tuple[StudentProfile, QuestionnaireResponse]:
 
 
 def verify_scores(payload: list[dict]) -> tuple[int, int]:
-    """E、I 必须能从返回的证据边复算，S 必须是 0.7E+0.3I。"""
+    """E and I must be recomputable from the returned evidence edges, and S must be 0.7E+0.3I."""
     ok = bad = 0
     for case in payload:
         resp = case["response"]
@@ -124,9 +129,9 @@ def run() -> int:
     ]
 
     payload = []
-    print(f"读入 {len(profiles)} 份导师档案，跳过 {len(statements)} 份说明文件")
-    print(f"研究块 {report.chunks_total} 个；偏移校验 {ok} 通过 / {bad} 失败")
-    print(f"招募状态 {report.recruitment}\n")
+    print(f"Read {len(profiles)} supervisor files, skipped {len(statements)} statement files")
+    print(f"{report.chunks_total} research chunks; offset check {ok} passed / {bad} failed")
+    print(f"recruitment {report.recruitment}\n")
 
     for name, req in cases:
         resp: MatchResponse = matching.match(req, ctx)
@@ -146,7 +151,7 @@ def run() -> int:
 
     SAMPLES.mkdir(parents=True, exist_ok=True)
     score_ok, score_bad = verify_scores(payload)
-    print(f"分数复算校验 {score_ok} 通过 / {score_bad} 失败")
+    print(f"score recomputation {score_ok} passed / {score_bad} failed")
     keep = {"Jia, Yanwei", "Wong, Hoi Ying", "Cheng, James"}
     sample_records = [r.model_dump() for r in records if r.display_name in keep]
     (SAMPLES / "professor_records_sample.json").write_text(
@@ -157,7 +162,7 @@ def run() -> int:
     (SAMPLES / "coverage_report.json").write_text(
         json.dumps(report.as_dict(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"samples 写入 {SAMPLES}")
+    print(f"samples written to {SAMPLES}")
     return 0 if bad == 0 and score_bad == 0 else 1
 
 

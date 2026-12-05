@@ -1,8 +1,12 @@
-"""可审阅主题词表：A05 的本地向量来源。
+"""Reviewable topic lexicon: the local vector source for A05.
 
-这不是最终语义模型，只是让整条链路能离线跑通的工程起点；换成多语言 embedding
-时只需替换 `embed`，排序与证据逻辑不变。词表是开放的，词表外文本仍有非零向量，
-不会被排除。
+This is not a semantic model, only the engineering starting point that lets the whole pipeline run
+offline. Swapping in a multilingual embedding provider means replacing `embed`; ranking and evidence
+logic stay unchanged. The lexicon is open: text outside the vocabulary still gets a non-zero vector and
+is never excluded.
+
+The lexicon intentionally mixes English and Chinese keywords. The Chinese entries are matching patterns
+for Chinese-language student input, not prose, so they are kept as data.
 """
 
 from __future__ import annotations
@@ -77,9 +81,10 @@ def _tokens(text: str) -> list[str]:
 
 
 def embed(text: str) -> list[float]:
-    """主题维度 + 词袋哈希的组合向量，L2 归一化。
+    """Combined topic + hashed bag-of-words vector, L2 normalized.
 
-    只用语表会让"单维命中"直接得到 cos=1，所有候选并列；词袋哈希提供平滑区分度。
+    The lexicon alone makes a single-dimension hit score cos=1 and every candidate tie; the hashed bag
+    of words provides smooth separation.
     """
     low = text.lower()
     topic = [float(sum(_count(low, kw) for kw in kws)) * 2.0 for kws in TOPIC_LEXICON.values()]
@@ -102,7 +107,7 @@ def is_zero(vec: list[float]) -> bool:
 
 
 def cosine(a: list[float], b: list[float]) -> float:
-    """余弦相似度。任一为零向量时返回 0.0，由调用方标记 zero_vector 状态。"""
+    """Cosine similarity. Returns 0.0 for a zero vector; the caller records the zero_vector state."""
     if is_zero(a) or is_zero(b):
         return 0.0
     dot = sum(x * y for x, y in zip(a, b))

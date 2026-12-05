@@ -1,0 +1,1396 @@
+{
+  "scenario": "scenario2_two_experiences_three_questions",
+  "synthetic_student_data": true,
+  "contract_version": "0.1.0",
+  "cases": [
+    {
+      "request": {
+        "research_question_id": "q1",
+        "selected_experience_ids": [
+          "exp_001",
+          "exp_002"
+        ],
+        "mode": "normal",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "v0.1.0",
+        "research_question_id": "q1",
+        "mode": "normal",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "supervisor": {
+              "id": "s_cuhk_seem_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "SEEM",
+              "profile_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+              "normalized_profile_url": "se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.855,
+            "I": 0.87,
+            "S": 0.859,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.87
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.855
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.84
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.83
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.79
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.76
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.7
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.675
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.665
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.65
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.65
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.64
+              }
+            ],
+            "gaps": [],
+            "rank": 1
+          },
+          {
+            "supervisor": {
+              "id": "s_cuhk_sta_wong_hoi_ying",
+              "display_name": "Wong, Hoi Ying",
+              "institution": "CUHK",
+              "department": "Statistics and Data Science",
+              "profile_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+              "normalized_profile_url": "sta.cuhk.edu.hk/peoples/hywong",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.81,
+            "I": 0.76,
+            "S": 0.795,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.81
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.79
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.775
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.76
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.75
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.745
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.735
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.735
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.72
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.705
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.705
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.7
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.69
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.655
+              }
+            ],
+            "gaps": [],
+            "rank": 2
+          },
+          {
+            "supervisor": {
+              "id": "s_cuhk_cse_cheng_james",
+              "display_name": "Cheng, James",
+              "institution": "CUHK",
+              "department": "CSE",
+              "profile_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+              "normalized_profile_url": "cse.cuhk.edu.hk/~jcheng",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.76,
+            "I": 0.625,
+            "S": 0.719,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+              "quote": "Graduate student recruitment (for August 2027 entry)"
+            },
+            "evidence": [
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.76
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.635
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.625
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.61
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.6
+              }
+            ],
+            "gaps": [],
+            "rank": 3
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "research_question_id": "q2",
+        "selected_experience_ids": [
+          "exp_001",
+          "exp_002"
+        ],
+        "mode": "normal",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "v0.1.0",
+        "research_question_id": "q2",
+        "mode": "normal",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "supervisor": {
+              "id": "s_cuhk_sta_wong_hoi_ying",
+              "display_name": "Wong, Hoi Ying",
+              "institution": "CUHK",
+              "department": "Statistics and Data Science",
+              "profile_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+              "normalized_profile_url": "sta.cuhk.edu.hk/peoples/hywong",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.81,
+            "I": 0.8,
+            "S": 0.807,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.81
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.8
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.79
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.785
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.775
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.775
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.76
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.75
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.75
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.735
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.72
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.705
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.69
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.655
+              }
+            ],
+            "gaps": [],
+            "rank": 1
+          },
+          {
+            "supervisor": {
+              "id": "s_cuhk_seem_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "SEEM",
+              "profile_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+              "normalized_profile_url": "se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.855,
+            "I": 0.69,
+            "S": 0.805,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.855
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.83
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.79
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.7
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.69
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.675
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.675
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.665
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.66
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.65
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.65
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.64
+              }
+            ],
+            "gaps": [],
+            "rank": 2
+          },
+          {
+            "supervisor": {
+              "id": "s_cuhk_cse_cheng_james",
+              "display_name": "Cheng, James",
+              "institution": "CUHK",
+              "department": "CSE",
+              "profile_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+              "normalized_profile_url": "cse.cuhk.edu.hk/~jcheng",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.76,
+            "I": 0.79,
+            "S": 0.769,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+              "quote": "Graduate student recruitment (for August 2027 entry)"
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.79
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.76
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.75
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.635
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.61
+              }
+            ],
+            "gaps": [],
+            "rank": 3
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "research_question_id": "q3",
+        "selected_experience_ids": [
+          "exp_001",
+          "exp_002"
+        ],
+        "mode": "normal",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "v0.1.0",
+        "research_question_id": "q3",
+        "mode": "normal",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "supervisor": {
+              "id": "s_cuhk_seem_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "SEEM",
+              "profile_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+              "normalized_profile_url": "se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.855,
+            "I": 0.725,
+            "S": 0.816,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.855
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.83
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.79
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "His recent research aims to develop fundamental theory on continuous-time reinforcement learning",
+                "char_start": 1047,
+                "char_end": 1143,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.7
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.7
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.675
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.675
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.665
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.65
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.65
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://www.se.cuhk.edu.hk/people/academic-staff/prof-jia-yanwei/",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.64
+              }
+            ],
+            "gaps": [],
+            "rank": 1
+          },
+          {
+            "supervisor": {
+              "id": "s_cuhk_sta_wong_hoi_ying",
+              "display_name": "Wong, Hoi Ying",
+              "institution": "CUHK",
+              "department": "Statistics and Data Science",
+              "profile_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+              "normalized_profile_url": "sta.cuhk.edu.hk/peoples/hywong",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.81,
+            "I": 0.8,
+            "S": 0.807,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.81
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.8
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.79
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.775
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.75
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.735
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.72
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.71
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.705
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.7
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.69
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.655
+              }
+            ],
+            "gaps": [],
+            "rank": 2
+          },
+          {
+            "supervisor": {
+              "id": "s_cuhk_cse_cheng_james",
+              "display_name": "Cheng, James",
+              "institution": "CUHK",
+              "department": "CSE",
+              "profile_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+              "normalized_profile_url": "cse.cuhk.edu.hk/~jcheng",
+              "extraction_depth": "full_page",
+              "sparse": false,
+              "review_status": "approved_identity_source"
+            },
+            "E": 0.76,
+            "I": 0.86,
+            "S": 0.79,
+            "evidence_status": "ok",
+            "recruitment": {
+              "status": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+              "quote": "Graduate student recruitment (for August 2027 entry)"
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.86
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.84
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.76
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.725
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning, recursive self-improvement and continual learning",
+                "char_start": 817,
+                "char_end": 908,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.635
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Evaluation, benchmarking, and rubric-based reward design of LLM Agents",
+                "char_start": 746,
+                "char_end": 816,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.61
+              }
+            ],
+            "gaps": [],
+            "rank": 3
+          }
+        ]
+      }
+    }
+  ]
+}

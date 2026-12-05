@@ -1,0 +1,4446 @@
+{
+  "cases": [
+    {
+      "scenario": "scenario1_one_experience",
+      "synthetic_student_data": true,
+      "contract_version": "0.1.0",
+      "request": {
+        "research_question_id": "q1",
+        "selected_experience_ids": [
+          "exp_001"
+        ],
+        "mode": "normal",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "0.1.0+topic-lexicon-0.1.0",
+        "research_question_id": "q1",
+        "mode": "normal",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "rank": 1,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/yanwei-jia",
+              "normalized_profile_url": "sites.google.com/view/yanwei-jia",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.9,
+            "S": 0.9,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 2,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_gao_xuefeng",
+              "display_name": "Gao, Xuefeng",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~xfgao",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.9,
+            "S": 0.9,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 208,
+                "char_end": 230,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Generative Models",
+                "char_start": 257,
+                "char_end": 274,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5224
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Financial Engineering",
+                "char_start": 233,
+                "char_end": 254,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 208,
+                "char_end": 230,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 3,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_wong_hoi_ying",
+              "display_name": "Wong, Hoi Ying",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Wong, Hoi Ying.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5158,
+            "S": 0.7958,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5096
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 4,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_li_lingfei",
+              "display_name": "Li, Lingfei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/lingfeili/home",
+              "normalized_profile_url": "sites.google.com/view/lingfeili/home",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Computational Finance",
+                "char_start": 248,
+                "char_end": 269,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Computational Finance",
+                "char_start": 248,
+                "char_end": 269,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5354
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 5,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_yang_chen",
+              "display_name": "Yang, Chen",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~cyang",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Market Frictions",
+                "char_start": 213,
+                "char_end": 229,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Market Frictions",
+                "char_start": 213,
+                "char_end": 229,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 6,
+            "supervisor": {
+              "supervisor_id": "s_hku_matthias_buehlmaier",
+              "display_name": "Matthias Buehlmaier",
+              "institution": "HKU",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKU-Matthias Buehlmaier.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5354,
+            "S": 0.7906,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "price discovery",
+                "char_start": 2775,
+                "char_end": 2790,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5129
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5258
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Investment management and investment strategies with a focus on quantamental, quantitative, or data-driven approaches",
+                "char_start": 2618,
+                "char_end": 2735,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5115
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 7,
+            "supervisor": {
+              "supervisor_id": "s_hku_tim_j_boonen",
+              "display_name": "Tim J. Boonen",
+              "institution": "HKU",
+              "department": "Statistics and Actuarial Science",
+              "profile_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+              "normalized_profile_url": "saasresearch.hku.hk/~tjboonen/#div_contact",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5158,
+            "S": 0.7847,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c6",
+                "quote": "optimal (re)insurance",
+                "char_start": 1506,
+                "char_end": 1527,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5129
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "capital allocation",
+                "char_start": 1426,
+                "char_end": 1444,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "insurance economics",
+                "char_start": 1459,
+                "char_end": 1478,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c6",
+                "quote": "optimal (re)insurance",
+                "char_start": 1506,
+                "char_end": 1527,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 8,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_li_gen",
+              "display_name": "Li, Gen",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Li, Gen.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.5096,
+            "I": 0.9,
+            "S": 0.6267,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Reinforcement Learning",
+                "char_start": 742,
+                "char_end": 764,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Statistical Machine Learning",
+                "char_start": 845,
+                "char_end": 873,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5096
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Deep Learning",
+                "char_start": 395,
+                "char_end": 408,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Statistical Machine Learning",
+                "char_start": 845,
+                "char_end": 873,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5096
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Deep Learning",
+                "char_start": 395,
+                "char_end": 408,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Generative AI",
+                "char_start": 459,
+                "char_end": 472,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 9,
+            "supervisor": {
+              "supervisor_id": "s_hkust_wu_lixin",
+              "display_name": "Wu, Lixin",
+              "institution": "HKUST",
+              "department": "Mathematics",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Wu, Lixin.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": 0.5354,
+            "I": 0.5577,
+            "S": 0.5421,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "computational fluid dynamics",
+                "char_start": 570,
+                "char_end": 598,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5577
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Fixed-Income and Credit Derivatives Modeling",
+                "char_start": 626,
+                "char_end": 670,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5224
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Numerical analysis",
+                "char_start": 550,
+                "char_end": 568,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "finance mathematics",
+                "char_start": 600,
+                "char_end": 619,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "Fixed-Income and Credit Derivatives Modeling",
+                "char_start": 626,
+                "char_end": 670,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5224
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Numerical analysis",
+                "char_start": 550,
+                "char_end": 568,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 10,
+            "supervisor": {
+              "supervisor_id": "s_hku_cheng_reynold_c_k",
+              "display_name": "Cheng, Reynold C.K.",
+              "institution": "HKU",
+              "department": "Computer Science in the University of Hong Kong (HKU). His research int",
+              "profile_url": "https://reynold.hku.hk",
+              "normalized_profile_url": "reynold.hku.hk",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.5289,
+            "I": 0.5354,
+            "S": 0.5309,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": "Our lab has a few openings for Postdocs and Ph.D this year. We are looking for talents with research interest in data science (including databases, data mining, NLP, machine learning, AI).  If you are"
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Data Science",
+                "char_start": 2034,
+                "char_end": 2046,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Data Uncertainty Management",
+                "char_start": 2065,
+                "char_end": 2092,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5289
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Graph Analytics",
+                "char_start": 2048,
+                "char_end": 2063,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Data Uncertainty Management",
+                "char_start": 2065,
+                "char_end": 2092,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5289
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Data Science",
+                "char_start": 2034,
+                "char_end": 2046,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Graph Analytics",
+                "char_start": 2048,
+                "char_end": 2063,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "scenario2_two_experiences_q1",
+      "synthetic_student_data": true,
+      "contract_version": "0.1.0",
+      "request": {
+        "research_question_id": "q1",
+        "selected_experience_ids": [
+          "exp_001",
+          "exp_002"
+        ],
+        "mode": "normal",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "0.1.0+topic-lexicon-0.1.0",
+        "research_question_id": "q1",
+        "mode": "normal",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "rank": 1,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/yanwei-jia",
+              "normalized_profile_url": "sites.google.com/view/yanwei-jia",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.9,
+            "S": 0.9,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 2,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_gao_xuefeng",
+              "display_name": "Gao, Xuefeng",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~xfgao",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.9,
+            "S": 0.9,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 208,
+                "char_end": 230,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Generative Models",
+                "char_start": 257,
+                "char_end": 274,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5224
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Financial Engineering",
+                "char_start": 233,
+                "char_end": 254,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 3,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_li_gen",
+              "display_name": "Li, Gen",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Li, Gen.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.7981,
+            "I": 0.9,
+            "S": 0.8287,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Reinforcement Learning",
+                "char_start": 742,
+                "char_end": 764,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Statistical Machine Learning",
+                "char_start": 845,
+                "char_end": 873,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5096
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Deep Learning",
+                "char_start": 395,
+                "char_end": 408,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Deep Learning",
+                "char_start": 395,
+                "char_end": 408,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c5",
+                "quote": "Statistical Machine Learning",
+                "char_start": 845,
+                "char_end": 873,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.7222
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Statistical Machine Learning",
+                "char_start": 845,
+                "char_end": 873,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5096
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 4,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_wong_hoi_ying",
+              "display_name": "Wong, Hoi Ying",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Wong, Hoi Ying.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5158,
+            "S": 0.7958,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Statistical Machine Learning",
+                "char_start": 643,
+                "char_end": 671,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5096
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 5,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_li_lingfei",
+              "display_name": "Li, Lingfei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/lingfeili/home",
+              "normalized_profile_url": "sites.google.com/view/lingfeili/home",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Computational Finance",
+                "char_start": 248,
+                "char_end": 269,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Computational Finance",
+                "char_start": 248,
+                "char_end": 269,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5354
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 6,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_yang_chen",
+              "display_name": "Yang, Chen",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~cyang",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Market Frictions",
+                "char_start": 213,
+                "char_end": 229,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 7,
+            "supervisor": {
+              "supervisor_id": "s_hku_matthias_buehlmaier",
+              "display_name": "Matthias Buehlmaier",
+              "institution": "HKU",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKU-Matthias Buehlmaier.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5354,
+            "S": 0.7906,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "price discovery",
+                "char_start": 2775,
+                "char_end": 2790,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5129
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5258
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Investment management and investment strategies with a focus on quantamental, quantitative, or data-driven approaches",
+                "char_start": 2618,
+                "char_end": 2735,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5115
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 8,
+            "supervisor": {
+              "supervisor_id": "s_hku_tim_j_boonen",
+              "display_name": "Tim J. Boonen",
+              "institution": "HKU",
+              "department": "Statistics and Actuarial Science",
+              "profile_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+              "normalized_profile_url": "saasresearch.hku.hk/~tjboonen/#div_contact",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5158,
+            "S": 0.7847,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c6",
+                "quote": "optimal (re)insurance",
+                "char_start": 1506,
+                "char_end": 1527,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5129
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "capital allocation",
+                "char_start": 1426,
+                "char_end": 1444,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "insurance economics",
+                "char_start": 1459,
+                "char_end": 1478,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c6",
+                "quote": "optimal (re)insurance",
+                "char_start": 1506,
+                "char_end": 1527,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 9,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_cheng_hong",
+              "display_name": "Cheng, Hong",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Cheng, Hong.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.8234,
+            "I": 0.52,
+            "S": 0.7324,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Data Mining for Software Reliability",
+                "char_start": 330,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.52
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Graph Mining and Query Processing",
+                "char_start": 267,
+                "char_end": 301,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Social Network Analysis",
+                "char_start": 304,
+                "char_end": 327,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Social Network Analysis",
+                "char_start": 304,
+                "char_end": 327,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.8234
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Data Mining for Software Reliability",
+                "char_start": 330,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Graph Mining and Query Processing",
+                "char_start": 267,
+                "char_end": 301,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.7222
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          },
+          {
+            "rank": 10,
+            "supervisor": {
+              "supervisor_id": "s_hku_cheng_reynold_c_k",
+              "display_name": "Cheng, Reynold C.K.",
+              "institution": "HKU",
+              "department": "Computer Science in the University of Hong Kong (HKU). His research int",
+              "profile_url": "https://reynold.hku.hk",
+              "normalized_profile_url": "reynold.hku.hk",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.7981,
+            "I": 0.5354,
+            "S": 0.7193,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": "Our lab has a few openings for Postdocs and Ph.D this year. We are looking for talents with research interest in data science (including databases, data mining, NLP, machine learning, AI).  If you are"
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Data Science",
+                "char_start": 2034,
+                "char_end": 2046,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Data Uncertainty Management",
+                "char_start": 2065,
+                "char_end": 2092,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5289
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Graph Analytics",
+                "char_start": 2048,
+                "char_end": 2063,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Graph Analytics",
+                "char_start": 2048,
+                "char_end": 2063,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Data Uncertainty Management",
+                "char_start": 2065,
+                "char_end": 2092,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5289
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Data Science",
+                "char_start": 2034,
+                "char_end": 2046,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「reinforcement_learning」相关内容"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "scenario2_two_experiences_q2",
+      "synthetic_student_data": true,
+      "contract_version": "0.1.0",
+      "request": {
+        "research_question_id": "q2",
+        "selected_experience_ids": [
+          "exp_001",
+          "exp_002"
+        ],
+        "mode": "normal",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "0.1.0+topic-lexicon-0.1.0",
+        "research_question_id": "q2",
+        "mode": "normal",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "rank": 1,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_cheng_hong",
+              "display_name": "Cheng, Hong",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Cheng, Hong.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.8234,
+            "I": 0.9339,
+            "S": 0.8565,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Social Network Analysis",
+                "char_start": 304,
+                "char_end": 327,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.9339
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Data Mining for Software Reliability",
+                "char_start": 330,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.912
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Graph Mining and Query Processing",
+                "char_start": 267,
+                "char_end": 301,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Social Network Analysis",
+                "char_start": 304,
+                "char_end": 327,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.8234
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Data Mining for Software Reliability",
+                "char_start": 330,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Graph Mining and Query Processing",
+                "char_start": 267,
+                "char_end": 301,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.7222
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 2,
+            "supervisor": {
+              "supervisor_id": "s_hkust_song_yangqiu",
+              "display_name": "Song, Yangqiu",
+              "institution": "HKUST",
+              "department": "Computer Science and Engineering",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Song, Yangqiu.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": 0.7981,
+            "I": 0.9189,
+            "S": 0.8343,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Data mining",
+                "char_start": 591,
+                "char_end": 602,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.9189
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Artificial intelligence",
+                "char_start": 566,
+                "char_end": 589,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Information extraction",
+                "char_start": 604,
+                "char_end": 626,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Data mining",
+                "char_start": 591,
+                "char_end": 602,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "Machine learning",
+                "char_start": 628,
+                "char_end": 644,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "Machine learning",
+                "char_start": 628,
+                "char_end": 644,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.5158
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 3,
+            "supervisor": {
+              "supervisor_id": "s_hkust_wong_raymond_chi_wing",
+              "display_name": "Wong, Raymond Chi-Wing",
+              "institution": "HKUST",
+              "department": "Computer Science and Engineering",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Wong, Raymond Chi-Wing.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": 0.7981,
+            "I": 0.9189,
+            "S": 0.8343,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Data mining",
+                "char_start": 670,
+                "char_end": 681,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.9189
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Big data",
+                "char_start": 660,
+                "char_end": 668,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.5423
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Database systems",
+                "char_start": 683,
+                "char_end": 699,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Data mining",
+                "char_start": 670,
+                "char_end": 681,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Database systems",
+                "char_start": 683,
+                "char_end": 699,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.5207
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Big data",
+                "char_start": 660,
+                "char_end": 668,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 4,
+            "supervisor": {
+              "supervisor_id": "s_hku_cheng_reynold_c_k",
+              "display_name": "Cheng, Reynold C.K.",
+              "institution": "HKU",
+              "department": "Computer Science in the University of Hong Kong (HKU). His research int",
+              "profile_url": "https://reynold.hku.hk",
+              "normalized_profile_url": "reynold.hku.hk",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.7981,
+            "I": 0.9,
+            "S": 0.8287,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": "Our lab has a few openings for Postdocs and Ph.D this year. We are looking for talents with research interest in data science (including databases, data mining, NLP, machine learning, AI).  If you are"
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Graph Analytics",
+                "char_start": 2048,
+                "char_end": 2063,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Data Science",
+                "char_start": 2034,
+                "char_end": 2046,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5423
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Data Uncertainty Management",
+                "char_start": 2065,
+                "char_end": 2092,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5345
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Graph Analytics",
+                "char_start": 2048,
+                "char_end": 2063,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Data Uncertainty Management",
+                "char_start": 2065,
+                "char_end": 2092,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5289
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Data Science",
+                "char_start": 2034,
+                "char_end": 2046,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 5,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_li_lingfei",
+              "display_name": "Li, Lingfei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/lingfeili/home",
+              "normalized_profile_url": "sites.google.com/view/lingfeili/home",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5598,
+            "S": 0.809,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c4",
+                "quote": "FinTech",
+                "char_start": 272,
+                "char_end": 279,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5598
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Computational Finance",
+                "char_start": 248,
+                "char_end": 269,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5354
+              }
+            ],
+            "gaps": [
+              "该档案未出现「graph_data_mining」相关内容"
+            ]
+          },
+          {
+            "rank": 6,
+            "supervisor": {
+              "supervisor_id": "s_hku_matthias_buehlmaier",
+              "display_name": "Matthias Buehlmaier",
+              "institution": "HKU",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKU-Matthias Buehlmaier.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5378,
+            "S": 0.7913,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5378
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5154
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Investment management and investment strategies with a focus on quantamental, quantitative, or data-driven approaches",
+                "char_start": 2618,
+                "char_end": 2735,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5258
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Investment management and investment strategies with a focus on quantamental, quantitative, or data-driven approaches",
+                "char_start": 2618,
+                "char_end": 2735,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5115
+              }
+            ],
+            "gaps": [
+              "该档案未出现「graph_data_mining」相关内容"
+            ]
+          },
+          {
+            "rank": 7,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_wong_hoi_ying",
+              "display_name": "Wong, Hoi Ying",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Wong, Hoi Ying.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「graph_data_mining」相关内容"
+            ]
+          },
+          {
+            "rank": 8,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_yang_chen",
+              "display_name": "Yang, Chen",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~cyang",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Market Frictions",
+                "char_start": 213,
+                "char_end": 229,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「graph_data_mining」相关内容"
+            ]
+          },
+          {
+            "rank": 9,
+            "supervisor": {
+              "supervisor_id": "s_hku_tim_j_boonen",
+              "display_name": "Tim J. Boonen",
+              "institution": "HKU",
+              "department": "Statistics and Actuarial Science",
+              "profile_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+              "normalized_profile_url": "saasresearch.hku.hk/~tjboonen/#div_contact",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5,
+            "S": 0.78,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "capital allocation",
+                "char_start": 1426,
+                "char_end": 1444,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "game theory",
+                "char_start": 1446,
+                "char_end": 1457,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "insurance economics",
+                "char_start": 1459,
+                "char_end": 1478,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c6",
+                "quote": "optimal (re)insurance",
+                "char_start": 1506,
+                "char_end": 1527,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「graph_data_mining」相关内容"
+            ]
+          },
+          {
+            "rank": 10,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/yanwei-jia",
+              "normalized_profile_url": "sites.google.com/view/yanwei-jia",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5,
+            "S": 0.78,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q2",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「graph_data_mining」相关内容"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "scenario2_two_experiences_q3",
+      "synthetic_student_data": true,
+      "contract_version": "0.1.0",
+      "request": {
+        "research_question_id": "q3",
+        "selected_experience_ids": [
+          "exp_001",
+          "exp_002"
+        ],
+        "mode": "normal",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "0.1.0+topic-lexicon-0.1.0",
+        "research_question_id": "q3",
+        "mode": "normal",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "rank": 1,
+            "supervisor": {
+              "supervisor_id": "s_hkust_song_yangqiu",
+              "display_name": "Song, Yangqiu",
+              "institution": "HKUST",
+              "department": "Computer Science and Engineering",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Song, Yangqiu.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": 0.7981,
+            "I": 0.9,
+            "S": 0.8287,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c5",
+                "quote": "Text mining",
+                "char_start": 646,
+                "char_end": 657,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Data mining",
+                "char_start": 591,
+                "char_end": 602,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.5162
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Artificial intelligence",
+                "char_start": 566,
+                "char_end": 589,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Data mining",
+                "char_start": 591,
+                "char_end": 602,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c4",
+                "quote": "Machine learning",
+                "char_start": 628,
+                "char_end": 644,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "Machine learning",
+                "char_start": 628,
+                "char_end": 644,
+                "source_url": null,
+                "source_version": "sha256:befc50f8803c64ef",
+                "similarity_r": 0.5158
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 2,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_li_lingfei",
+              "display_name": "Li, Lingfei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/lingfeili/home",
+              "normalized_profile_url": "sites.google.com/view/lingfeili/home",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5513,
+            "S": 0.8065,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c4",
+                "quote": "FinTech",
+                "char_start": 272,
+                "char_end": 279,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5513
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 225,
+                "char_end": 245,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Engineering",
+                "char_start": 201,
+                "char_end": 222,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Computational Finance",
+                "char_start": 248,
+                "char_end": 269,
+                "source_url": "https://sites.google.com/view/lingfeili/home",
+                "source_version": "sha256:28c0b47c9ea69a55",
+                "similarity_r": 0.5354
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          },
+          {
+            "rank": 3,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_wong_hoi_ying",
+              "display_name": "Wong, Hoi Ying",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Wong, Hoi Ying.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "Monte Carlo Simulations",
+                "char_start": 540,
+                "char_end": 563,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 422,
+                "char_end": 442,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial Science",
+                "char_start": 350,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Stochastic Control",
+                "char_start": 737,
+                "char_end": 755,
+                "source_url": null,
+                "source_version": "sha256:91a3ee56f6cdda73",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          },
+          {
+            "rank": 4,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_yang_chen",
+              "display_name": "Yang, Chen",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~cyang",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9158,
+            "I": 0.5,
+            "S": 0.7911,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "Market Frictions",
+                "char_start": 213,
+                "char_end": 229,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Mathematical Finance",
+                "char_start": 190,
+                "char_end": 210,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.9158
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Financial Technology",
+                "char_start": 167,
+                "char_end": 187,
+                "source_url": "http://www1.se.cuhk.edu.hk/~cyang/",
+                "source_version": "sha256:2adc9d57e769a3e9",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          },
+          {
+            "rank": 5,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_gao_xuefeng",
+              "display_name": "Gao, Xuefeng",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~xfgao",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5363,
+            "S": 0.7909,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c4",
+                "quote": "Generative Models",
+                "char_start": 257,
+                "char_end": 274,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5363
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 208,
+                "char_end": 230,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c3",
+                "quote": "Financial Engineering",
+                "char_start": 233,
+                "char_end": 254,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          },
+          {
+            "rank": 6,
+            "supervisor": {
+              "supervisor_id": "s_hku_matthias_buehlmaier",
+              "display_name": "Matthias Buehlmaier",
+              "institution": "HKU",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKU-Matthias Buehlmaier.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5324,
+            "S": 0.7897,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5324
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5132
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Investment management and investment strategies with a focus on quantamental, quantitative, or data-driven approaches",
+                "char_start": 2618,
+                "char_end": 2735,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5118
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5258
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Investment management and investment strategies with a focus on quantamental, quantitative, or data-driven approaches",
+                "char_start": 2618,
+                "char_end": 2735,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5115
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          },
+          {
+            "rank": 7,
+            "supervisor": {
+              "supervisor_id": "s_hku_tim_j_boonen",
+              "display_name": "Tim J. Boonen",
+              "institution": "HKU",
+              "department": "Statistics and Actuarial Science",
+              "profile_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+              "normalized_profile_url": "saasresearch.hku.hk/~tjboonen/#div_contact",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5,
+            "S": 0.78,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "capital allocation",
+                "char_start": 1426,
+                "char_end": 1444,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "game theory",
+                "char_start": 1446,
+                "char_end": 1457,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Actuarial science",
+                "char_start": 1407,
+                "char_end": 1424,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "insurance economics",
+                "char_start": 1459,
+                "char_end": 1478,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c6",
+                "quote": "optimal (re)insurance",
+                "char_start": 1506,
+                "char_end": 1527,
+                "source_url": "https://saasresearch.hku.hk/~tjboonen/#div_contact",
+                "source_version": "sha256:a5f6c1e6f88808f2",
+                "similarity_r": 0.9
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          },
+          {
+            "rank": 8,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/yanwei-jia",
+              "normalized_profile_url": "sites.google.com/view/yanwei-jia",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.9,
+            "I": 0.5,
+            "S": 0.78,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          },
+          {
+            "rank": 9,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_lam_wai",
+              "display_name": "Lam, Wai",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Lam, Wai.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.7222,
+            "I": 0.9,
+            "S": 0.7755,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Intelligent Information Retrieval",
+                "char_start": 200,
+                "char_end": 234,
+                "source_url": null,
+                "source_version": "sha256:4ee7b3e16b441e29",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Text Mining and Machine Learning",
+                "char_start": 164,
+                "char_end": 197,
+                "source_url": null,
+                "source_version": "sha256:4ee7b3e16b441e29",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "Web Mining",
+                "char_start": 237,
+                "char_end": 247,
+                "source_url": null,
+                "source_version": "sha256:4ee7b3e16b441e29",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Text Mining and Machine Learning",
+                "char_start": 164,
+                "char_end": 197,
+                "source_url": null,
+                "source_version": "sha256:4ee7b3e16b441e29",
+                "similarity_r": 0.7222
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c4",
+                "quote": "Reasoning Under Uncertainty",
+                "char_start": 250,
+                "char_end": 278,
+                "source_url": null,
+                "source_version": "sha256:4ee7b3e16b441e29",
+                "similarity_r": 0.5289
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_001",
+                "chunk_id": "c1",
+                "quote": "Text Mining and Machine Learning",
+                "char_start": 164,
+                "char_end": 197,
+                "source_url": null,
+                "source_version": "sha256:4ee7b3e16b441e29",
+                "similarity_r": 0.5075
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 10,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_cheng_hong",
+              "display_name": "Cheng, Hong",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Cheng, Hong.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": 0.8234,
+            "I": 0.5103,
+            "S": 0.7295,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c3",
+                "quote": "Data Mining for Software Reliability",
+                "char_start": 330,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.5103
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c1",
+                "quote": "Graph Mining and Query Processing",
+                "char_start": 267,
+                "char_end": 301,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.5076
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q3",
+                "chunk_id": "c2",
+                "quote": "Social Network Analysis",
+                "char_start": 304,
+                "char_end": 327,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c2",
+                "quote": "Social Network Analysis",
+                "char_start": 304,
+                "char_end": 327,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.8234
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c3",
+                "quote": "Data Mining for Software Reliability",
+                "char_start": 330,
+                "char_end": 367,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.7981
+              },
+              {
+                "student_input_type": "experience",
+                "student_input_id": "exp_002",
+                "chunk_id": "c1",
+                "quote": "Graph Mining and Query Processing",
+                "char_start": 267,
+                "char_end": 301,
+                "source_url": null,
+                "source_version": "sha256:1abaa2fb9548c779",
+                "similarity_r": 0.7222
+              }
+            ],
+            "gaps": [
+              "该档案未出现「nlp_text」相关内容"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "scenario3_explore_no_experience",
+      "synthetic_student_data": true,
+      "contract_version": "0.1.0",
+      "request": {
+        "research_question_id": "q1",
+        "selected_experience_ids": [],
+        "mode": "explore",
+        "exclude_topics": [],
+        "only_confirmed_open": false,
+        "limit": 10
+      },
+      "response": {
+        "algorithm_version": "0.1.0+topic-lexicon-0.1.0",
+        "research_question_id": "q1",
+        "mode": "explore",
+        "tie_break": "normalized_profile_url_then_name",
+        "results": [
+          {
+            "rank": 1,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_jia_yanwei",
+              "display_name": "Jia, Yanwei",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "https://sites.google.com/view/yanwei-jia",
+              "normalized_profile_url": "sites.google.com/view/yanwei-jia",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.9,
+            "S": 0.9,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 221,
+                "char_end": 243,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Decision Analysis in Financial Engineering",
+                "char_start": 176,
+                "char_end": 218,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Information Aggregation and Wisdom of the Crowd",
+                "char_start": 246,
+                "char_end": 293,
+                "source_url": "https://sites.google.com/view/yanwei-jia",
+                "source_version": "sha256:b10e65067871b7b0",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 2,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_li_gen",
+              "display_name": "Li, Gen",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/CUHK-Li, Gen.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.9,
+            "S": 0.9,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Reinforcement Learning",
+                "char_start": 742,
+                "char_end": 764,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Statistical Machine Learning",
+                "char_start": 845,
+                "char_end": 873,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5096
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Deep Learning",
+                "char_start": 395,
+                "char_end": 408,
+                "source_url": null,
+                "source_version": "sha256:89a23c7e0d0be058",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 3,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_gao_xuefeng",
+              "display_name": "Gao, Xuefeng",
+              "institution": "CUHK",
+              "department": "",
+              "profile_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+              "normalized_profile_url": "www1.se.cuhk.edu.hk/~xfgao",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.9,
+            "S": 0.9,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Reinforcement Learning",
+                "char_start": 208,
+                "char_end": 230,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.9
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Generative Models",
+                "char_start": 257,
+                "char_end": 274,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Stochastic Models and Operations Research",
+                "char_start": 164,
+                "char_end": 205,
+                "source_url": "http://www1.se.cuhk.edu.hk/~xfgao/",
+                "source_version": "sha256:b542d69270909080",
+                "similarity_r": 0.5224
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 4,
+            "supervisor": {
+              "supervisor_id": "s_hkust_yi_ke",
+              "display_name": "Yi, Ke",
+              "institution": "HKUST",
+              "department": "Computer Science and Engineering",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Yi, Ke.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.5707,
+            "S": 0.5707,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Data streams",
+                "char_start": 662,
+                "char_end": 674,
+                "source_url": null,
+                "source_version": "sha256:1f28556e1ab18638",
+                "similarity_r": 0.5707
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Data security and privacy",
+                "char_start": 588,
+                "char_end": 613,
+                "source_url": null,
+                "source_version": "sha256:1f28556e1ab18638",
+                "similarity_r": 0.525
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Database theory and algorithms",
+                "char_start": 556,
+                "char_end": 586,
+                "source_url": null,
+                "source_version": "sha256:1f28556e1ab18638",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 5,
+            "supervisor": {
+              "supervisor_id": "s_hkust_wu_lixin",
+              "display_name": "Wu, Lixin",
+              "institution": "HKUST",
+              "department": "Mathematics",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Wu, Lixin.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.5577,
+            "S": 0.5577,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "computational fluid dynamics",
+                "char_start": 570,
+                "char_end": 598,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5577
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "Fixed-Income and Credit Derivatives Modeling",
+                "char_start": 626,
+                "char_end": 670,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5224
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Numerical analysis",
+                "char_start": 550,
+                "char_end": 568,
+                "source_url": null,
+                "source_version": "sha256:79fdc6c4835c65af",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 6,
+            "supervisor": {
+              "supervisor_id": "s_cuhk_cheng_james",
+              "display_name": "Cheng, James",
+              "institution": "CUHK",
+              "department": "Computer Science and Engineering",
+              "profile_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+              "normalized_profile_url": "cse.cuhk.edu.hk/~jcheng",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.5447,
+            "S": 0.5447,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": "Graduate student recruitment (for August 2027 entry):"
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "RL algorithms for long-horizon reasoning",
+                "char_start": 817,
+                "char_end": 857,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.5447
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "RL infrastructure and high-performance systems for large-scale multimodal training and serving",
+                "char_start": 944,
+                "char_end": 1038,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.5277
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c6",
+                "quote": "Multimodal and omni foundation models",
+                "char_start": 1039,
+                "char_end": 1076,
+                "source_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+                "source_version": "sha256:540ac59bcd4aa60f",
+                "similarity_r": 0.5224
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 7,
+            "supervisor": {
+              "supervisor_id": "s_hku_cheng_reynold_c_k",
+              "display_name": "Cheng, Reynold C.K.",
+              "institution": "HKU",
+              "department": "Computer Science in the University of Hong Kong (HKU). His research int",
+              "profile_url": "https://reynold.hku.hk",
+              "normalized_profile_url": "reynold.hku.hk",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.5354,
+            "S": 0.5354,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "confirmed_open",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": "Our lab has a few openings for Postdocs and Ph.D this year. We are looking for talents with research interest in data science (including databases, data mining, NLP, machine learning, AI).  If you are"
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Data Science",
+                "char_start": 2034,
+                "char_end": 2046,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Data Uncertainty Management",
+                "char_start": 2065,
+                "char_end": 2092,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5289
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Graph Analytics",
+                "char_start": 2048,
+                "char_end": 2063,
+                "source_url": "https://reynold.hku.hk",
+                "source_version": "sha256:25714cee6c791288",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 8,
+            "supervisor": {
+              "supervisor_id": "s_hku_matthias_buehlmaier",
+              "display_name": "Matthias Buehlmaier",
+              "institution": "HKU",
+              "department": "",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKU-Matthias Buehlmaier.txt",
+              "extraction_depth": "full_page",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.5354,
+            "S": 0.5354,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c4",
+                "quote": "price discovery",
+                "char_start": 2775,
+                "char_end": 2790,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Asset pricing",
+                "char_start": 2737,
+                "char_end": 2750,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c5",
+                "quote": "Corporate finance and investment banking, in particular mergers & acquisitions (M&A) including leveraged buyouts (LBOs)",
+                "char_start": 2792,
+                "char_end": 2911,
+                "source_url": null,
+                "source_version": "sha256:57eca39540f59ad3",
+                "similarity_r": 0.5129
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 9,
+            "supervisor": {
+              "supervisor_id": "s_hkust_wong_raymond_chi_wing",
+              "display_name": "Wong, Raymond Chi-Wing",
+              "institution": "HKUST",
+              "department": "Computer Science and Engineering",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Wong, Raymond Chi-Wing.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.5354,
+            "S": 0.5354,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Big data",
+                "char_start": 660,
+                "char_end": 668,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Data mining",
+                "char_start": 670,
+                "char_end": 681,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.5158
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Database systems",
+                "char_start": 683,
+                "char_end": 699,
+                "source_url": null,
+                "source_version": "sha256:5e3b96d55930fdf6",
+                "similarity_r": 0.5
+              }
+            ],
+            "gaps": []
+          },
+          {
+            "rank": 10,
+            "supervisor": {
+              "supervisor_id": "s_hkust_zhang_jiheng",
+              "display_name": "Zhang, Jiheng",
+              "institution": "HKUST",
+              "department": "Mathematics",
+              "profile_url": null,
+              "normalized_profile_url": "source/HKUST-Zhang, Jiheng.txt",
+              "extraction_depth": "fact_extract",
+              "sparse": false
+            },
+            "E": null,
+            "I": 0.5354,
+            "S": 0.5354,
+            "evidence_status": "ok",
+            "recruitment": {
+              "state": "unknown",
+              "checked_at": "2026-12-01",
+              "source_url": null,
+              "quote": null
+            },
+            "evidence": [
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c1",
+                "quote": "Applied Probability",
+                "char_start": 537,
+                "char_end": 556,
+                "source_url": null,
+                "source_version": "sha256:774f76b6065eae75",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c3",
+                "quote": "Data Analysis",
+                "char_start": 596,
+                "char_end": 609,
+                "source_url": null,
+                "source_version": "sha256:774f76b6065eae75",
+                "similarity_r": 0.5354
+              },
+              {
+                "student_input_type": "research_question",
+                "student_input_id": "q1",
+                "chunk_id": "c2",
+                "quote": "Stochastic Modeling and Optimization",
+                "char_start": 558,
+                "char_end": 594,
+                "source_url": null,
+                "source_version": "sha256:774f76b6065eae75",
+                "similarity_r": 0.525
+              }
+            ],
+            "gaps": []
+          }
+        ]
+      }
+    }
+  ]
+}

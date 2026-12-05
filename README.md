@@ -1,28 +1,30 @@
 # FTEC5660-group_project
 
-ResearchFit — 证据可追溯的导师匹配（FTEC5660 Agentic AI for Business and FinTech 小组项目）
+ResearchFit — evidence-grounded supervisor matching for the FTEC5660 *Agentic AI for Business and FinTech* group project.
 
-一句话：学生上传 CV，得到**每条推荐都能点开原始来源**的导师 shortlist 和中英双语套磁信草稿；找不到依据的内容不输出。
+In one line: a student uploads a CV and receives a shortlist of supervisors where **every recommendation links back to its original source**, plus a bilingual outreach draft. Anything without supporting evidence is not shown.
 
-## 目录结构
+## Layout
 
-| 目录 | 内容 | 维护者 |
+| Path | Contents | Owner |
 |---|---|---|
-| `preparing/` | 规划文档：`proposal.tex`、`working_plan.tex`、`project_plan.md`（项目总设计） | Colin |
-| `data/profs_original/` | 导师原始资料，一人一个 `.txt`（含内联链接） | Colin / Samiel |
+| `preparing/` | Planning documents: `proposal.tex`, `working_plan.tex`, `project_plan.md`, `development_guide.md` | Colin |
+| `data/profs_original/` | Supervisor source material, one `.txt` per professor, links preserved inline | Colin / Samiel |
+| `apps/api/` | Matching service: source reader, faculty extraction, scoring, evidence edges, `POST /api/v1/matches` | Samiel |
+| `apps/web/` | Web demo: upload, confirmation, questionnaire, results, evidence view, drafts | C |
 
 ```
 data/profs_original/
-├── HKU-*.txt        (7 位)
-├── CUHK-*.txt       (10 位)
-├── HKUST-*.txt      (10 位)
-└── statemen-*.txt   # 每位教授的来源 URL
+├── HKU-*.txt        (7)
+├── CUHK-*.txt       (10)
+├── HKUST-*.txt      (10)
+└── statemen-*.txt   # source URL per professor
 ```
 
-CUHK 等网页归档文本保留页面正文及 `[anchor](url)` 绝对链接。HKUST 批次为来源核验后的事实摘录，并非完整网页归档；研究方向保留来源原文，论文为书目信息，另含采集者的核验说明。每批的来源与例外见对应 `statemen-<UNIV>.txt`。不要将核验说明当成导师研究内容，也不要将采集日期当成网页更新日期。
+The `.txt` files are rendered from archived pages rather than hand-copied: body text is preserved and every hyperlink is kept as `[anchor](url)` with the URL resolved to an absolute address, so the links that would be lost in copy-and-paste are still there.
 
-## 约定
+## Conventions
 
-- **一个教授一个文件**，文件名 `<UNIV>-<Name>.txt`；来源 URL 写在 `statemen-<UNIV>.txt`。
-- **没有原文就不写**：抓不到的内容留空，不用模型补全。
-- 教授身份、职称、研究方向以页面原文为准，不做改写。
+- **One professor, one file**, named `<UNIV>-<Name>.txt`; the source URL lives in `statemen-<UNIV>.txt`.
+- **No source, no statement**: fields that cannot be verified are left empty rather than filled in by a model.
+- Identity, title and research interests follow the wording of the source page; they are not paraphrased.

@@ -5,15 +5,15 @@ from pathlib import Path
 
 import pytest
 
-from apps.api.app.schemas.student import (
+from apps.api.app.services import student_extract
+from apps.api.app.services.resume_reader import blocks_from_text
+from apps.api.app.student_schemas import (
     ExtractedFact,
     QuestionnaireFields,
     QuestionnaireInput,
     ResumeExtraction,
     StudentDocument,
 )
-from apps.api.app.services import student_extract
-from apps.api.app.services.resume_reader import blocks_from_text
 
 FIXTURES = Path(__file__).parent / "fixtures"
 

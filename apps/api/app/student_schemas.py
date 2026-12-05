@@ -1,5 +1,7 @@
 """Student-side extraction contract; no faculty or match data is persisted here."""
 
+"""Student-side extraction contract; no faculty or match data is persisted here."""
+
 from enum import Enum
 from typing import Literal
 

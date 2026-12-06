@@ -19,7 +19,9 @@ from ...services.session_store import (
     StudentSessionStore,
 )
 from ...student_schemas import (
+    EXPERIENCE_ONLY_ID,
     ExtractedFact,
+    ResearchQuestion,
     FactKind,
     QuestionnaireInput,
     ResumeExtraction,
@@ -182,6 +184,7 @@ def _facts_response(extraction: ResumeExtraction) -> dict[str, Any]:
             {
                 "id": fact.id,
                 "kind": fact.kind.value,
+                "title": fact.label,
                 "text": _display_fact_text(fact),
                 "location": _display_fact_location(fact),
                 "confirmed": fact.confirmed,
@@ -309,18 +312,29 @@ async def update_questionnaire(
         raise HTTPException(status_code=410, detail={"code": "session_expired"}) from None
     if not document.resume_review_completed:
         raise HTTPException(status_code=409, detail={"code": "resume_review_required"})
-    if not payload.deepseek_consent:
+    if not payload.experienceOnly and not payload.deepseek_consent:
         raise HTTPException(status_code=403, detail={"code": "deepseek_consent_required"})
-    if bool(payload.questions) == bool(payload.rawAnswers):
+    if payload.experienceOnly and (payload.questions or payload.rawAnswers or payload.explore or not payload.goal):
+        raise HTTPException(422, detail={"code": "invalid_questionnaire"})
+    if not payload.experienceOnly and bool(payload.questions) == bool(payload.rawAnswers):
         raise HTTPException(status_code=422, detail={"code": "provide_questions_or_raw_answers"})
     if payload.questions and payload.goal is None:
         raise HTTPException(status_code=422, detail={"code": "contact_purpose_required"})
 
     question_ids = [question.id for question in payload.questions]
-    if len(set(question_ids)) != len(question_ids):
+    if EXPERIENCE_ONLY_ID in question_ids or len(set(question_ids)) != len(question_ids):
         raise HTTPException(status_code=422, detail={"code": "duplicate_question_id"})
     if any(not question.text.strip() for question in payload.questions):
         raise HTTPException(status_code=422, detail={"code": "research_question_required"})
+    missing_background = [
+        f"research_questions[{index}].explanation"
+        for index, question in enumerate(payload.questions)
+        if not question.detail.strip()
+    ]
+    if missing_background:
+        raise HTTPException(status_code=422, detail={
+            "code": "questionnaire_incomplete", "missing": missing_background,
+        })
     selected_ids = payload.factIds
     if len(set(selected_ids)) != len(selected_ids):
         raise HTTPException(status_code=422, detail={"code": "duplicate_fact_id"})
@@ -333,11 +347,20 @@ async def update_questionnaire(
             raise HTTPException(status_code=409, detail={"code": "unconfirmed_fact"})
     if payload.explore and selected_ids:
         raise HTTPException(status_code=422, detail={"code": "explore_selection_conflict"})
-    if not payload.explore and not 1 <= len(selected_ids) <= 2:
+    if not payload.explore and not selected_ids:
         raise HTTPException(status_code=422, detail={"code": "experience_selection_required"})
 
+    if payload.experienceOnly:
+        normalized = QuestionnaireInput(
+            contact_purpose=payload.goal,
+            research_questions=[ResearchQuestion(
+                id=EXPERIENCE_ONLY_ID, question="按简历经历匹配", explanation="按简历经历匹配",
+            )],
+            method_or_data_preferences=(payload.methods or "").strip() or None,
+            exclusions=(payload.exclusions or "").strip() or None,
+        )
     if payload.questions:
-        # C already separates question and explanation. AI normalizes their text, never the IDs.
+        # Preserve the submitted explanation if normalization omits it.
         raw_answers = json.dumps({
             "ordered_questions": [question.model_dump() for question in payload.questions],
             "contact_purpose": payload.goal,
@@ -346,25 +369,33 @@ async def update_questionnaire(
         }, ensure_ascii=False)
     else:
         raw_answers = payload.rawAnswers or ""
-    try:
-        normalized = await run_in_threadpool(
-            student_extract.extract_questionnaire,
-            raw_answers,
-            deepseek_consent=True,
-            expected_question_ids=question_ids or None,
-        )
-    except student_extract.QuestionnaireStructureError:
-        raise HTTPException(status_code=422, detail={"code": "question_set_changed"}) from None
-    except ValueError:
-        raise HTTPException(status_code=422, detail={"code": "invalid_questionnaire"}) from None
-    except student_extract.StudentExtractionError:
-        raise HTTPException(status_code=502, detail={"code": "questionnaire_extraction_failed"}) from None
+    if not payload.experienceOnly:
+        try:
+            normalized = await run_in_threadpool(
+                student_extract.extract_questionnaire,
+                raw_answers,
+                deepseek_consent=True,
+                expected_question_ids=question_ids or None,
+            )
+        except student_extract.QuestionnaireStructureError:
+            raise HTTPException(status_code=422, detail={"code": "question_set_changed"}) from None
+        except ValueError:
+            raise HTTPException(status_code=422, detail={"code": "invalid_questionnaire"}) from None
+        except student_extract.StudentExtractionError:
+            raise HTTPException(status_code=502, detail={"code": "questionnaire_extraction_failed"}) from None
 
     if payload.goal and normalized.contact_purpose != payload.goal:
         raise HTTPException(status_code=422, detail={"code": "contact_purpose_changed"})
     questionnaire = normalized
     if payload.questions:
+        submitted_details = {q.id: q.detail.strip() for q in payload.questions}
         questionnaire = normalized.model_copy(update={
+            "research_questions": [
+                question.model_copy(update={
+                    "explanation": (question.explanation or "").strip() or submitted_details[question.id],
+                })
+                for question in normalized.research_questions
+            ],
             "method_or_data_preferences": (payload.methods or "").strip() or None,
             "exclusions": (payload.exclusions or "").strip() or None,
         })

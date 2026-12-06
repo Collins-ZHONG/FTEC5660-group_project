@@ -89,13 +89,16 @@ class QuestionnaireInput(QuestionnaireFields):
         return not self.missing_required_fields
 
 
+EXPERIENCE_ONLY_ID = "experience-only"
+
+
 class StudentDocument(StrictModel):
     """Transient student JSON. It is returned to the caller and never persisted here."""
 
     schema_version: Literal["0.2"] = "0.2"
     resume: ResumeExtraction
     questionnaire: QuestionnaireInput
-    selected_experience_fact_ids: list[str] = Field(default_factory=list, max_length=2)
+    selected_experience_fact_ids: list[str] = Field(default_factory=list, max_length=200)
     exploration_mode: bool = False
     resume_review_completed: bool = False
 

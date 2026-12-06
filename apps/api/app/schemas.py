@@ -65,6 +65,10 @@ class ProfessorRecord(BaseModel):
     profile_url: str | None
     normalized_profile_url: str
     research_chunks: list[ResearchChunk]
+    position: str = ""
+    education: str = ""
+    career_excerpt: str = ""
+    personal_url: str | None = None
     extraction_depth: ExtractionDepth
     rights_status: RightsStatus
     recruitment: RecruitmentStatus
@@ -84,6 +88,11 @@ class SupervisorBrief(BaseModel):
     normalized_profile_url: str
     extraction_depth: ExtractionDepth
     sparse: bool
+    position: str = ""
+    education: str = ""
+    career_excerpt: str = ""
+    personal_url: str | None = None
+    research_areas: list[str] = Field(default_factory=list)
 
 
 class EvidenceEdge(BaseModel):
@@ -127,7 +136,8 @@ class MatchRequest(BaseModel):
     """
 
     research_question_id: str = "q1"
-    selected_experience_ids: list[str] = Field(default_factory=list, max_length=2)
+    selected_experience_ids: list[str] = Field(default_factory=list, max_length=200)
+    experience_only: bool = False
     mode: Literal["normal", "explore"] = "normal"
     exclude_topics: list[str] = Field(default_factory=list)
     only_confirmed_open: bool = False

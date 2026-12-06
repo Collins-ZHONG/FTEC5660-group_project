@@ -21,6 +21,19 @@ from apps.api.app.student_schemas import (
 
 
 def synthetic_model(_prompt, schema, values):
+    from apps.api.app.api.v1.drafts import PolishedOutreach, TranslatedLines
+    if schema is PolishedOutreach:
+        payload = values["facts"]
+        if "\nEnglish email validation failed." not in payload:
+            return PolishedOutreach(en="Synthetic draft with 中文", zh="合成邮件。")
+        facts = json.loads(payload.split("\nEnglish email validation failed.", 1)[0])
+        excerpt = facts["faculty_excerpt"] or ""
+        return PolishedOutreach(en="Synthetic polished email. " + excerpt, zh="合成润色邮件。")
+    if schema is TranslatedLines:
+        lines = json.loads(values["lines"])
+        if lines == ["synthetic sync failure"]:
+            raise RuntimeError("Synthetic failure")
+        return TranslatedLines(lines=[f"Synthetic translation line {i}." for i, _ in enumerate(lines, 1)])
     if schema is ResumeExtraction:
         return ResumeExtraction(facts=[
             ExtractedFact(

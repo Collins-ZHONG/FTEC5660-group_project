@@ -89,6 +89,7 @@ def test_synthetic_resume_flows_through_http_and_remains_in_memory(monkeypatch, 
     assert response.json()["facts"] == [{
         "id": "fact-1",
         "kind": "experience",
+        "title": "Synthetic retrieval project",
         "text": "Synthetic retrieval project\nTask: Built retrieval model",
         "location": 'Paragraph 1 · Source: "Built retrieval model for synthetic records"',
         "confirmed": False,
@@ -172,6 +173,17 @@ def test_profile_update_preserves_source_and_questionnaire_is_validated(monkeypa
     assert incomplete.status_code == 422
     assert incomplete.json()["detail"]["code"] == "questionnaire_incomplete"
 
+    def omits_repeated_background(prompt, schema, values):
+        result = _fake_resume_extraction(prompt, schema, values)
+        return result.model_copy(update={
+            "research_questions": [
+                question.model_copy(update={"explanation": None})
+                for question in result.research_questions
+            ],
+        })
+
+    monkeypatch.setattr(student_extract, "_invoke_structured", omits_repeated_background)
+
     questionnaire = test_client.put("/api/v1/questionnaire", json={
         "questions": [{"id": "q1", "text": "How can retrieval be improved?", "detail": "Study synthetic records."}],
         "factIds": ["fact-1"],
@@ -184,6 +196,7 @@ def test_profile_update_preserves_source_and_questionnaire_is_validated(monkeypa
     assert questionnaire.status_code == 200
     assert questionnaire.json()["ready_for_matching"] is True
     assert questionnaire.json()["questions"][0]["id"] == "q1"
+    assert questionnaire.json()["questions"][0]["detail"] == "Study synthetic records."
 
 
 def test_profile_rejects_forged_or_changed_source_ids(monkeypatch, client):

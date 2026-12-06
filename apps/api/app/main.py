@@ -10,6 +10,7 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
+from .api.v1.drafts import router as drafts_router
 from .api.v1.matches import router as matches_router
 from .api.v1.students import router as students_router
 from .services.session_store import StudentSessionStore
@@ -36,4 +37,5 @@ app = FastAPI(title="ResearchFit API", version="0.1.0", lifespan=lifespan)
 app.state.student_session_store = StudentSessionStore()
 app.include_router(matches_router)
 app.include_router(students_router)
+app.include_router(drafts_router)
 app.mount("/app", StaticFiles(directory=Path(__file__).resolve().parents[2] / "web", html=True), name="web")

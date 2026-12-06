@@ -224,3 +224,34 @@ def test_match_result_rejected_when_session_changes_during_scoring(monkeypatch, 
 
     assert response.status_code == status
     assert response.json()["detail"]["code"] == code
+
+
+def test_experience_only_matches_three_confirmed_facts_without_model(monkeypatch, client):
+    test_client, store = client
+    session_id = _upload_and_review(test_client)
+    fact_ids = ["fact-1", "fact-2", "fact-3"]
+
+    def add_experiences(document):
+        fact = document.resume.facts[0]
+        resume = document.resume.model_copy(update={
+            "facts": [fact.model_copy(update={"id": fact_id}) for fact_id in fact_ids],
+        })
+        return document.model_copy(update={"resume": resume})
+
+    store.update(session_id, add_experiences)
+
+    def unexpected_model(*args, **kwargs):
+        pytest.fail("Experience-only matching must not call the questionnaire model")
+
+    monkeypatch.setattr(student_extract, "_invoke_structured", unexpected_model)
+    saved = test_client.put("/api/v1/questionnaire", json={
+        "goal": "PhD", "factIds": fact_ids, "experienceOnly": True,
+    })
+    assert saved.status_code == 200
+    assert saved.json()["factIds"] == fact_ids
+    response = test_client.post("/api/v1/matches", json={"questionId": "experience-only"})
+    assert response.status_code == 200
+    rows = response.json()["results"]
+    assert rows
+    assert all(row["I"] is None and row["E"] == row["S"] for row in rows)
+    assert all(edge["student_input_type"] == "experience" for row in rows for edge in row["evidence"])

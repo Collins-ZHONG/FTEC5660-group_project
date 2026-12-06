@@ -25,7 +25,7 @@ from .schemas import (
     ReviewStatus,
     RightsStatus,
 )
-from .source_reader import RawSource, supervisor_id
+from .source_reader import RawSource, slug, supervisor_id
 
 CHECKED_AT = "2026-12-01"
 MAX_CHUNKS = 6
@@ -314,7 +314,54 @@ def _department(text: str) -> str:
     return dept[:80]
 
 
+def _citation_urls(text: str) -> dict[str, str]:
+    return dict(re.findall(r"(?m)^\[(S\d+)\]\s+\[[^\n]+?\]\((https?://[^\s)]+)\)", text))
+
+
+def _faculty_background(text: str) -> tuple[str, str, str]:
+    lines = [line.strip() for line in text.splitlines()[:20] if line.strip()]
+    position = next((line.split(":", 1)[1].strip() for line in lines
+                     if line.startswith(("Position:", "Title:"))), "")
+    if not position:
+        position = next((line for line in lines[1:] if len(line) <= 110
+                         and re.fullmatch(r"(?i)(?:(?:chair|assistant|associate|adjunct|emeritus|research|visiting) )?professor(?:[,; ].*)?", line)
+                         and not re.search(r"(?i)\b(joined|received|is a|was)\b", line)), "")
+    degree = next((line.partition(":")[2].strip() for line in lines if line.startswith("Education:")), "")
+    if not degree:
+        degree_lines = [line for line in lines[:10] if len(line) <= 140 and re.match(
+            r"(?i)^(?:B\.?[A-Z]{2,4}|M\.?[A-Z]{2,4}|Ph\.?D\.?)(?=[\s,(.;])", line)]
+        degree = " · ".join(degree_lines[:3])
+    excerpt = ""
+    for line in lines:
+        if len(line) <= 140:
+            continue
+        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", line)
+        career = next((item for item in sentences if len(item) <= 320 and re.search(
+            r"(?i)\b(joined|prior to joining|previously|served as|was an? (?:assistant|associate|research))\b", item)), "")
+        if career:
+            excerpt = career
+            break
+    return position, degree, excerpt
+
+
+def _personal_url(text: str) -> str | None:
+    """Read an explicitly labelled personal or author homepage, never a publication link."""
+    for line in text.splitlines():
+        if not re.search(r"(?i)^\s*(?:=>\s*)?(?:\[S\d+\]\s*)?(?:\[|homepage\s*:)", line):
+            continue
+        link = URL_RE.search(line)
+        if link is None:
+            continue
+        label = line[:link.start()]
+        if re.search(r"(?i)\b(personal (?:home\s*page|page|website)|author-maintained homepage|homepage\s*:)", label):
+            return link.group().rstrip(".,;")
+    return None
+
+
 def _profile_url(text: str) -> str | None:
+    citations = _citation_urls(text)
+    if "S1" in citations:
+        return citations["S1"]
     for line in text.splitlines()[:15]:
         for m in URL_RE.finditer(line):
             url = m.group(0)
@@ -332,7 +379,7 @@ def normalize_url(url: str | None, fallback: str) -> str:
     return u.rstrip("/")
 
 
-def extract_record(src: RawSource) -> tuple[ProfessorRecord, list[ExtractionIssue]]:
+def extract_record(src: RawSource, archived_url: str | None = None) -> tuple[ProfessorRecord, list[ExtractionIssue]]:
     issues: list[ExtractionIssue] = []
     sid = supervisor_id(src.institution, src.display_name)
     chunks = extract_chunks(src)
@@ -348,7 +395,13 @@ def extract_record(src: RawSource) -> tuple[ProfessorRecord, list[ExtractionIssu
     if sparse:
         issues.append(ExtractionIssue(sid, "sparse_chunks", f"{len(chunks)} chunk(s)"))
 
-    url = _profile_url(src.text)
+    url = archived_url or _profile_url(src.text)
+    citations = _citation_urls(src.text)
+    for chunk in chunks:
+        line_start = src.text.rfind("\n", 0, chunk.char_start) + 1
+        label = re.match(r"\[(S\d+)\]", src.text[line_start:])
+        chunk.source_url = citations.get(label[1], url) if label else url
+    position, education, career = _faculty_background(src.text)
     record = ProfessorRecord(
         supervisor_id=sid,
         display_name=src.display_name,
@@ -357,6 +410,10 @@ def extract_record(src: RawSource) -> tuple[ProfessorRecord, list[ExtractionIssu
         profile_url=url,
         normalized_profile_url=normalize_url(url, f"source/{src.filename}"),
         research_chunks=chunks,
+        position=position,
+        education=education,
+        career_excerpt=career,
+        personal_url=_personal_url(src.text),
         extraction_depth=depth,
         rights_status=RightsStatus.quote_ok,
         recruitment=extract_recruitment(src),
@@ -373,8 +430,13 @@ def extract_all(profiles: list[RawSource], statements: list[RawSource]) -> tuple
     records: list[ProfessorRecord] = []
     counts = {"confirmed_open": 0, "confirmed_closed": 0, "unknown": 0}
 
+    archived_urls = {
+        (source.display_name.upper(), slug(name)): url
+        for source in statements
+        for name, url in re.findall(r"(?m)^([^\r\n]+)\r?\n(https?://[^\s]+)[ \t]*\r?$", source.text)
+    }
     for src in profiles:
-        record, issues = extract_record(src)
+        record, issues = extract_record(src, archived_urls.get((src.institution, slug(src.display_name))))
         records.append(record)
         report.files_parsed += 1
         report.chunks_total += len(record.research_chunks)

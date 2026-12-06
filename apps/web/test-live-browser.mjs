@@ -96,7 +96,7 @@ try{
   await act("parse");assert.equal(calls.length,0);
   await js("window.confirm=()=>true");await act("parse");
   assert.equal(await js("s.facts.length"),2);
-  await click('[data-confirm="0"]');await click('[data-confirm="1"]');await act("savefacts");
+  assert.ok(await js("s.facts.every(f=>f.confirmed)"));await act("savefacts");
   assert.equal(await js("document.querySelectorAll('[data-pick]').length"),1);
   await click('[data-pick="fact-1"]');
   await input("#q0","How can graph retrieval improve?");await input("#d0","Use synthetic records.");
@@ -107,7 +107,7 @@ try{
   assert.equal(await js("s.result.rows[0].E"),80);
   assert.equal(await js("document.querySelectorAll('article .evidence').length"),2);
   assert.ok(await js("document.querySelector('article details a').href==='https://example.test/faculty'"));
-  assert.equal(await js("document.querySelector('[data-act=draft0]')"),null);
+  assert.ok(await js("!!document.querySelector('[data-act=draft0]')"));
   await act("tab1");assert.equal(await js("s.index"),1);
   assert.equal(await js("s.result.rows[0].questionId"),await js("s.questions[1].id"));
   await click('[data-nav="1"]');await click("#explore");await act("match");

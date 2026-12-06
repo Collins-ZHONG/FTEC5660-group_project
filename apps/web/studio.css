@@ -182,17 +182,60 @@ textarea,input:not([type=checkbox]),select {
 }
 textarea { min-height: 90px; resize: vertical }
 #cv { min-height: 138px }
-input[type=file] { font-size: .9rem }
-input[type=file]::file-selector-button {
-  margin-right: 10px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 5px 8px;
-  background: #fff;
+#review { scroll-margin-top: 18px }
+.file-formats { font-weight: 650; margin: 14px 0 6px }
+.file-picker {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .55rem .7rem;
+  border: 1px solid var(--field-line);
+  border-radius: 9px;
+  background: #fcfbfe;
+}
+.file-button {
+  position: relative;
+  flex-shrink: 0;
+  margin: 0;
+  padding: .45rem .75rem;
+  border: 1px solid var(--field-line);
+  border-radius: 8px;
+  background: white;
   color: var(--accent-dark);
-  font: inherit;
+}
+.file-button:hover { background: var(--lavender) }
+.file-button:focus-within { outline: 2px solid var(--accent); outline-offset: 2px }
+.file-button #file {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  opacity: 0;
   cursor: pointer;
 }
+#selected-file { color: var(--muted); overflow-wrap: anywhere }
+.experience-options { display: grid; gap: .7rem; margin-top: .85rem }
+.experience-choice {
+  background: #fcfbfe;
+  padding: .75rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.experience-choice-title {
+  display: flex;
+  align-items: start;
+  gap: .6rem;
+  margin: 0;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.experience-choice details { margin: .4rem 0 0 1.85rem; border: 0; padding: 0 }
+.experience-choice details p { margin: .5rem 0; color: var(--muted) }
+.faculty-links { display: flex; flex-wrap: wrap; gap: .65rem 1.2rem; }
+.faculty-links a { font-weight: 650 }
+.draft-context { margin: .45rem 0 0; font-size: .875rem }
 input[type=checkbox] { width: 17px; height: 17px; flex-shrink: 0; accent-color: var(--accent) }
 .fact { padding: 12px 0; border-top: 1px solid var(--line) }
 .fact textarea { min-height: 62px }
@@ -225,6 +268,7 @@ details[open] summary { margin-bottom: 10px }
 .evidence p:last-child { margin-bottom: 0 }
 .baseline { white-space: pre-wrap }
 .pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin: 18px 0 }
+.pair.single-draft { grid-template-columns: minmax(0, 1fr) }
 .pair > div { padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--wash) }
 .pair label { margin-top: 0 }
 .pair textarea { min-height: 300px; background: #fff }
@@ -269,3 +313,14 @@ dialog::backdrop { background: #24183678 }
   .pair { grid-template-columns: 1fr }
   .pair textarea { min-height: 240px }
 }
+
+.faculty-overview section { margin: .65rem 0; }
+.faculty-overview h3 { margin: 0 0 .2rem; }
+.faculty-overview ul { margin: 0; padding-left: 1.3rem; }
+.faculty-overview p { margin: .2rem 0; }
+
+.draft-sync { margin-top: 1rem; padding: .5rem .85rem; border: 1px solid var(--line); border-radius: 10px; background: var(--wash); }
+.draft-sync .check { margin: .25rem 0; font-weight: 650; }
+.draft-sync small { display: block; }
+#sync-status:empty { display: none; }
+#sync-status { margin-top: .25rem; color: var(--accent-dark); }

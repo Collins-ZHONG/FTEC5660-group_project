@@ -2,7 +2,7 @@
 
 Scoring contract (development_guide.md section 3):
     r(a,b) = (1 + cos(a,b)) / 2
-    E(p)   = max_e max_c r(e,c)       e comes only from the 1-2 confirmed experiences the student selected
+    E(p)   = max_e max_c r(e,c)       e comes only from the confirmed experiences the student selected
     I(p)   = max_c r(q,c)
     S(p)   = 0.7E + 0.3I
 Ties are broken by normalized official URL, then by name; the number of matched chunks does not take
@@ -125,8 +125,9 @@ def match(request: MatchRequest, ctx: MatchContext) -> MatchResponse:
         exp_edges: list[EvidenceEdge] = []
 
         for chunk, cvec in chunk_vecs:
-            rq = r_of(provider.cosine(q_vec, cvec))
-            q_edges.append(_edge("research_question", question.question_id, chunk, prof, rq))
+            if not request.experience_only:
+                rq = r_of(provider.cosine(q_vec, cvec))
+                q_edges.append(_edge("research_question", question.question_id, chunk, prof, rq))
             for fid, fvec in fact_vecs:
                 re_ = r_of(provider.cosine(fvec, cvec))
                 exp_edges.append(_edge("experience", fid, chunk, prof, re_))
@@ -142,7 +143,7 @@ def match(request: MatchRequest, ctx: MatchContext) -> MatchResponse:
         elif e_val is not None and i_val is not None:
             s_val = round(WEIGHT_E * e_val + WEIGHT_I * i_val, 4)
         else:
-            s_val = i_val
+            s_val = e_val if request.experience_only else i_val
 
         top_edges = q_edges[:MAX_EDGES_PER_INPUT] + (
             exp_edges[:MAX_EDGES_PER_INPUT] if mode == "normal" else [])
@@ -159,6 +160,11 @@ def match(request: MatchRequest, ctx: MatchContext) -> MatchResponse:
                 normalized_profile_url=prof.normalized_profile_url,
                 extraction_depth=prof.extraction_depth,
                 sparse=prof.sparse,
+                position=prof.position,
+                education=prof.education,
+                career_excerpt=prof.career_excerpt,
+                personal_url=prof.personal_url,
+                research_areas=[chunk.quote for chunk in prof.research_chunks[:4]],
             ),
             E=e_val,
             I=i_val,
@@ -166,7 +172,7 @@ def match(request: MatchRequest, ctx: MatchContext) -> MatchResponse:
             evidence_status="insufficient_evidence" if insufficient else "ok",
             recruitment=prof.recruitment,
             evidence=top_edges,
-            gaps=_gaps(prof, q_vec) if mode == "normal" else [],
+            gaps=_gaps(prof, q_vec) if mode == "normal" and not request.experience_only else [],
         ))
 
     results.sort(key=lambda r: (
@@ -193,7 +199,7 @@ def _edge(kind: str, input_id: str, chunk, prof: ProfessorRecord, r: float) -> E
         quote=chunk.quote,
         char_start=chunk.char_start,
         char_end=chunk.char_end,
-        source_url=prof.profile_url,
+        source_url=chunk.source_url or prof.profile_url,
         source_version=chunk.source_version,
         similarity_r=r,
     )

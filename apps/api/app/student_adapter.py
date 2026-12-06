@@ -11,7 +11,7 @@ from .schemas import (
     ResumeFact,
     StudentProfile,
 )
-from .student_schemas import ExtractedFact, FactKind, StudentDocument
+from .student_schemas import EXPERIENCE_ONLY_ID, ExtractedFact, FactKind, StudentDocument
 
 
 class StudentAdapterError(ValueError):
@@ -78,7 +78,7 @@ def _validate_document(document: StudentDocument) -> None:
     if document.exploration_mode:
         if selected_ids:
             raise StudentAdapterError("explore_selection_conflict")
-    elif not 1 <= len(selected_ids) <= 2:
+    elif not selected_ids:
         raise StudentAdapterError("experience_selection_required")
 
     facts_by_id = {fact.id: fact for fact in document.resume.facts}
@@ -149,5 +149,6 @@ def to_match_request(
             [] if document.exploration_mode else list(document.selected_experience_fact_ids)
         ),
         mode="explore" if document.exploration_mode else "normal",
+        experience_only=requested_question_id == EXPERIENCE_ONLY_ID,
         exclude_topics=stored_exclusions,
     )

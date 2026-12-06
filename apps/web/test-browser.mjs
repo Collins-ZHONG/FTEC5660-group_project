@@ -41,13 +41,22 @@ try{
     if(n===2)assert.equal(await js("s.result.rows[0].E"),null);
     await click("summary");assert.ok(await js("document.querySelector('details a').href.startsWith('https://')"));
     await language("en");assert.ok(await js("document.querySelector(\x27details\x27).open"));await act("draft0");assert.equal(await js("s.step"),3);
-    const en=await js("s.draft.en");await input("#zh","已编辑的合成草稿");assert.equal(await js("s.draft.en"),en);
+    assert.ok(await js("$('#zh').parentElement.hidden && !document.querySelector('[data-act=translate]')"));
+    await input("#en","Edited English draft");
+    await click("#verified");
+    await language("zh");
+    assert.ok(await js("!$('#zh').parentElement.hidden && !!document.querySelector('[data-act=translate]')"));
+    assert.equal(await js("$('#verified').checked"),false);
+    await input("#zh","已编辑的合成草稿");
+    await language("en");
+    assert.equal(await js("$('#en').value"),"Edited English draft");
+    assert.equal(await js("$('#verified').checked"),true);
     await language("zh");assert.equal(await js("$(\x27#zh\x27).value"),"已编辑的合成草稿");await act("copyen");assert.match(await js("$('#status').textContent"),/先核对/);
     await act("translate");assert.equal(await js("s.draft.zh"),"已编辑的合成草稿");
     await click("#verified");await act("downloadzh");assert.match(await js("$('#status').textContent"),/已下载/);
     assert.equal(await until(async()=>{try{return await readFile(join(dir,"ResearchFit-zh.txt"),"utf8")}catch{return false}}),"已编辑的合成草稿");await rm(join(dir,"ResearchFit-zh.txt"));await click("#reset");await click("#erase");assert.equal(await js("s.limit"),0);assert.equal(await js("s.facts.length"),0)
   }
-  await act("parse");assert.match(await js("$('#status').textContent"),/输入简历/);
+  await act("parse");assert.match(await js("$('#status').textContent"),/选择简历文件或粘贴文本/);
   await input("#cv","An unrelated example");await act("parse");await act("savefacts");await input("#q0","Unrelated topic");await act("match");assert.equal(await js("s.result.rows.length"),0);
   await act("backq");await input("#q0","database queries");await act("match");assert.ok(await js("s.result.rows.length"));
   await language("en");for(const width of [390,1280]){

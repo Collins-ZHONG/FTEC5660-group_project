@@ -1,0 +1,14 @@
+**
+!apps/
+!apps/api/
+!apps/api/app/
+!apps/api/app/**
+!apps/api/requirements.txt
+!apps/web/
+!apps/web/*.css
+!apps/web/*.js
+!apps/web/*.html
+!data/
+!data/profs_original/
+!data/profs_original/*.txt
+**/__pycache__/

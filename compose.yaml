@@ -1,0 +1,16 @@
+services:
+  researchfit:
+    build: .
+    ports:
+      - "127.0.0.1:8767:8000"
+    environment:
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-chat}
+    read_only: true
+    tmpfs:
+      - /tmp
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/app/', timeout=3).close()"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

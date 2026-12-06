@@ -4,6 +4,21 @@ ResearchFit — evidence-grounded supervisor matching for the FTEC5660 *Agentic 
 
 In one line: a student uploads a CV and receives a shortlist of supervisors where **every recommendation links back to its original source**, plus a bilingual outreach draft. Anything without supporting evidence is not shown.
 
+## Run the integrated workspace
+
+Use Python 3.11 or later. From the repository root:
+
+```powershell
+python -m pip install -r apps/api/requirements.txt
+python -m uvicorn apps.api.app.main:app --host 127.0.0.1 --port 8767 --no-access-log
+```
+
+Open http://127.0.0.1:8767/app/. Set `DEEPSEEK_API_KEY` in the server environment or a local `.env` for CV extraction, questionnaire processing and optional translation. A single server keeps the student session in memory. Alternatively run `docker compose up --build` and open the same URL.
+
+Review the extracted CV facts, select experience and research questions, then inspect a supervisor’s evidence. **Create outreach draft** assembles English and Chinese templates from your confirmed facts and the current source excerpt. Original evidence retains its language. After editing Chinese, preview and accept an English translation. Review the final text before copying or downloading. Clear the session when finished.
+
+For an offline walkthrough, open `apps/web/index.html` directly. It uses three sample faculty profiles.
+
 ## Layout
 
 | Path | Contents | Owner |

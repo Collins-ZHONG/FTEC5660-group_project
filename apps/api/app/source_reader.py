@@ -78,7 +78,7 @@ def read_one(path: pathlib.Path) -> RawSource:
     )
 
 
-def read_all(directory: pathlib.Path) -> tuple[list[RawSource], list[dict]]:
+def read_all(directory: pathlib.Path) -> tuple[list[RawSource], list[RawSource]]:
     """Return (supervisor profiles, statement files). Raises SourceReadError on failure."""
     profiles: list[RawSource] = []
     statements: list[RawSource] = []

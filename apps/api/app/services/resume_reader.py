@@ -28,11 +28,20 @@ def read_resume_bytes(filename: str, content: bytes) -> list[TextBlock]:
     if not content:
         raise ValueError("The CV file is empty")
     if suffix == ".pdf":
-        from pypdf import PdfReader
+        from pypdfium2 import PdfDocument
 
         try:
-            return [TextBlock(text=text.strip(), page=i) for i, page in enumerate(PdfReader(BytesIO(content)).pages, 1)
-                    if (text := page.extract_text()).strip()]
+            blocks = []
+            with PdfDocument(content) as document:
+                for i in range(len(document)):
+                    page = document[i]
+                    try:
+                        text = page.get_textpage().get_text_bounded().replace('\r\n', '\n').strip()
+                    finally:
+                        page.close()
+                    if text:
+                        blocks.append(TextBlock(text=text, page=i + 1))
+            return blocks
         except Exception:  # noqa: BLE001 - parser exceptions may contain uploaded CV excerpts
             raise ValueError("Could not parse CV file") from None
     if suffix == ".docx":

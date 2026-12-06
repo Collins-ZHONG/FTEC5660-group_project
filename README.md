@@ -2,22 +2,49 @@
 
 ResearchFit — evidence-grounded supervisor matching for the FTEC5660 *Agentic AI for Business and FinTech* group project.
 
-In one line: a student uploads a CV and receives a shortlist of supervisors where **every recommendation links back to its original source**, plus a bilingual outreach draft. Anything without supporting evidence is not shown.
+Students can upload a CV, review extracted experiences, compare supervisors, and draft an outreach email. Match cards show research evidence and profile links where available.
 
-## Run the integrated workspace
+## Quick start
 
-Use Python 3.11 or later. From the repository root:
+### Windows PowerShell
+
+Use Git, Python 3.11 or later, and a modern browser. In a fresh terminal:
 
 ```powershell
-python -m pip install -r apps/api/requirements.txt
-python -m uvicorn apps.api.app.main:app --host 127.0.0.1 --port 8767 --no-access-log
+git clone https://github.com/Collins-ZHONG/FTEC5660-group_project.git
+cd FTEC5660-group_project
+
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r apps/api/requirements.txt
+Copy-Item .env.example .env
 ```
 
-Open http://127.0.0.1:8767/app/. Set `DEEPSEEK_API_KEY` in the server environment or a local `.env` for CV extraction, questionnaire processing and optional translation. A single server keeps the student session in memory. Alternatively run `docker compose up --build` and open the same URL.
+If you already cloned the repo or created `.env`, use the existing checkout and edit its configuration file. In the repository root’s `.env`, replace the placeholder in `DEEPSEEK_API_KEY` with your own DeepSeek API key. `.env` is Git-ignored. Keep `DEEPSEEK_MODEL` at the example value unless you need to select a different model for your account.
 
-Review the extracted CV facts, select experience and research questions, then inspect a supervisor’s evidence. **Create outreach draft** assembles English and Chinese templates from your confirmed facts and the current source excerpt. Original evidence retains its language. After editing Chinese, preview and accept an English translation. Review the final text before copying or downloading. Clear the session when finished.
+From the same repository root, start the server:
 
-For an offline walkthrough, open `apps/web/index.html` directly. It uses three sample faculty profiles.
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn apps.api.app.main:app --host 127.0.0.1 --port 8767 --no-access-log
+```
+
+Open [ResearchFit](http://127.0.0.1:8767/app/). The terminal should show that Uvicorn is running. Leave it open while using the app. If port 8767 is busy, choose another port in the command and use that port in the URL.
+
+On macOS or Linux, use `python3 -m venv .venv`, `cp .env.example .env`, and `.venv/bin/python` in place of the Windows virtual-environment executable.
+
+### Docker Compose
+
+With Docker and Compose installed, configure the root `.env` as above, run `docker compose up --build` from the repository root, and open [ResearchFit](http://127.0.0.1:8767/app/).
+
+### Verify your setup
+
+1. At `/app/`, choose **Compare research areas** and accept the DeepSeek prompt for the fictional CV. Extraction should take you to **Review your experience**.
+2. Save the reviewed experiences, select one or more, then choose **Find supervisors**. The example includes research questions and context. Accept the questionnaire prompt, or clear the questions to match using experience alone.
+3. Open a result’s evidence and choose **Create outreach draft**. You can use the basic draft or consent to DeepSeek polishing. In the Chinese interface, edit the Chinese draft and choose **Translate and update English draft**, or enable **Automatically sync the English draft**. The translation replaces the English text in place. Review the draft before copying or downloading it.
+4. Choose **Clear session** when finished. Student data is held in server memory for the current session and expires after 30 minutes of inactivity.
+
+A working home page confirms the web server is reachable. A successful sample extraction also confirms the DeepSeek connection. If extraction fails, check that the running server can read the root `.env`, the key belongs to your account, and your account can call the model. Restart the server after editing the configuration.
+
+For a demo without a key, open `apps/web/index.html` directly and choose a sample. This offline mode uses local mock matching and draft templates.
 
 ## Layout
 

@@ -1,0 +1,384 @@
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+\babelfont{sf}{Noto Sans}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\usetikzlibrary{arrows.meta,shadings,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\tolerance=1500
+
+\definecolor{Ink}{HTML}{211530}
+\definecolor{Purple}{HTML}{432165}
+\definecolor{Violet}{HTML}{67468C}
+\definecolor{Lilac}{HTML}{DBCAEE}
+\definecolor{Wash}{HTML}{F5F1F9}
+\definecolor{Line}{HTML}{DBD0E7}
+\definecolor{Muted}{HTML}{555063}
+\definecolor{Gold}{HTML}{F1CB77}
+\definecolor{Cream}{HTML}{FBF2DD}
+\definecolor{Teal}{HTML}{1F6E75}
+\definecolor{Rust}{HTML}{9E3B4B}
+\definecolor{Slate}{HTML}{8C859C}
+
+\newcommand{\bul}{\setlength{\hangindent}{16mm}\setlength{\hangafter}{1}%
+  \noindent\textcolor{Gold}{\rule[1.7mm]{10mm}{1.3mm}}\hspace{5mm}}
+
+\tikzset{
+  lb/.style={anchor=north west,align=center,rounded corners=3mm,
+             fill=Purple,text=white,inner xsep=3mm,inner ysep=1mm,
+             minimum width=240mm,minimum height=20mm,
+             font=\fontsize{36}{40}\selectfont\bfseries},
+  bs/.style={anchor=west,align=center,rounded corners=2.6mm,
+             fill=Purple,text=white,inner xsep=3mm,inner ysep=1mm,
+             minimum width=160mm,minimum height=15mm,
+             font=\fontsize{28}{32}\selectfont\bfseries},
+  bx/.style={anchor=north west,inner sep=0pt,align=left,text width=517mm,
+             font=\fontsize{25}{33}\selectfont,text=Ink},
+  hd/.style={anchor=north west,inner sep=0pt,align=left,text width=240mm,
+             font=\fontsize{40}{48}\selectfont\bfseries,text=Ink},
+  bd/.style={anchor=north west,inner sep=0pt,align=left,text width=240mm,
+             font=\fontsize{28}{38}\selectfont,text=Ink},
+  sm/.style={anchor=north west,inner sep=0pt,align=left,text width=240mm,
+             font=\fontsize{26}{35}\selectfont,text=Ink},
+}
+
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+
+% ================================================================ background
+\fill[Wash] (0,0) rectangle (841,1189);
+
+% ================================================================ masthead
+\path[fill=Purple] (0,0) rectangle (841,226);
+\path[fill=Violet] (606,0) -- (841,0) -- (841,226) -- (548,226) -- cycle;
+\begin{scope}
+  \clip (0,0) rectangle (841,226);
+  \shade[inner color=white,outer color=Violet,opacity=0.12] (706,124) circle[radius=100mm];
+\end{scope}
+\fill[Gold] (0,226) rectangle (841,228.8);
+
+\node[anchor=north west,inner sep=0pt,text width=580mm,align=left,text=Lilac]
+  at (34,20) {\fontsize{26}{31}\selectfont\bfseries THE CHINESE UNIVERSITY OF HONG KONG\\[2.6mm]
+   {\fontsize{26}{31}\selectfont FTEC5660 \enspace Agentic AI for Business and FinTech}};
+
+\node[anchor=north west,inner sep=0pt,text=white,text width=600mm,align=left]
+  at (34,60) {\fontsize{128}{128}\selectfont\bfseries ResearchFit};
+\fill[Gold] (34,110) rectangle +(82,2.8);
+\node[anchor=north west,inner sep=0pt,text=white,text width=580mm,align=left,
+      font=\fontsize{42}{52}\selectfont]
+  at (34,122) {Every match ships with its evidence: a CV fact,\\
+    a verbatim source span, and a claim you can defend.};
+\node[anchor=north west,inner sep=0pt,text=Lilac,text width=575mm,align=left]
+  at (34,173) {\fontsize{25}{33}\selectfont Scope: curated snapshot of 27 faculty pages across CUHK (10), HKUST (10) and HKU (7),
+    each archived with URL, fetch date and version.};
+\node[anchor=north west,inner sep=0pt,text=Gold,text width=620mm,align=left]
+  at (34,205) {\fontsize{25}{30}\selectfont\bfseries
+    CAI, Yuquan (1155268225)\quad ZHONG, Zewei (1155272720)\quad SUN, Yusu (1155267751)};
+
+% official CUHK crest, set as a seal rather than a floating logo
+\fill[Cream] (738,115) circle[radius=72];
+\draw[Gold,line width=3pt] (738,115) circle[radius=66];
+\node at (738,115) {\includegraphics[width=104mm]{cuhk-emblem-hi.png}};
+
+% ================================================================ at a glance
+\path[fill=white,draw=Line,line width=1pt,rounded corners=5mm] (34,240) rectangle (807,316);
+\foreach \x in {226.25,418.5,610.75}{
+  \path[draw=Line,line width=1pt] (\x,254) -- (\x,302);
+}
+\node at (130.1,268) {\fontsize{58}{58}\selectfont\bfseries\textcolor{Purple}{27}};
+\node[anchor=north,text width=172mm,align=center] at (130.1,286)
+  {\fontsize{23}{29}\selectfont\textcolor{Muted}{supervisors (CUHK 10 $\cdot$ HKUST 10 $\cdot$ HKU 7)}};
+
+\node at (322.3,268) {\fontsize{58}{58}\selectfont\bfseries\textcolor{Purple}{106 / 106}};
+\node[anchor=north,text width=172mm,align=center] at (322.3,286)
+  {\fontsize{23}{29}\selectfont\textcolor{Muted}{research chunks traceable ($\le$ 6/prof)}};
+
+\node at (514.6,268) {\fontsize{58}{58}\selectfont\bfseries\textcolor{Purple}{50 / 50}};
+\node[anchor=north,text width=172mm,align=center] at (514.6,286)
+  {\fontsize{23}{29}\selectfont\textcolor{Muted}{scores deterministically recomputed}};
+
+\node at (706.9,268) {\fontsize{58}{58}\selectfont\bfseries\textcolor{Purple}{0}};
+\node[anchor=north,text width=172mm,align=center] at (706.9,286)
+  {\fontsize{23}{29}\selectfont\textcolor{Muted}{sentences emitted without a source}};
+
+% ================================================================ COLUMN 1 : INTRO + RECRUITMENT + CHALLENGE
+
+\node[lb,name=c1l] at (34,328) {INTRO};
+\node[hd,name=c1h] at ($(c1l.south west)+(0,5)$) {Two failures, one silent gap.};
+\node[sm,name=c1a] at ($(c1h.south west)+(0,8)$)
+  {\bul\textbf{Screening cost.} A department page, lab site and paper list per candidate, reopened on every edit.};
+\node[sm,name=c1b] at ($(c1a.south west)+(0,10)$)
+  {\bul\textbf{Unprovable fit.} Skimmed abstracts and fluent models produce claims a student cannot defend.};
+\node[sm,name=c1c] at ($(c1b.south west)+(0,10)$)
+  {\bul\textbf{The silent gap.} Only 4 of 27 pages mention hiring; empty pages are returned as unverified.};
+
+% Recruitment tri-state card (fused from PDF 1)
+\node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
+      inner xsep=11mm,inner ysep=8mm,align=left,text=Ink,text width=218mm,name=recbox]
+  at ($(c1c.south west)+(0,14)$)
+  {{\fontsize{22}{26}\selectfont\bfseries\textcolor{Purple}{FIGURE 1. RECRUITMENT IS NOT INFERRED (27 PAGES)}}\\[3mm]
+   \begin{tikzpicture}[x=1mm,y=1mm]
+     \fill[Teal] (0,0) rectangle (24,8);
+     \fill[Rust] (24,0) rectangle (32,8);
+     \fill[Slate] (32,0) rectangle (216,8);
+   \end{tikzpicture}\\[3mm]
+   {\fontsize{22}{28}\selectfont
+    \textcolor{Teal}{\textbf{3 open}} \enspace$\cdot$\enspace
+    \textcolor{Rust}{\textbf{1 closed}} \enspace$\cdot$\enspace
+    \textcolor{Muted}{\textbf{23 unknown / unverified}}}\\[2mm]
+   {\fontsize{20}{26}\selectfont\textcolor{Muted}{Read only from explicit statements, never from research similarity; never enters $S$.}}};
+
+\node[lb,name=c1w] at ($(recbox.south west)+(0,16)$) {WHO IT IS FOR, WHO PAYS};
+\node[sm,name=c1wb] at ($(c1w.south west)+(0,7)$)
+  {UG and master's students preparing HK MPhil, PhD or RA applications, 2--6 weeks before first contact. Self-funded (HKD 300--800), decided without procurement.};
+
+\node[lb,name=c1q] at ($(c1wb.south west)+(0,16)$) {CHALLENGE \& RELATED WORK};
+\node[hd,name=c1qh] at ($(c1q.south west)+(0,5)$) {Ranking exists. Provenance does not.};
+\node[sm,name=c1q0] at ($(c1qh.south west)+(0,7)$)
+  {Existing tools return reading lists, invent citations, or charge thousands without an audit trail; none treat hiring silence honestly:};
+
+\node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
+      inner xsep=9mm,inner ysep=7.5mm,align=left,text=Ink,text width=222mm,name=c1tbl]
+  at ($(c1q0.south west)+(0,12)$)
+  {{\fontsize{21}{25}\selectfont\bfseries\textcolor{Purple}{TABLE 1. LANDSCAPE COMPARISON}}\\[3mm]
+   {\fontsize{21}{27}\selectfont
+   \begin{tabular}{@{}llll@{}}
+   \toprule
+   \textbf{Approach} & \textbf{Provenance} & \textbf{Silence} & \textbf{Cost} \\
+   \midrule
+   Search portals & Page only & Ignored & Free \\
+   Chat models & Hallucinated & Guessed & Low \\
+   Consultants & Unaudited & Guessed & High \\
+   \textbf{ResearchFit} & \textbf{Verbatim span} & \textbf{Unknown} & \textbf{HKD 300--800} \\
+   \bottomrule
+   \end{tabular}}\\[2.5mm]
+   {\fontsize{19}{24}\selectfont\textcolor{Muted}{Only ResearchFit binds every claim to a verbatim span and respects silence.}}};
+
+% ================================================================ COLUMN 2 : CONTRIBUTION 1 + 2
+
+\node[lb,name=c2l] at (300,328) {CONTRIBUTION 1};
+\node[hd,name=c2h] at ($(c2l.south west)+(0,5)$) {Four steps, one export (Figure 2)};
+
+\node[sm,name=t1,text width=206mm] at ($(c2h.south west)+(34,11)$)
+  {\fontsize{27}{33}\selectfont\bfseries Review the CV \textcolor{Violet}{\fontsize{21}{25}\selectfont (Consent Gate 1)}\\[1.5mm]
+   {\fontsize{24}{32}\selectfont\textcolor{Muted}{PDF/DOCX/TXT parsed locally; DeepSeek extracts facts only after consent. All start unconfirmed (HTTP 409 if skipped).}}};
+\node[circle,fill=Purple,minimum size=17mm,inner sep=0pt] at ($(t1.north west)+(-25,6)$)
+  {\fontsize{22}{22}\selectfont\bfseries\textcolor{white}{1}};
+
+\node[sm,name=t2,text width=206mm] at ($(t1.south west)+(0,11)$)
+  {\fontsize{27}{33}\selectfont\bfseries State the intent \textcolor{Violet}{\fontsize{21}{25}\selectfont (Consent Gate 2)}\\[1.5mm]
+   {\fontsize{24}{32}\selectfont\textcolor{Muted}{Choose PhD/MPhil/RA, 1--3 ordered questions, selected experiences, and explicit topic exclusions.}}};
+\node[circle,fill=Purple,minimum size=17mm,inner sep=0pt] at ($(t2.north west)+(-25,6)$)
+  {\fontsize{22}{22}\selectfont\bfseries\textcolor{white}{2}};
+
+\node[sm,name=t3,text width=206mm] at ($(t2.south west)+(0,11)$)
+  {\fontsize{27}{33}\selectfont\bfseries Rank deterministically \textcolor{Teal}{\fontsize{21}{25}\selectfont (Local Code)}\\[1.5mm]
+   {\fontsize{24}{32}\selectfont\textcolor{Muted}{Local \texttt{topic\_lexicon} + 256-dim hashed BoW vectors compute $E$, $I$, $S$ and evidence edges. DeepSeek never ranks.}}};
+\node[circle,fill=Purple,minimum size=17mm,inner sep=0pt] at ($(t3.north west)+(-25,6)$)
+  {\fontsize{22}{22}\selectfont\bfseries\textcolor{white}{3}};
+
+\node[sm,name=t4,text width=206mm] at ($(t3.south west)+(0,11)$)
+  {\fontsize{27}{33}\selectfont\bfseries Draft inside it \textcolor{Violet}{\fontsize{21}{25}\selectfont (Consent Gate 3)}\\[1.5mm]
+   {\fontsize{24}{32}\selectfont\textcolor{Muted}{\texttt{/drafts} re-runs matching and checks versions. EN/ZH base drafts use confirmed facts only; polishing falls back to base on failure.}}};
+\node[circle,fill=Purple,minimum size=17mm,inner sep=0pt] at ($(t4.north west)+(-25,6)$)
+  {\fontsize{22}{22}\selectfont\bfseries\textcolor{white}{4}};
+
+\node[lb,name=c2b] at ($(t4.south west)+(-34,14)$) {CONTRIBUTION 2};
+\node[hd,name=c2bh] at ($(c2b.south west)+(0,5)$) {Score what can be defended};
+
+% matching contract (fused from MD + PDF 1 + Base)
+\node[anchor=north west,fill=Lilac,rounded corners=5mm,inner xsep=10mm,inner ysep=8mm,align=left,
+      text=Ink,text width=220mm,name=kc] at ($(c2bh.south west)+(0,8)$)
+  {{\fontsize{22}{26}\selectfont\bfseries\textcolor{Purple}{THE MATCHING CONTRACT (3 PATHS)}}\\[3mm]
+   {\fontsize{27}{35}\selectfont\bfseries\textcolor{Purple}{%
+     $r(x,c) = \dfrac{1 + \cos(v_x, v_c)}{2}$}}\\[3mm]
+   {\fontsize{24}{31}\selectfont\bfseries\textcolor{Ink}{%
+     $E(p) = \max_{e\in E_s}\max_{c\in C_p} r(e,c), \quad I(p) = \max_{c\in C_p} r(q,c)$}}\\[3.5mm]
+   {\fontsize{25}{32}\selectfont\bfseries\textcolor{Purple}{%
+     Regular: $S = 0.7\,E + 0.3\,I$}}\\[1.5mm]
+   {\fontsize{22}{28}\selectfont\textcolor{Ink}{%
+     \textbf{Explore:} $E = \mathrm{null},\; S = I$ \quad$\cdot$\quad \textbf{Exp-only:} $I = \mathrm{null},\; S = E$}}};
+
+\node[sm,name=r1] at ($(kc.south west)+(0,9)$)
+  {\bul\fontsize{23}{30}\selectfont\textbf{Double max, not sum:} one sharp link is not diluted ($\le 6$ chunks/prof); flagged \texttt{insufficient\_evidence} if $r \le 0.5$.};
+\node[sm,name=r2] at ($(r1.south west)+(0,7)$)
+  {\bul\fontsize{23}{30}\selectfont\textbf{Rank, not probability:} ties break deterministically on normalized official URL, then display name.};
+
+% Worked example table (fused from MD section 4.3 + template 2 table)
+\node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
+      inner xsep=9mm,inner ysep=7mm,align=left,text=Ink,text width=222mm,name=c2tbl]
+  at ($(r2.south west)+(0,10)$)
+  {{\fontsize{21}{25}\selectfont\bfseries\textcolor{Purple}{TABLE 2. WORKED RANKING EXAMPLE (HYPOTHETICAL)}}\\[3mm]
+   {\fontsize{21}{27}\selectfont
+   \begin{tabular}{@{}lccccc@{}}
+   \toprule
+   \textbf{Sup.} & $E(p)$ & $I(p)$ & \textbf{Regular} & \textbf{Explore} & \textbf{Exp-only} \\
+   \midrule
+   Prof. A & 0.80 & 0.72 & 0.776 & 0.720 & \textbf{0.800} \\
+   Prof. B & 0.75 & 0.90 & \textbf{0.795} & \textbf{0.900} & 0.750 \\
+   \bottomrule
+   \end{tabular}}\\[2.5mm]
+   {\fontsize{19}{24}\selectfont\textcolor{Muted}{B leads in Regular and Explore; A leads in Exp-only.}}};
+
+% ================================================================ COLUMN 3 : CONTRIBUTION 3 + VERIFICATION
+
+\node[lb,name=c3l] at (566,328) {CONTRIBUTION 3};
+\node[hd,name=c3h] at ($(c3l.south west)+(0,5)$) {Three links, or no sentence};
+
+\node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
+      inner xsep=11mm,inner ysep=6mm,align=left,text=Ink,text width=218mm,name=t1c]
+  at ($(c3h.south west)+(0,9)$)
+  {{\fontsize{20}{24}\selectfont\bfseries\textcolor{Violet}{1. CONFIRMED CV FACT}}\\[1mm]
+   {\fontsize{24}{30}\selectfont Ran exact and sampled versions of the same query, and measured the error.}};
+
+\node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
+      inner xsep=11mm,inner ysep=6mm,align=left,text=Ink,text width=218mm,name=t2c]
+  at ($(t1c.south west)+(0,12)$)
+  {{\fontsize{20}{24}\selectfont\bfseries\textcolor{Violet}{2. VERBATIM FACULTY SOURCE SPAN}}\\[1mm]
+   {\fontsize{24}{30}\selectfont Sampling \enspace$\cdot$\enspace data streams \quad{\fontsize{20}{24}\selectfont\textcolor{Muted}{Ke Yi, HKUST}}}\\[1.5mm]
+   {\fontsize{19}{22}\selectfont\textcolor{Teal}{\texttt{chunk c2 $\cdot$ char 812--889 $\cdot$ sha256:9f2c $\cdot$ v1}}}};
+
+\node[anchor=north west,fill=Cream,draw=Gold,line width=1.4pt,rounded corners=4mm,
+      inner xsep=11mm,inner ysep=6mm,align=left,text=Ink,text width=218mm,name=t3c]
+  at ($(t2c.south west)+(0,12)$)
+  {{\fontsize{20}{24}\selectfont\bfseries\textcolor{Purple}{3. THE CLAIM IN THE DRAFT}}\\[1mm]
+   {\fontsize{24}{30}\selectfont Ask about controlling sampling error, and cite the comparison you actually ran.}};
+
+\begin{scope}
+  \clip[rounded corners=4mm] (t1c.north west) rectangle (t1c.south east);
+  \fill[Purple] (t1c.north west) rectangle ([xshift=6mm]t1c.south west);
+\end{scope}
+\begin{scope}
+  \clip[rounded corners=4mm] (t2c.north west) rectangle (t2c.south east);
+  \fill[Violet] (t2c.north west) rectangle ([xshift=6mm]t2c.south west);
+\end{scope}
+\begin{scope}
+  \clip[rounded corners=4mm] (t3c.north west) rectangle (t3c.south east);
+  \fill[Gold] (t3c.north west) rectangle ([xshift=6mm]t3c.south west);
+\end{scope}
+\draw[-{Stealth[length=4.5mm,width=5mm]},Purple,line width=2.4pt] (t1c.south) -- (t2c.north);
+\draw[-{Stealth[length=4.5mm,width=5mm]},Purple,line width=2.4pt] (t2c.south) -- (t3c.north);
+
+\node[anchor=north west,inner sep=0pt,text width=240mm,align=left,text=Muted,name=c3cap]
+  at ($(t3c.south west)+(0,8)$)
+  {\fontsize{22}{28}\selectfont\textbf{Figure 3.} Unlocatable quotes are dropped mechanically. Each card carries its URL, chunk ID, offsets, hash and version.};
+
+\node[lb,name=c3t] at ($(c3cap.south west)+(0,11)$) {VERIFICATION \& BOUNDARIES};
+\node[hd,name=c3th] at ($(c3t.south west)+(0,5)$)
+  {Re-read from source};
+
+% Verification matrix table (fused from PDF 1 + template 2 table)
+\node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
+      inner xsep=9mm,inner ysep=5.5mm,align=left,text=Ink,text width=222mm,name=c3tbl]
+  at ($(c3th.south west)+(0,7)$)
+  {{\fontsize{20}{24}\selectfont\bfseries\textcolor{Purple}{TABLE 3. AUTOMATED VERIFICATION MATRIX}}\\[2mm]
+   {\fontsize{20}{25}\selectfont
+   \begin{tabular}{@{}lr@{}}
+   \toprule
+   \textbf{Check / Suite} & \textbf{Result} \\
+   \midrule
+   Quotes located verbatim in archive & \textbf{106 / 106} \\
+   Scores recomputed from formula & \textbf{50 / 50} \\
+   Python API tests (FastAPI) & \textbf{48 pass} \\
+   JS gateway unit tests & \textbf{2 / 2 pass} \\
+   Browser suites (mock, same-origin, live) & \textbf{3 / 3 pass} \\
+   \bottomrule
+   \end{tabular}}};
+
+\node[sm,name=c3q3] at ($(c3tbl.south west)+(0,8)$)
+  {\bul\fontsize{22}{28}\selectfont\textbf{Zero persistence:} no DB; in-memory session (30-min expiry); a test fails if anything hits disk.};
+\node[sm,name=c3q4] at ($(c3q3.south west)+(0,6)$)
+  {\bul\fontsize{22}{28}\selectfont\textbf{Named refusal codes:} 403 consent, 409 unconfirmed/stale, 410 expiry, 413 size, 415 format.};
+
+% Deliberate non-goals card (fused from PDF 1 & MD section 6)
+\node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
+      inner xsep=9mm,inner ysep=6.5mm,align=left,text=Ink,text width=222mm,name=c3ng]
+  at ($(c3q4.south west)+(0,10)$)
+  {{\fontsize{20}{24}\selectfont\bfseries\textcolor{Purple}{WHAT WE DELIBERATELY DO NOT DO}}\\[2.5mm]
+   {\fontsize{20}{26}\selectfont
+    \textbf{No live crawling:} archived snapshots only, each with a fetch date.\\
+    \textbf{No admission prediction:} scores rank within one request, never probabilities.\\
+    \textbf{No auto-sending:} the student reviews, edits and sends the email.\\
+    \textbf{No silent fallback:} empty extraction or stale versions surface explicitly.}};
+
+% ================================================================ column footlines
+\foreach \x/\t in {34/{No source, no sentence.},
+                   300/{Models propose. Code decides.},
+                   566/{Evidence beats fluent prose.}}{
+  \path[draw=Gold,line width=2.4pt] (\x,894) -- (\x+28,894);
+  \path[draw=Line,line width=1pt] (\x+34,894) -- (\x+240,894);
+  \node[anchor=north west,inner sep=0pt,text width=240mm,align=left,text=Purple]
+    at (\x,905) {\fontsize{26}{33}\selectfont\bfseries\t};
+}
+
+% ================================================================ CONCLUSION / FUTURE WORK / REFERENCES
+\path[fill=Cream,rounded corners=6mm] (34,924) rectangle (807,1153);
+
+% --- conclusion
+\node[bx,name=cc] at (266,933)
+  {\textbf{Narrow by design.} Research-group applications in Hong Kong only---one workspace, one
+   decision: which groups deserve a first email. Every sentence that leaves the tool carries its
+   source URL, chunk ID, character range and page version; where no page exists it returns silence
+   rather than a plausible guess. Deterministic local code enforces the citation gate, scoring, and
+   five refusal codes, while DeepSeek operates strictly behind per-action consent gates. The
+   contribution is not fluent prose about fit, but a verifiable claim a candidate can defend across
+   an interview table.};
+
+% --- future work
+\node[bx,name=ff] at ($(cc.south west)+(0,16)$)
+  {\textbf{Three steps, in order.} First, permissioned scheduled crawling with version diffs to turn
+   a static snapshot into a live record. Second, a labelled pilot of eight applicants whose
+   shortlists are ranked by hand, turning within-request ranking scores into calibrated thresholds.
+   Third, expanding beyond 27 profiles across three universities while preserving the exact same
+   citation and refusal rules. We will never rank a group we hold no archived page for: the ceiling
+   on recall is the price of the guarantee.};
+
+% --- references
+\node[bx,name=rf1] at ($(ff.south west)+(0,16)$)
+  {\textbf{[1] Corpus.} \texttt{data/profs\_original/}: 27 archived faculty pages (CUHK 10, HKUST 10, HKU 7), 106 cited chunks, 3 manifest files with URLs, fetch dates and versions.};
+\node[bx,name=rf2] at ($(rf1.south west)+(0,6)$)
+  {\textbf{[2] Code \& Stack.} \texttt{github.com/Collins-ZHONG/FTEC5660-group\_project} --- FastAPI, Pydantic v2, vanilla JS, Docker Compose, DeepSeek API (via LangChain), 48 API tests and 3 browser suites.};
+\node[bx,name=rf3] at ($(rf2.south west)+(0,6)$)
+  {\textbf{[3] Brief.} FTEC5660 Agentic AI for Business and FinTech, CUHK 2026--27, Project Planning Q1--Q11.};
+
+% --- chips, vertically centred on their paragraph
+\node[bs] at ($(cc.west)+(-208,0)$) {CONCLUSION};
+\node[bs] at ($(ff.west)+(-208,0)$) {FUTURE WORK};
+\coordinate (rc) at ($(rf1.west)!0.5!(rf3.west)$);
+\node[bs] at ($(rc)+(-208,0)$) {REFERENCES};
+
+% --- rules between the three blocks
+\path[draw=Line,line width=1pt] let \p1=($(cc.south west)+(0,8)$),
+                                    \p2=($(ff.south west)+(0,8)$)
+  in (58,\y1) -- (783,\y1)  (58,\y2) -- (783,\y2);
+
+% ================================================================ footer: one line only
+\path[fill=Purple] (0,1159) rectangle (841,1189);
+\fill[Gold] (0,1159) rectangle (841,1161.4);
+
+\node[anchor=north west,inner sep=0pt,align=left,text=Gold,
+      font=\fontsize{24}{28}\selectfont] at (34,1169.5)
+  {\textbf{CAI, Yuquan} \enspace 1155268225 \enspace$\cdot$\enspace \textbf{ZHONG, Zewei} \enspace
+   1155272720 \enspace$\cdot$\enspace \textbf{SUN, Yusu} \enspace 1155267751};
+\node[anchor=north east,inner sep=0pt,align=right,text=Lilac,
+      font=\fontsize{24}{28}\selectfont] at (807,1169.5)
+  {FTEC5660 \enspace$\cdot$\enspace 8 December 2026, 9:45am \enspace$\cdot$\enspace
+   github.com/Collins-ZHONG/FTEC5660-group\_project};
+
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,290 @@
+% ResearchFit - revised A0 portrait poster (841 x 1189 mm).
+% Compile with pdfLaTeX (Overleaf: Menu > Compiler > pdfLaTeX).
+% Section skeleton follows the FTEC5660 poster template:
+%   Intro - Challenge and Related Work - Contribution 1/2/3 - Conclusion - Future Work - References
+% Asset: cuhk-emblem.png must sit next to this file.
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[scaled]{helvet}
+\usepackage{graphicx,tikz}
+\usepackage[hidelinks]{hyperref}
+\usetikzlibrary{arrows.meta,shadings,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\tolerance=1500
+
+\definecolor{Ink}{HTML}{211530}
+\definecolor{Purple}{HTML}{432165}
+\definecolor{Violet}{HTML}{67468C}
+\definecolor{Lilac}{HTML}{DBCAEE}
+\definecolor{Wash}{HTML}{F5F1F9}
+\definecolor{Line}{HTML}{DBD0E7}
+\definecolor{Muted}{HTML}{555063}
+\definecolor{Gold}{HTML}{F1CB77}
+\definecolor{Cream}{HTML}{FBF2DD}
+
+\newcommand{\bul}{\setlength{\hangindent}{17mm}\setlength{\hangafter}{1}%
+  \noindent\textcolor{Gold}{\rule[1.7mm]{11mm}{1.3mm}}\hspace{5mm}}
+
+% display scale: body 30 pt, headings 44 pt, title 132 pt
+\tikzset{
+  lb/.style={anchor=north west,align=center,rounded corners=3mm,
+             fill=Purple,text=white,inner xsep=3mm,inner ysep=1mm,
+             minimum width=240mm,minimum height=21mm,
+             font=\fontsize{40}{44}\selectfont\bfseries},
+  bs/.style={anchor=west,align=center,rounded corners=2.6mm,
+             fill=Purple,text=white,inner xsep=3mm,inner ysep=1mm,
+             minimum width=160mm,minimum height=15mm,
+             font=\fontsize{28}{32}\selectfont\bfseries},
+  bx/.style={anchor=north west,inner sep=0pt,align=left,text width=517mm,
+             font=\fontsize{26}{34}\selectfont,text=Ink},
+  hd/.style={anchor=north west,inner sep=0pt,align=left,text width=240mm,
+             font=\fontsize{44}{52}\selectfont\bfseries,text=Ink},
+  bd/.style={anchor=north west,inner sep=0pt,align=left,text width=240mm,
+             font=\fontsize{30}{40}\selectfont,text=Ink},
+  sm/.style={anchor=north west,inner sep=0pt,align=left,text width=240mm,
+             font=\fontsize{28}{37}\selectfont,text=Ink},
+}
+
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+
+% ================================================================ background
+\fill[Wash] (0,0) rectangle (841,1189);
+
+% ================================================================ masthead
+\path[fill=Purple] (0,0) rectangle (841,226);
+\path[fill=Violet] (606,0) -- (841,0) -- (841,226) -- (548,226) -- cycle;
+\begin{scope}
+  \clip (0,0) rectangle (841,226);
+  \shade[inner color=white,outer color=Violet,opacity=0.12] (706,124) circle[radius=100mm];
+\end{scope}
+\fill[Gold] (0,226) rectangle (841,228.8);
+
+\node[anchor=north west,inner sep=0pt,text width=580mm,align=left,text=Lilac]
+  at (34,20) {\fontsize{26}{31}\selectfont\bfseries THE CHINESE UNIVERSITY OF HONG KONG\\[2.6mm]
+   {\fontsize{26}{31}\selectfont FTEC5660 \enspace Agentic AI for Business and FinTech}};
+
+\node[anchor=north west,inner sep=0pt,text=white,text width=600mm,align=left]
+  at (34,62) {\fontsize{132}{132}\selectfont\bfseries ResearchFit};
+\fill[Gold] (34,110) rectangle +(78,2.6);
+\node[anchor=north west,inner sep=0pt,text=white,text width=580mm,align=left,
+      font=\fontsize{44}{54}\selectfont]
+  at (34,124) {From a reviewed CV to a shortlist you can inspect:\\
+    each research link points back to its source.};
+\node[anchor=north west,inner sep=0pt,text=Lilac,text width=560mm,align=left]
+  at (34,174) {\fontsize{26}{34}\selectfont Prototype: 27 local faculty TXT profiles from
+    CUHK, HKU and HKUST; no live crawl at match time.};
+\node[anchor=north west,inner sep=0pt,text=Gold,text width=620mm,align=left]
+  at (34,206) {\fontsize{26}{30}\selectfont\bfseries
+    CAI, Yuquan (1155268225)\quad ZHONG, Zewei (1155272720)\quad SUN, Yusu (1155267751)};
+
+% crest, set as a seal rather than a floating logo
+\fill[Cream] (738,116) circle[radius=73];
+\node at (738,116) {\includegraphics[width=116mm]{cuhk-emblem.png}};
+
+% ================================================================ at a glance
+\path[fill=white,draw=Line,line width=1pt,rounded corners=5mm] (34,242) rectangle (807,316);
+\foreach \x in {226.25,418.5,610.75}{
+  \path[draw=Line,line width=1pt] (\x,256) -- (\x,302);
+}
+\node at (130.1,270) {\fontsize{62}{62}\selectfont\bfseries\textcolor{Purple}{27}};
+\node[anchor=north,text width=150mm,align=center] at (130.1,288)
+  {\fontsize{26}{32}\selectfont\textcolor{Muted}{local faculty profiles}};
+\node at (322.3,270) {\fontsize{62}{62}\selectfont\bfseries\textcolor{Purple}{3}};
+\node[anchor=north,text width=150mm,align=center] at (322.3,288)
+  {\fontsize{26}{32}\selectfont\textcolor{Muted}{ranking paths}};
+\node at (514.6,270) {\fontsize{62}{62}\selectfont\bfseries\textcolor{Purple}{3}};
+\node[anchor=north,text width=150mm,align=center] at (514.6,288)
+  {\fontsize{26}{32}\selectfont\textcolor{Muted}{universities: HKU, CUHK, HKUST}};
+\node at (706.9,270) {\fontsize{62}{62}\selectfont\bfseries\textcolor{Purple}{30}};
+\node[anchor=north,text width=150mm,align=center] at (706.9,288)
+  {\fontsize{26}{32}\selectfont\textcolor{Muted}{minutes to idle session expiry}};
+
+% ================================================================ COLUMN 1 : INTRO + CHALLENGE AND RELATED WORK
+
+\node[lb,name=c1l] at (34,328) {INTRO};
+\node[hd,name=c1h] at ($(c1l.south west)+(0,5)$) {A shortlist needs context.};
+\node[bd,name=c1a] at ($(c1h.south west)+(0,12)$)
+  {\bul\textbf{Scattered sources.} Faculty research is spread across pages with uneven depth
+   and recency; a name alone does not explain fit.};
+\node[bd,name=c1b] at ($(c1a.south west)+(0,17)$)
+  {\bul\textbf{Two kinds of input.} A CV shows prior work; a research question states where
+   the student wants to go. Both must stay distinct.};
+\node[bd,name=c1c] at ($(c1b.south west)+(0,17)$)
+  {\bul\textbf{Openings are separate.} Research similarity cannot establish a vacancy;
+   without a current explicit source, status is unknown.};
+
+
+\node[lb,name=c1w] at ($(c1c.south west)+(0,24)$) {WHO IT IS FOR};
+\node[bd,name=c1wb] at ($(c1w.south west)+(0,8)$)
+  {Students preparing a PhD, MPhil or RA first-contact email. The present three-university
+   corpus limits coverage, but neither a student's major nor a target field is a hard filter.};
+
+
+\node[lb,name=c1q] at ($(c1wb.south west)+(0,21)$) {CHALLENGE \& RELATED WORK};
+\node[hd,name=c1qh] at ($(c1q.south west)+(0,5)$) {A score needs a trail.};
+\node[bd,name=c1q1] at ($(c1qh.south west)+(0,9)$)
+  {\bul\textbf{Keyword overlap} can miss the student's actual question and the passage
+   that supports a research connection.};
+\node[bd,name=c1q2] at ($(c1q1.south west)+(0,14)$)
+  {\bul\textbf{Fluent drafts} need checked CV facts and a source span; wording alone cannot
+   verify a claim about a supervisor.};
+\node[bd,name=c1q3] at ($(c1q2.south west)+(0,14)$)
+  {\bul\textbf{One ranked list} must show evidence and uncertainty together, so students
+   can inspect a candidate before writing.};
+\node[bd,name=c1q4] at ($(c1q3.south west)+(0,14)$)
+  {\bul\textbf{Our boundary.} A profile without approved, quotable research evidence
+   is excluded from this prototype ranking.};
+
+% ================================================================ COLUMN 2 : CONTRIBUTION 1 + 2
+
+\node[lb,name=c2l] at (300,328) {CONTRIBUTION 1};
+\node[hd,name=c2h] at ($(c2l.south west)+(0,5)$) {From CV to outreach};
+% Figure 2 recast as four readable poster stages; full Mermaid source is in diagrams/.
+\node[anchor=north west,fill=white,draw=Line,rounded corners=4mm,
+      inner sep=8mm,text width=224mm,align=left,text=Ink,name=t1]
+  at ($(c2h.south west)+(0,13)$)
+  {{\fontsize{28}{32}\selectfont\bfseries\textcolor{Purple}{01 \quad REVIEW THE CV}}\\[2mm]
+   {\fontsize{24}{30}\selectfont Consent, extract, locate and confirm facts.}};
+\node[anchor=north west,fill=white,draw=Line,rounded corners=4mm,
+      inner sep=8mm,text width=224mm,align=left,text=Ink,name=t2]
+  at ($(t1.south west)+(0,11)$)
+  {{\fontsize{28}{32}\selectfont\bfseries\textcolor{Purple}{02 \quad STATE THE INTENT}}\\[2mm]
+   {\fontsize{24}{30}\selectfont Choose contact purpose and a matching path.}};
+\node[anchor=north west,fill=white,draw=Line,rounded corners=4mm,
+      inner sep=8mm,text width=224mm,align=left,text=Ink,name=t3]
+  at ($(t2.south west)+(0,11)$)
+  {{\fontsize{28}{32}\selectfont\bfseries\textcolor{Purple}{03 \quad INSPECT THE RANKING}}\\[2mm]
+   {\fontsize{24}{30}\selectfont Compare evidence and recruitment separately.}};
+\node[anchor=north west,fill=Cream,draw=Gold,rounded corners=4mm,
+      inner sep=8mm,text width=224mm,align=left,text=Ink,name=t4]
+  at ($(t3.south west)+(0,11)$)
+  {{\fontsize{28}{32}\selectfont\bfseries\textcolor{Purple}{04 \quad RECHECK AND DRAFT}}\\[2mm]
+   {\fontsize{24}{30}\selectfont Verify source version; review the email.}};
+\foreach \a/\b in {t1/t2,t2/t3,t3/t4}{
+  \draw[-{Stealth[length=4mm,width=4mm]},Purple,line width=2pt]
+    (\a.south) -- (\b.north);
+}
+
+\node[lb,name=c2b] at ($(t4.south west)+(0,20)$) {CONTRIBUTION 2};
+\node[hd,name=c2bh] at ($(c2b.south west)+(0,5)$) {Three paths, one ranking};
+
+% matching contract (self-sizing node)
+\node[anchor=north west,fill=Lilac,rounded corners=5mm,inner sep=13mm,align=left,
+      text=Ink,text width=213mm,name=kc] at ($(c2bh.south west)+(0,12)$)
+  {{\fontsize{26}{30}\selectfont\bfseries\textcolor{Purple}{THE MATCHING CONTRACT}}\\[5mm]
+   {\fontsize{46}{48}\selectfont\bfseries\textcolor{Purple}{S = 0.7 E + 0.3 I}}\\[6mm]
+   {\fontsize{26}{34}\selectfont E is the strongest selected-experience-to-chunk link;
+    I is the strongest active-question-to-chunk link. Local vectors and cosine supply both.}};
+
+\node[sm,name=r1] at ($(kc.south west)+(0,15)$)
+  {\bul\fontsize{26}{34}\selectfont\textbf{Regular:} $S=0.7E+0.3I$ for the current question.};
+\node[sm,name=r2] at ($(r1.south west)+(0,12)$)
+  {\bul\fontsize{26}{34}\selectfont\textbf{Explore:} $E=\mathrm{null}$ and $S=I$.};
+\node[sm,name=r2b] at ($(r2.south west)+(0,12)$)
+  {\bul\fontsize{26}{34}\selectfont\textbf{Experience only:} $I=\mathrm{null}$ and $S=E$.};
+\node[sm,name=r3] at ($(r2b.south west)+(0,12)$)
+  {\bul\fontsize{26}{34}\selectfont\textbf{Double max:} strongest link per input type; score ranks within a request.};
+
+% ================================================================ COLUMN 3 : CONTRIBUTION 3
+
+\node[lb,name=c3l] at (566,328) {CONTRIBUTION 3};
+\node[hd,name=c3h] at ($(c3l.south west)+(0,5)$) {Evidence to the email};
+% Figure 4 adapted for poster scale; the full sequence is in diagrams/.
+\node[anchor=north west,inner sep=0pt,name=c3fig]
+  at ($(c3h.south west)+(0,15)$)
+  {\includegraphics[width=240mm]{diagrams/04_evidence_sequence_poster.pdf}};
+\node[anchor=north west,inner sep=0pt,text width=240mm,align=left,text=Muted,name=c3cap]
+  at ($(c3fig.south west)+(0,14)$)
+  {\fontsize{26}{34}\selectfont The API re-reads faculty text and rematches before it builds
+   bilingual base drafts. Optional AI polishing still needs student review.};
+
+
+\node[lb,name=c3t] at ($(c3cap.south west)+(0,26)$) {CHECKED AGAINST SOURCE};
+\node[hd,name=c3th] at ($(c3t.south west)+(0,5)$)
+  {Evidence checked\\at draft time};
+\node[sm,name=c3q1] at ($(c3th.south west)+(0,15)$)
+  {\bul Each match re-reads local faculty TXT; the prototype does not crawl live pages.};
+\node[sm,name=c3q2] at ($(c3q1.south west)+(0,17)$)
+  {\bul Candidate gate: approved profile, quote permission and at least one research chunk.};
+\node[sm,name=c3q3] at ($(c3q2.south west)+(0,17)$)
+  {\bul The draft route rematches, then checks selected fact IDs, chunk ID and source version.};
+\node[sm,name=c3q4] at ($(c3q3.south west)+(0,17)$)
+  {\bul Student data stays in a process-local session; results and vectors stay in request memory.};
+
+% ================================================================ column footlines
+\foreach \x/\t in {34/{Inspect the research trail.},
+                   300/{Models extract. Local code ranks.},
+                   566/{Student review closes the loop.}}{
+  \path[draw=Gold,line width=2.4pt] (\x,894) -- (\x+28,894);
+  \path[draw=Line,line width=1pt] (\x+34,894) -- (\x+240,894);
+  \node[anchor=north west,inner sep=0pt,text width=240mm,align=left,text=Purple]
+    at (\x,906) {\fontsize{26}{33}\selectfont\bfseries\t};
+}
+
+% ================================================================ CONCLUSION / FUTURE WORK / REFERENCES
+\path[fill=Cream,rounded corners=6mm] (34,924) rectangle (807,1153);
+
+% --- conclusion
+\node[bx,name=cc] at (266,932)
+  {\textbf{Transparent within-request ranking.} ResearchFit connects student-confirmed experience
+   and a current research question to quotable faculty research blocks. Local code filters and
+   ranks; DeepSeek supports extraction and optional wording, not the score. The result shows
+   the source trail and keeps recruitment status separate from research fit. Before drafting,
+   the API rechecks selected facts and the faculty source version. The student reviews the
+   claim list, edits the email and decides whether to send it.};
+
+% --- future work
+\node[bx,name=ff] at ($(cc.south west)+(0,18)$)
+  {\textbf{Validate before expanding.} The current TXT corpus is a prototype input, not a live
+   website crawl or verified public-release permission. Review source rights and recruitment
+   dates, then test ranking with consenting students and human shortlists. Evaluate multilingual
+   questions and false high maxima; the six-chunk cap does not remove that risk. Add a check of
+   factual claims after optional AI polishing. Broader, permissioned source coverage can then
+   test whether the same evidence rules hold beyond the present three universities.};
+
+% --- references, numbered inside the running text like the other two blocks
+\node[bx,name=rf1] at ($(ff.south west)+(0,18)$)
+  {\textbf{[1] Architecture.} ResearchFit, \emph{Matching Formula and Application Architecture},
+   working-tree report, 7 December 2026.};
+\node[bx,name=rf2] at ($(rf1.south west)+(0,7)$)
+  {\textbf{[2] Prototype.} \texttt{data/profs\_original/}: 27 faculty TXT profiles plus three
+   source statements. Matching and draft code in the project repository.};
+\node[bx,name=rf3] at ($(rf2.south west)+(0,7)$)
+  {\textbf{[3] Plan.} ResearchFit project plan and FTEC5660 group project brief, CUHK 2026--27.};
+
+% --- chips, vertically centred on their paragraph
+\node[bs] at ($(cc.west)+(-208,0)$) {CONCLUSION};
+\node[bs] at ($(ff.west)+(-208,0)$) {FUTURE WORK};
+\coordinate (rc) at ($(rf1.west)!0.5!(rf3.west)$);
+\node[bs] at ($(rc)+(-208,0)$) {REFERENCES};
+
+% --- rules between the three blocks
+\path[draw=Line,line width=1pt] let \p1=($(cc.south west)+(0,9)$),
+                                    \p2=($(ff.south west)+(0,9)$)
+  in (58,\y1) -- (783,\y1)  (58,\y2) -- (783,\y2);
+
+% ================================================================ footer: one line only
+\path[fill=Purple] (0,1159) rectangle (841,1189);
+\fill[Gold] (0,1159) rectangle (841,1161.4);
+
+\node[anchor=north west,inner sep=0pt,align=left,text=Gold,
+      font=\fontsize{24}{28}\selectfont] at (34,1169.5)
+  {\textbf{CAI, Yuquan} \enspace 1155268225 \enspace$\cdot$\enspace \textbf{ZHONG, Zewei} \enspace
+   1155272720 \enspace$\cdot$\enspace \textbf{SUN, Yusu} \enspace 1155267751};
+\node[anchor=north east,inner sep=0pt,align=right,text=Lilac,
+      font=\fontsize{24}{28}\selectfont] at (807,1169.5)
+  {FTEC5660 \enspace$\cdot$\enspace 8 December 2026, 9:45am \enspace$\cdot$\enspace
+   github.com/Collins-ZHONG/FTEC5660-group\_project};
+
+\end{scope}
+\end{tikzpicture}
+\end{document}

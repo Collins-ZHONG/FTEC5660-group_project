@@ -1,0 +1,26 @@
+flowchart TD
+    A[Input: active questionId] --> B[Snapshot the in-memory session identified by the cookie]
+    B --> C{CV reviewed, questionnaire complete, selection valid?}
+    C -- No --> ERR[Return a specific error code]
+    C -- Yes --> D[student_adapter builds StudentProfile and MatchRequest]
+    D --> E[Read 27 faculty TXT files and 3 source statements]
+    E --> F[Extract ProfessorRecord; at most 6 research chunks each]
+    F --> G{Faculty eligibility}
+    G -- Unreviewed / no short-quote right / no chunks --> DROP[Exclude from this candidate set]
+    G -- Eligible --> H[Apply student-stated topic exclusions]
+    H -- Excluded --> DROP
+    H -- Retained --> I[Embed selected experiences, active question, faculty chunks]
+    I --> J[Compute cosine with the same vector provider]
+    J --> K[Map cosine to r = 1 + cosine, then divide by 2]
+    K --> L[For each supervisor, obtain experience max E and intent max I]
+    L --> M{Matching path}
+    M -- Regular --> N[S = 0.7 E + 0.3 I]
+    M -- Explore --> O[E = null; S = I]
+    M -- Experience only --> P[I = null; S = E]
+    N --> Q[Keep the highest-scoring evidence edges of each type]
+    O --> Q
+    P --> Q
+    Q --> R[Flag insufficient evidence; show recruitment separately]
+    R --> S[Sort by descending S; break ties by normalized URL and name]
+    S --> T[Return the top 10 by default; check session revision]
+    T --> U[MatchResponse: scores, input and chunk IDs, quotes, locations, URLs, versions]

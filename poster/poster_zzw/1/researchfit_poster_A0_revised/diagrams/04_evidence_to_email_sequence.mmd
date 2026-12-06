@@ -1,0 +1,28 @@
+sequenceDiagram
+    participant U as Student
+    participant W as Web page
+    participant A as FastAPI
+    participant S as In-memory session
+    participant T as Faculty TXT
+    participant M as Matching service
+    participant D as DeepSeek
+    U->>W: Select the active research question
+    W->>A: POST /api/v1/matches with questionId
+    A->>S: Read confirmed facts and questionnaire snapshot
+    A->>T: Re-read faculty source and version
+    A->>M: Filter, double max, evidence edges, ranking
+    M-->>A: MatchResponse
+    A-->>W: Scores, chunk quotes, locations, URLs, versions
+    W-->>U: Show candidates and expandable evidence
+    U->>W: Select a supervisor and request a draft
+    W->>A: POST /api/v1/drafts with supervisor, question, fact and chunk IDs, plus version
+    A->>S: Read the current session again
+    A->>T: Re-read and check the faculty source
+    A->>M: Recompute the match and check chunk ID and version
+    A-->>W: Bilingual base drafts and a claim list
+    opt Student explicitly consents to polishing
+        A->>D: Send necessary text with best-effort de-identification
+        D-->>A: Polished draft or failure
+        A-->>W: Polished draft or retained base draft
+    end
+    W-->>U: Edit, review, copy or download

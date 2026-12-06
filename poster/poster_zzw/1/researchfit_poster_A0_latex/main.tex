@@ -1,0 +1,295 @@
+\documentclass[10pt]{article}
+\usepackage[a0paper,portrait,margin=18mm,includeheadfoot]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.symbols,calc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=navy}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.2mm}
+\setlength{\fboxsep}{3.2mm}
+\definecolor{navy}{HTML}{053059}
+\definecolor{darknavy}{HTML}{071F35}
+\definecolor{cyan}{HTML}{36BFD2}
+\definecolor{cyanpale}{HTML}{DDF6F8}
+\definecolor{amber}{HTML}{D99626}
+\definecolor{amberpale}{HTML}{FFF1D6}
+\definecolor{purple}{HTML}{8066C6}
+\definecolor{purplepale}{HTML}{EEE8FC}
+\definecolor{ink}{HTML}{1C2935}
+\definecolor{muted}{HTML}{596773}
+\definecolor{rulegray}{HTML}{CED8E1}
+
+\newcommand{\sectionbar}[1]{%
+  \vspace{2.5mm}%
+  \noindent\colorbox{navy}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \centering\color{white}\bfseries\fontsize{36}{43}\selectfont #1%
+    }}%
+  \par\vspace{3mm}%
+}
+\newcommand{\subhead}[1]{%
+  {\color{navy}\bfseries\fontsize{25}{30}\selectfont #1}\par\vspace{1.5mm}%
+}
+\newcommand{\body}{\fontsize{26}{34}\selectfont\color{ink}}
+\newcommand{\smallbody}{\fontsize{23}{30}\selectfont\color{ink}}
+\newcommand{\captionline}[1]{%
+  \vspace{2mm}{\fontsize{22}{28}\selectfont\color{muted}\textbf{#1}}\par\vspace{3mm}%
+}
+\setlist[itemize]{leftmargin=1.15em,itemsep=2mm,topsep=1mm,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.4em,itemsep=1.5mm,topsep=1mm,parsep=0pt}
+
+\tikzset{
+  flow/.style={-{Stealth[length=3.2mm,width=2.3mm]},line width=1.05pt,draw=navy},
+  student/.style={ellipse,draw=cyan,fill=cyanpale,line width=1.15pt,
+    align=center,minimum height=17mm,text width=42mm,inner sep=2mm},
+  faculty/.style={cylinder,shape border rotate=90,aspect=0.22,draw=amber,fill=amberpale,
+    line width=1.15pt,align=center,minimum height=17mm,text width=42mm,inner sep=2mm},
+  ai/.style={diamond,aspect=1.45,draw=purple,fill=purplepale,line width=1.15pt,
+    align=center,minimum height=19mm,text width=40mm,inner sep=1mm},
+  result/.style={regular polygon,regular polygon sides=6,draw=purple,fill=purplepale,
+    line width=1.15pt,align=center,minimum height=17mm,text width=43mm,inner sep=2mm},
+  method/.style={ellipse,draw=navy,fill=white,line width=1.15pt,
+    align=center,minimum height=17mm,text width=42mm,inner sep=2mm},
+  milestone/.style={circle,draw=white,fill=navy,line width=1pt,
+    minimum size=16mm,inner sep=0pt,text=white,font=\bfseries\fontsize{23}{23}\selectfont},
+  formula/.style={rounded corners=2mm,draw=rulegray,fill=white,line width=.75pt,
+    inner sep=3mm,align=left,text width=74mm}
+}
+
+\begin{document}
+% Template-inspired CUHK header: navy artwork, white crest wedge, and centered title.
+\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=north west,inner sep=0] at (current page.north west) {%
+    \includegraphics[width=\paperwidth,height=139mm]{images/template_header.jpeg}};
+  \fill[white]
+    (current page.north west) --
+    ([xshift=148mm]current page.north west) --
+    ([xshift=203mm,yshift=-69.5mm]current page.north west) --
+    ([xshift=148mm,yshift=-139mm]current page.north west) --
+    ([yshift=-139mm]current page.north west) -- cycle;
+  \node[anchor=center] at ([xshift=76mm,yshift=-69mm]current page.north west)
+    {\includegraphics[width=82mm]{images/cuhk_crest.png}};
+  \node[anchor=center,align=center,text=white] at ([xshift=514mm,yshift=-60mm]current page.north west)
+    {\parbox{565mm}{\centering
+      {\bfseries\fontsize{64}{73}\selectfont ResearchFit: Supervisor Matching\\[-1mm]
+      and Evidence-Grounded Outreach}\\[6mm]
+      {\fontsize{27}{33}\selectfont Student-controlled CV review, transparent ranking, and source-checked draft emails}\\[3mm]
+      {\fontsize{22}{27}\selectfont FTEC5660 Group Project}
+    }};
+\end{tikzpicture}
+\vspace*{110mm}
+\vspace{11mm}
+
+\noindent
+\begin{minipage}[t]{0.319\textwidth}
+\vspace{0pt}
+\body\RaggedRight
+\sectionbar{Intro}
+ResearchFit helps prospective research students identify supervisors whose published research connects with both their prior experience and their future questions. It combines CV evidence, student-stated intent, and faculty research text in one reviewable workflow.
+
+The system returns a ranked shortlist with the research text and source details behind each result. It also prepares a first-contact email draft that the student can inspect, edit, and send themselves.
+
+\sectionbar{Challenge and Related Work}
+\begin{itemize}
+  \item Faculty information is spread across web pages and varies in depth, wording, and recency.
+  \item A CV records what a student has done; it does not reliably show what they want to study next.
+  \item Broad keyword overlap can hide differences in research questions, while vacancy status is separate from research fit.
+\end{itemize}
+ResearchFit therefore treats matching as a same-request ranking aid, keeps recruitment status separate, and shows source-linked evidence rather than claiming admission probability.
+
+\sectionbar{Student Inputs}
+The student reviews extracted CV facts before matching, then chooses confirmed experiences they want the system to consider. A questionnaire captures:
+\begin{itemize}
+  \item One to three ranked research questions, each with a short explanation of the object, problem, or application.
+  \item Whether to build on selected CV experiences or explore a new field without a matching prior experience.
+  \item Contact purpose: PhD, MPhil, or RA. This guides the draft, not the research similarity score.
+  \item Optional method preferences and explicit exclusions.
+\end{itemize}
+
+\sectionbar{Application Architecture}
+\captionline{Figure 1. Student and faculty evidence meet in a request-time ranking flow.}
+\begin{center}
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[node distance=10mm and 7mm,font=\fontsize{23}{28}\selectfont]
+  \node[student] (stu) {\textbf{Student}\\CV + questionnaire};
+  \node[ai,right=of stu] (extract) {\textbf{DeepSeek}\\extract facts};
+  \node[method,right=of extract] (session) {\textbf{Session}\\in-memory};
+  \node[result,right=of session] (draft) {\textbf{Rank + draft}\\source-linked};
+  \draw[flow] (stu) -- (extract);
+  \draw[flow] (extract) -- (session);
+  \draw[flow] (session) -- (draft);
+
+  \node[faculty,below=12mm of stu] (txt) {\textbf{Faculty TXT}\\local snapshots};
+  \node[method,right=of txt] (parse) {\textbf{Read + parse}\\research chunks};
+  \node[faculty,right=of parse] (chunks) {\textbf{Faculty blocks}\\up to 6 each};
+  \node[method,right=of chunks] (rank) {\textbf{Local rank}\\double max};
+  \draw[flow,draw=amber] (txt) -- (parse);
+  \draw[flow,draw=amber] (parse) -- (chunks);
+  \draw[flow,draw=amber] (chunks) -- (rank);
+  \draw[flow] (session.south) -- ++(0,-5mm) -| (rank.north);
+  \draw[flow] (rank.north) -- ++(0,5mm) -| (draft.south);
+\end{tikzpicture}
+}%
+\end{center}
+
+\sectionbar{Candidate Rules}
+Only faculty profiles with an approved review state, permission for a short quote, and at least one valid research block enter the ranking. The current demo reads 27 local faculty TXT files and keeps at most six research blocks per profile. Explicit student topic exclusions can remove candidates; school, contact purpose, and recruitment state do not change the similarity score.
+
+\sectionbar{Data Life Cycle}
+The student document is held in an in-memory server session with a 30-minute idle expiry. Browser results remain in page memory. Faculty records, vectors, and match responses are rebuilt for each request. The prototype has no student database, faculty database, or vector index.
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.319\textwidth}
+\vspace{0pt}
+\body\RaggedRight
+\sectionbar{Student-to-Draft Workflow}
+Consent and student review remain explicit at each model-assisted step.
+
+\begin{center}
+\begin{tikzpicture}[node distance=24mm and 5mm,font=\fontsize{24}{31}\selectfont]
+  \node[milestone] (s1) {1};
+  \node[anchor=west,right=7mm of s1,text width=194mm,align=left] (t1)
+    {\textbf{Upload CV}\\Parse PDF, DOCX, or TXT after consent to DeepSeek extraction.};
+  \node[milestone,below=of s1] (s2) {2};
+  \node[anchor=west,right=7mm of s2,text width=194mm,align=left] (t2)
+    {\textbf{Extract and verify}\\AI proposes JSON facts; the API checks each quote and source location.};
+  \node[milestone,below=of s2] (s3) {3};
+  \node[anchor=west,right=7mm of s3,text width=194mm,align=left] (t3)
+    {\textbf{Review the CV facts}\\The student edits and confirms facts, then selects experiences to carry forward.};
+  \node[milestone,below=of s3] (s4) {4};
+  \node[anchor=west,right=7mm of s4,text width=194mm,align=left] (t4)
+    {\textbf{State intent}\\Rank specific research questions and add context; choose regular, explore, or experience-only mode.};
+  \node[milestone,below=of s4] (s5) {5};
+  \node[anchor=west,right=7mm of s5,text width=194mm,align=left] (t5)
+    {\textbf{Match and inspect}\\The API checks the current session and eligible profiles, then returns scores with evidence.};
+  \node[milestone,below=of s5] (s6) {6};
+  \node[anchor=west,right=7mm of s6,text width=194mm,align=left] (t6)
+    {\textbf{Recheck before drafting}\\The server rematches, verifies the faculty source, and prepares bilingual base drafts with a claim list.};
+  \node[milestone,below=of s6] (s7) {7};
+  \node[anchor=west,right=7mm of s7,text width=194mm,align=left] (t7)
+    {\textbf{Review and send}\\Polishing or translation is optional; the student decides whether to send.};
+  \draw[flow] (s1) -- (s2);
+  \draw[flow] (s2) -- (s3);
+  \draw[flow] (s3) -- (s4);
+  \draw[flow] (s4) -- (s5);
+  \draw[flow] (s5) -- (s6);
+  \draw[flow] (s6) -- (s7);
+\end{tikzpicture}
+\end{center}
+\captionline{Figure 2. The student confirms facts and evidence before ranking or drafting.}
+
+\sectionbar{Matching Model}
+\smallbody\RaggedRight
+\[
+r(x,c)=\frac{1+\cos(v_x,v_c)}{2}
+\]
+Vectors use a local bilingual topic lexicon and a 256-dimensional hashed bag of words. The same provider is used for student evidence, the active question, and faculty research blocks. No vector index is needed for the current small corpus.
+
+\sectionbar{Matching Computation}
+\captionline{Figure 3. Double max takes the strongest link for each input type.}
+\begin{center}
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[node distance=18mm and 20mm,font=\fontsize{23}{28}\selectfont]
+  \node[student] (evidence) {\textbf{Selected experience}\\confirmed CV facts};
+  \node[student,right=of evidence] (intent) {\textbf{Active question}\\one at a time};
+  \node[method,below=of evidence] (emax) {\textbf{$E(p)$}\\best experience link};
+  \node[method,below=of intent] (imax) {\textbf{$I(p)$}\\best question link};
+  \node[result,below=12mm of $(emax)!0.5!(imax)$] (score)
+    {\textbf{$S(p)$}\\rank within this request};
+  \draw[flow] (evidence) -- (emax);
+  \draw[flow] (intent) -- (imax);
+  \draw[flow] (emax) -- (score);
+  \draw[flow] (imax) -- (score);
+\end{tikzpicture}
+}%
+\end{center}
+
+\sectionbar{Ranking Paths}
+\smallbody\RaggedRight
+\textbf{\color{navy}Regular:} $S=0.7E+0.3I$ \quad
+\textbf{\color{purple}Explore:} $S=I,\ E=\mathrm{null}$
+
+\textbf{\color{amber}Experience-only:} $S=E,\ I=\mathrm{null}$
+
+\[
+E(p)=\max_{e\in E_s}\max_{c\in C_p}r(e,c),\qquad
+I(p)=\max_{c\in C_p}r(q,c)
+\]
+The intent weight is 30\%; selected experience contributes 70\% in regular mode. Scores are rounded for display and rank candidates only; they are not probabilities.
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.319\textwidth}
+\vspace{0pt}
+\body\RaggedRight
+\sectionbar{AI Use and Data Boundaries}
+DeepSeek, called through LangChain, handles CV fact extraction and questionnaire normalization. Optional polishing and translation support multilingual drafts. It does not generate matching scores.
+
+The local \texttt{topic\_lexicon} provider creates vectors and the application code computes cosine similarity, applies the double-max formulas, filters eligible profiles, and ranks results. The faculty source files in this demonstration are local TXT snapshots; the application does not crawl the web at runtime.
+
+\sectionbar{Evidence and Interpretation}
+A result includes matched research text, a source quote and location, URL, and source version. Draft generation re-runs matching and checks that the source evidence is current. Recruitment state is shown separately; a PhD, MPhil, or RA contact purpose does not imply that a vacancy exists.
+
+The base email is supported by evidence and includes a claim list. Optional LLM polishing is not a deterministic fact-check: the model may add unsupported detail, so the student must review the final text.
+
+\sectionbar{Conclusion and Future Work}
+ResearchFit demonstrates how AI can structure unformatted student information while keeping the final decision and outreach under student control. Its ranking combines a transparent local similarity method with explicit student intent and confirmed experience.
+
+\textbf{Current limits}
+\begin{itemize}
+  \item Scores have no labelled calibration set and must not be interpreted as probability of admission or supervision.
+  \item Double max avoids additive length bonuses, but longer CVs or faculty profiles can still have more chances to produce a high maximum.
+  \item Demo faculty text and recruitment fields need source and permission review before operational use.
+\end{itemize}
+
+\textbf{Next steps} Evaluate with consenting students, test multilingual inputs, review faculty source coverage, and validate draft claims after optional polishing.
+
+\sectionbar{Worked Ranking Example}
+\smallbody\RaggedRight
+For illustration, suppose two supervisors have the following strongest transformed similarities:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lrrr}
+\hline
+\textbf{Supervisor} & \textbf{$E$} & \textbf{$I$} & \textbf{$S=0.7E+0.3I$}\\
+\hline
+A & 0.80 & 0.72 & 0.776\\
+B & 0.75 & 0.90 & 0.795\\
+\hline
+\end{tabular}
+\end{center}
+B ranks higher in regular mode because its stronger question link outweighs A's experience advantage. In experience-only mode, A ranks higher. These are teaching values, not measured outcomes for the current corpus.
+
+\sectionbar{Outreach Draft}
+The student selects a supervisor and reviews the linked evidence. On a draft request, the server rechecks the current session, matching path, source version, chunk ID, and selected experience IDs. It produces English and Chinese base drafts with a claim list. Optional DeepSeek polishing can improve wording; the student edits, copies, or downloads the final draft.
+
+\sectionbar{References}
+\smallbody
+ResearchFit. \emph{Matching Formula and Application Architecture}, project report, 7 Dec 2026.
+
+\textbf{Implementation snapshot:} \texttt{apps/api/app/matching.py}, \texttt{topic\_lexicon.py}, \texttt{faculty\_extract.py}, \texttt{student\_extract.py}, and \texttt{drafts.py}.
+
+\textbf{Demo source corpus:} local text snapshots in \texttt{data/profs\_original/}. This is a prototype input corpus, not a live crawl.
+
+\end{minipage}
+
+\vfill
+\noindent\rule{\textwidth}{1pt}\par
+\vspace{2mm}
+\begin{center}
+{\color{navy}\bfseries\fontsize{22}{27}\selectfont FTEC5660 Group Project, ResearchFit}
+\end{center}
+\end{document}

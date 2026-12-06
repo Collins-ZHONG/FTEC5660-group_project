@@ -1,0 +1,18 @@
+%% Poster condensation of the sequence diagram in section 5 of
+%% researchfit_matching_and_architecture_en.md.
+%% The full source remains in 04_evidence_to_email_sequence.mmd.
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#F5F1F9", "primaryTextColor": "#211530", "lineColor": "#432165", "fontSize": "22px"}}}%%
+sequenceDiagram
+  participant U as Student
+  participant W as Web
+  participant A as API
+  participant T as Faculty TXT
+  U->>W: Choose question
+  W->>A: Request matches
+  A->>T: Read source and version
+  A-->>W: Rank plus evidence IDs and quotes
+  U->>W: Select supervisor
+  W->>A: Request draft with selected IDs
+  A->>T: Rematch and verify version
+  A-->>W: Base drafts plus claim list
+  W-->>U: Review, edit and send

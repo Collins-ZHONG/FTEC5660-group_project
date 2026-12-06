@@ -1,0 +1,39 @@
+flowchart LR
+    subgraph Browser[Browser: static web page]
+        UI[studio.js<br/>Four-step UI and temporary page state]
+        GW[gateway.js<br/>Request and response mapping]
+        UI <--> GW
+    end
+
+    subgraph API[FastAPI: single-process local service]
+        R1[Student routes<br/>resumes / profile / questionnaire]
+        R2[Matching route<br/>matches]
+        R3[Draft routes<br/>drafts / translate]
+        SS[(StudentSessionStore<br/>30-minute idle expiry)]
+        CV[resume_reader<br/>PDF / DOCX / TXT to text]
+        EX[student_extract<br/>Extraction and source validation]
+        AD[student_adapter<br/>Reviewed student data to matching contract]
+        SR[source_reader<br/>Read-only faculty TXT]
+        FE[faculty_extract<br/>Request-time profiles and research chunks]
+        VE[topic_lexicon<br/>Local vectors and cosine]
+        MA[matching<br/>Filtering, double max, ranking, evidence edges]
+        DR[Draft template and evidence recheck]
+        R1 --> CV --> EX
+        R1 <--> SS
+        R2 --> SS
+        R2 --> AD --> MA
+        R2 --> SR --> FE --> MA
+        MA <--> VE
+        R3 --> SS
+        R3 --> R2
+        R3 --> DR
+    end
+
+    GW -->|Same-origin /api/v1| R1
+    GW -->|Same-origin /api/v1| R2
+    GW -->|Same-origin /api/v1| R3
+    TXT[(data/profs_original<br/>27 faculty TXT files and 3 source statements)] -->|Read for each match| SR
+    EX -->|After request-specific consent| DS[DeepSeek API<br/>via LangChain]
+    R3 -->|After optional polishing or translation request| DS
+    R1 -.->|Write to session| SS
+    MA -.->|Results remain in request and page memory| GW

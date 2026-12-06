@@ -1,0 +1,36 @@
+flowchart TD
+    A[Paste or upload a CV] --> B{Consent to this DeepSeek extraction?}
+    B -- No --> B0[Stop this extraction]
+    B -- Yes --> C[Parse PDF / DOCX / TXT text blocks]
+    C --> D[DeepSeek returns candidate facts as JSON]
+    D --> E[Server checks quotes and page or paragraph locations]
+    E --> F[Show facts; all start unconfirmed]
+    F --> G[Student edits and confirms facts individually]
+    G --> H[Choose contact purpose: PhD / MPhil / RA]
+    H --> I{Matching path}
+    I -- Research questions --> J[Enter 1 to 3 specific questions with context]
+    I -- Explore a new field --> K[Select no experience; enter research questions]
+    I -- Experience only --> L[Select at least one confirmed experience; no question]
+    J --> J1[Select confirmed experience; optionally enter methods and exclusions]
+    K --> K1[Intent path: E is null]
+    L --> L1[Experience path: I is null]
+    J1 --> Q{Consent to DeepSeek questionnaire normalization?}
+    K1 --> Q
+    Q -- No --> Q0[Stop this questionnaire submission]
+    Q -- Yes --> N[Store normalized questionnaire in the current memory session]
+    L1 --> N
+    N --> M[POST /matches: recompute for the active question]
+    M --> O[Faculty list: rank, evidence, recruitment status]
+    O --> P[Student selects a supervisor and reviews sources]
+    P --> R[POST /drafts: rematch and verify source version]
+    R --> S[Create English and Chinese base drafts with a claim list]
+    S --> T{Consent to DeepSeek polishing?}
+    T -- Yes --> U[Try polished drafts; retain base drafts on failure]
+    T -- No --> V[Keep base drafts]
+    U --> W[Edit and review]
+    V --> W
+    W --> X{Translate a student-edited Chinese draft?}
+    X -- Yes --> Y[POST /drafts/translate]
+    X -- No --> Z[Review, copy or download; student sends the email]
+    Y --> Z
+    Z --> AA[Clear this session or let it expire after 30 idle minutes]

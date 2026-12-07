@@ -1,0 +1,97 @@
+﻿% 中文演示简历 —— 合成档案，仅用于 ResearchFit 演示。
+% 使用 XeLaTeX 编译（xeCJK + Fandol 字体）。
+\documentclass[10pt,a4paper]{article}
+\usepackage{xeCJK}
+\setmainfont{TeX Gyre Heros}
+\setsansfont{TeX Gyre Heros}
+\setCJKmainfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\usepackage[top=1.3cm,bottom=1.3cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+
+\definecolor{Ink}{HTML}{1A1A1A}
+\definecolor{Rule}{HTML}{C9CED6}
+\definecolor{Muted}{HTML}{5C6370}
+\definecolor{Warn}{HTML}{9E3B4B}
+\definecolor{WarnBg}{HTML}{FBEDEF}
+\definecolor{Accent}{HTML}{2F4A6B}
+
+\titleformat{\section}{\normalfont\bfseries\color{Accent}\fontsize{11}{13}\selectfont}{}{0pt}{}[\vspace{-4pt}{\color{Rule}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\newcommand{\role}[2]{\textbf{#1}\hfill{\color{Muted}#2}\\[1pt]}
+\newcommand{\sub}[1]{{\color{Muted}\small #1}\\[3pt]}
+
+\begin{document}
+
+% ---------------------------------------------------------------- 提示条
+\colorbox{WarnBg}{\parbox{\dimexpr\linewidth-2\fboxsep}{%
+\centering\small\textcolor{Warn}{\textbf{演示用虚构简历} —— 为演示 ResearchFit 编造的合成档案。
+并非真人，请勿将本简历或由其生成的邮件草稿发送给任何导师。}}}
+\vspace{6pt}
+
+% ---------------------------------------------------------------- 抬头
+{\fontsize{24}{28}\selectfont\bfseries 陈嘉行}\\[3pt]
+{\color{Accent}\large 量化金融 \,\textbar\, 金融工程与强化学习}\\[4pt]
+{\small\color{Muted}深圳 \,\textbar\, jiahang.chen@example.edu \,\textbar\, +86 138 0000 0000
+\,\textbar\, 演示编号 DEMO-2026-001}
+
+\section*{教育背景}
+
+\role{香港中文大学（深圳）—— 量化金融 理学学士}{2022.09 -- 2026.06（预计）}
+\sub{GPA 3.81 / 4.30 \,\textbar\, 专业 GPA 3.90 / 4.30}
+相关课程：金融随机分析、蒙特卡洛方法、最优化、强化学习、时间序列分析、机器学习、数值方法。
+
+\vspace{5pt}
+\role{香港大学 —— 经济及工商管理学院 交换学期}{2025.01 -- 2025.05}
+课程：资产定价、金融计量经济学。
+
+\section*{科研经历}
+
+\role{本科毕业论文：研究交易成本约束下用强化学习做组合配置，以蒙特卡洛模拟生成资产路径，并与随机控制基线对比。}{2025.09 -- 至今}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt,topsep=1pt,parsep=0pt]
+  \item 搭建基于蒙特卡洛模拟的行情模拟器，按恒生指数成分股（2015--2025）校准参数。
+  \item 实现带交易成本与换手惩罚的 DQN、PPO 智能体，与随机控制（Merton 型）策略和均值方差基线对比。
+  \item 在夏普比率相同的条件下，强化学习策略的实际换手率降低 34\%；成本参数敏感性分析写入论文。
+\end{itemize}
+
+\vspace{4pt}
+\role{量化研究实习：用蒙特卡洛模拟与金融工程方法构建期权定价和风险模型，并在港股股指期货上回测波动率策略。}{2025.06 -- 2025.08}
+\sub{某资产管理公司，香港}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt,topsep=1pt,parsep=0pt]
+  \item 在局部波动率模型下用蒙特卡洛模拟为香草期权与障碍期权定价，并与有限差分求解器交叉验证。
+  \item 以 10 日为持有期，用蒙特卡洛估计组合风险（VaR / 预期损失）。
+  \item 在恒指期货上回测波动率套利策略，记录回撤与成本拖累。
+\end{itemize}
+
+\section*{其他项目}
+
+\textbf{年报文本情绪因子（课程项目）} —— 用微调编码器从年报文本构建情绪因子，检验其对下一季度收益的解释力；尚未做样本外验证。
+
+\vspace{3pt}
+\textbf{订单簿仿真（课程项目）} —— 用 Python 实现基于智能体的限价订单簿模拟器，研究最小报价单位对买卖价差与深度的影响。
+
+\section*{技能}
+
+\textbf{编程：} Python（NumPy、pandas、PyTorch）、R、SQL、Git、\LaTeX\\
+\textbf{方法：} 强化学习（DQN、PPO）、蒙特卡洛模拟、随机控制、凸优化、时间序列计量\\
+\textbf{数据：} Wind、彭博终端基础、港交所历史数据
+
+\section*{获奖与经历}
+
+院长嘉许名单（2023、2024） \,\textbar\, 2025 年粤港澳大湾区学生量化大赛二等奖
+\,\textbar\, 蒙特卡洛方法（本科课程）助教，2025 春季
+
+\section*{研究兴趣}
+
+希望从事金融工程中的强化学习与随机控制研究，具体关注期权定价、组合配置，以及市场摩擦下的风险管理。计划 2027 年入学攻读 PhD / MPhil。
+
+\end{document}
+
+

@@ -1,0 +1,133 @@
+% ResearchFit demo persona — notes. XeLaTeX.
+\documentclass[10pt,a4paper]{article}
+\usepackage{xeCJK}
+\setmainfont{TeX Gyre Heros}
+\setsansfont{TeX Gyre Heros}
+\setCJKmainfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\usepackage[top=1.6cm,bottom=1.6cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\definecolor{Accent}{HTML}{2F4A6B}
+\definecolor{Muted}{HTML}{5C6370}
+\definecolor{Warn}{HTML}{9E3B4B}
+\definecolor{WarnBg}{HTML}{FBEDEF}
+\definecolor{Rule}{HTML}{C9CED6}
+\titleformat{\section}{\normalfont\bfseries\color{Accent}\fontsize{11}{13}\selectfont}{}{0pt}{}[\vspace{-4pt}{\color{Rule}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\newcommand{\code}[1]{{\ttfamily\small #1}}
+
+\begin{document}
+
+{\Large\bfseries Demo persona for ResearchFit}\\[2pt]
+{\color{Muted}A synthetic applicant profile used to demonstrate the matcher end to end.}
+
+\vspace{6pt}
+\colorbox{WarnBg}{\parbox{\dimexpr\linewidth-2\fboxsep}{%
+\small\textcolor{Warn}{\textbf{Warning.} The person, institution record, email and phone number are
+invented. Do not send these files, or any draft generated from them, to a real supervisor.}}}
+
+\section*{Files}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{File} & \textbf{Use} \\
+\midrule
+\code{cv\_en.pdf} & English CV — upload directly, or paste its text \\
+\code{cv\_zh.pdf} & 中文简历 — same flow \\
+\code{cv\_en.tex}, \code{cv\_zh.tex} & sources, if the wording needs editing \\
+\bottomrule
+\end{tabular}
+
+\section*{How to run the demo}
+\begin{enumerate}[leftmargin=16pt,itemsep=1pt,topsep=2pt]
+  \item Open \code{/app/} and upload \code{cv\_en.pdf}. Accept the DeepSeek consent gate.
+  \item Confirm the \textbf{two} research facts: the final-year thesis, and the quant research
+        internship. Leave the course projects unconfirmed.
+  \item Paste the research question below, select the two experiences, and request matches.
+\end{enumerate}
+
+\vspace{3pt}
+\textbf{English question}
+\begin{quote}\small
+Reinforcement learning and stochastic control for financial engineering: option pricing,
+portfolio allocation, and risk management under market frictions.
+\end{quote}
+\textbf{中文研究问题}
+\begin{quote}\small
+金融工程中的强化学习与随机控制：期权定价、组合配置与市场摩擦下的风险管理。
+\end{quote}
+
+\section*{Measured scores}
+Produced by calling \code{matching.match()} against \code{data/profs\_original/} with the two
+experience sentences and the question above — the same code path the API uses. The PDFs were
+re-parsed with the application's own \code{read\_resume\_bytes()} before scoring, so these
+numbers reflect the delivered files.
+
+\vspace{2pt}
+\begin{minipage}[t]{0.49\linewidth}
+\textbf{English CV}\\[2pt]
+\begin{tabular}{@{}rlrl@{}}
+\toprule
+\# & Supervisor & Inst. & S \\
+\midrule
+1 & Gao, Xuefeng & CUHK & \textbf{94.8} \\
+2 & Li, Lingfei & CUHK & \textbf{94.8} \\
+3 & Jia, Yanwei & CUHK & \textbf{94.3} \\
+4 & M. Buehlmaier & HKU & \textbf{94.1} \\
+5 & Tim J. Boonen & HKU & \textbf{93.9} \\
+6 & Wong, Hoi Ying & CUHK & \textbf{93.7} \\
+7 & Yang, Chen & CUHK & \textbf{93.5} \\
+8 & Li, Gen & CUHK & 67.6 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\textbf{中文简历}\\[2pt]
+\begin{tabular}{@{}rlrl@{}}
+\toprule
+\# & Supervisor & Inst. & S \\
+\midrule
+1 & M. Buehlmaier & HKU & \textbf{94.2} \\
+2 & Tim J. Boonen & HKU & \textbf{93.5} \\
+3 & Wong, Hoi Ying & CUHK & \textbf{93.5} \\
+4 & Jia, Yanwei & CUHK & \textbf{93.0} \\
+5 & Gao, Xuefeng & CUHK & \textbf{93.0} \\
+6 & Li, Lingfei & CUHK & \textbf{93.0} \\
+7 & Yang, Chen & CUHK & \textbf{93.0} \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+
+\vspace{4pt}
+Scores are $S\times100$ with $S = 0.7E + 0.3I$ on the 0--1 scale. The drop from rank 7 to rank 8
+is expected: only seven supervisors in this corpus work on financial engineering.
+
+\section*{Why this profile scores 90+}
+The vector provider is a bilingual topic lexicon plus a 256-dimension hashed bag of words. It
+rewards overlap with the words that appear in the archived chunk titles — \emph{financial
+engineering}, \emph{reinforcement learning}, \emph{Monte Carlo}, \emph{stochastic control},
+\emph{option pricing}, \emph{risk management}, \emph{market frictions}. The persona is worded to
+mirror them, which is worth stating openly:
+
+\begin{quote}\small
+A 90+ score is reachable by mirroring the chunk vocabulary. The score measures lexical and topical
+overlap with a cited span, not the quality of the applicant. This is a limitation of the local
+provider, not a property of the student.
+\end{quote}
+
+Two consequences for the write-up:
+\begin{enumerate}[leftmargin=16pt,itemsep=1pt,topsep=2pt]
+  \item \textbf{Gaming is cheap.} Anyone who reads the supervisor pages can use the same words. The
+        defence is that every point of the score carries a locatable quote, so a reviewer can see
+        which span produced it.
+  \item \textbf{HKUST does not appear} for this persona, and that is correct: its faculty in this
+        corpus are data systems, machine learning and operations research — no financial-engineering
+        chunks. A second persona aimed at queueing and stochastic optimization would surface
+        Jiheng Zhang and Yuan Yao.
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,106 @@
+﻿% English demo CV — synthetic persona, for ResearchFit demonstration only.
+% Compile with pdfLaTeX.
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[top=1.3cm,bottom=1.3cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+
+\definecolor{Ink}{HTML}{1A1A1A}
+\definecolor{Rule}{HTML}{C9CED6}
+\definecolor{Muted}{HTML}{5C6370}
+\definecolor{Warn}{HTML}{9E3B4B}
+\definecolor{WarnBg}{HTML}{FBEDEF}
+\definecolor{Accent}{HTML}{2F4A6B}
+
+\titleformat{\section}{\normalfont\bfseries\color{Accent}\fontsize{11}{13}\selectfont}{}{0pt}{}[\vspace{-4pt}{\color{Rule}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\newcommand{\role}[2]{\textbf{#1}\hfill{\color{Muted}#2}\\[1pt]}
+\newcommand{\sub}[1]{{\color{Muted}\small #1}\\[3pt]}
+
+\begin{document}
+
+% ---------------------------------------------------------------- warning banner
+\colorbox{WarnBg}{\parbox{\dimexpr\linewidth-2\fboxsep}{%
+\centering\small\textcolor{Warn}{\textbf{SYNTHETIC DEMO PROFILE} — fictional persona created for
+demonstrating ResearchFit. Not a real person; do not send this CV or any draft built from it to a
+supervisor.}}}
+\vspace{6pt}
+
+% ---------------------------------------------------------------- header
+{\fontsize{26}{28}\selectfont\bfseries Jiahang CHEN}\\[3pt]
+{\color{Accent}\large Quantitative Finance \,\textbar\, Financial Engineering \& Reinforcement Learning}\\[4pt]
+{\small\color{Muted}Shenzhen, China \,\textbar\, jiahang.chen@example.edu \,\textbar\, +86 138 0000 0000
+\,\textbar\, Demo ID DEMO-2026-001}
+
+\section*{Education}
+
+\role{The Chinese University of Hong Kong, Shenzhen — BSc in Quantitative Finance}{Sep 2022 -- Jun 2026 (expected)}
+\sub{GPA 3.81 / 4.30 \,\textbar\, Major GPA 3.90 / 4.30}
+Relevant coursework: Stochastic Calculus for Finance, Monte Carlo Methods, Optimization,
+Reinforcement Learning, Time Series Analysis, Machine Learning, Numerical Methods.
+
+\vspace{5pt}
+\role{University of Hong Kong — Exchange semester, Faculty of Business and Economics}{Jan 2025 -- May 2025}
+Courses: Asset Pricing, Financial Econometrics.
+
+\section*{Research experience}
+
+\role{Final-year thesis: reinforcement learning for portfolio allocation under transaction costs; compared DQN against stochastic control baselines on Monte Carlo simulated asset paths.}{Sep 2025 -- present}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt,topsep=1pt,parsep=0pt]
+  \item Built a market simulator generating asset paths with Monte Carlo simulation, calibrated to
+        Hang Seng Index constituents (2015--2025).
+  \item Implemented DQN and PPO agents with transaction-cost and turnover penalties; benchmarked
+        against a stochastic control (Merton-type) policy and a mean-variance baseline.
+  \item The RL policy reduced realised turnover by 34\% at equal Sharpe ratio; cost-parameter
+        sensitivity is reported in the thesis.
+\end{itemize}
+
+\vspace{4pt}
+\role{Quant research internship: built option pricing and risk models with Monte Carlo simulation and financial engineering methods; backtested a volatility strategy on HK equity futures.}{Jun 2025 -- Aug 2025}
+\sub{Asset management firm, Hong Kong}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt,topsep=1pt,parsep=0pt]
+  \item Priced vanilla and barrier options under local volatility with Monte Carlo simulation and
+        validated them against a finite-difference solver.
+  \item Estimated portfolio risk (VaR / expected shortfall) by Monte Carlo at a 10-day horizon.
+  \item Backtested a volatility-carry strategy on HSI futures; documented drawdown and cost drag.
+\end{itemize}
+
+\section*{Other projects}
+
+\textbf{Filing-text sentiment factor (course project)} — built a sentiment factor from annual-report
+text with a fine-tuned encoder, evaluated on next-quarter returns; not yet validated out of sample.
+
+\vspace{3pt}
+\textbf{Order-book simulation (course project)} — agent-based limit-order-book simulator in Python;
+studied the effect of tick size on spread and depth.
+
+\section*{Skills}
+
+\textbf{Programming:} Python (NumPy, pandas, PyTorch), R, SQL, Git, \LaTeX\\
+\textbf{Methods:} reinforcement learning (DQN, PPO), Monte Carlo simulation, stochastic control,
+convex optimization, time-series econometrics\\
+\textbf{Data:} Wind, Bloomberg terminal basics, HKEX historical data
+
+\section*{Awards \& activities}
+
+Dean's List (2023, 2024) \,\textbar\, Second prize, Greater Bay Area Student Quant Competition (2025)
+\,\textbar\, Teaching assistant, Monte Carlo Methods (Spring 2025)
+
+\section*{Research interests}
+
+Reinforcement learning and stochastic control for financial engineering --- option pricing,
+portfolio allocation, and risk management under market frictions. Applying for a PhD / MPhil
+position starting 2027.
+
+\end{document}
+

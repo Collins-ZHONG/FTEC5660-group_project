@@ -1,0 +1,53 @@
+{
+  "search": {
+    "HKU:initial_a": ["https://www.hku.hk/synthetic-fixture/alice-chan"],
+    "CUHK:initial_a": ["https://www.cuhk.edu.hk/synthetic-fixture/faculty"],
+    "HKUST:initial_a": ["https://www.ust.hk/synthetic-fixture/carol-lam"],
+    "POLYU:initial_a": ["https://www.polyu.edu.hk/synthetic-fixture/daniel-wong"],
+    "CITYU:initial_a": ["https://www.cityu.edu.hk/synthetic-fixture/erin-ho"],
+    "HKBU:initial_a": ["https://www.hkbu.edu.hk/synthetic-fixture/frank-yip"],
+    "UM:initial_a": ["https://www.um.edu.mo/synthetic-fixture/grace-lei"],
+    "MUST:initial_a": ["https://www.must.edu.mo/synthetic-fixture/henry-ao"],
+    "HKU:expand_1": [
+      "https://www.hku.hk/synthetic-fixture/iris-fong",
+      "https://www.hku.hk/synthetic-fixture/jeff-ma",
+      "https://www.hku.hk/synthetic-fixture/kira-ng",
+      "https://www.hku.hk/synthetic-fixture/leo-cheung",
+      "https://www.hku.hk/synthetic-fixture/mona-wu",
+      "https://www.hku.hk/synthetic-fixture/nick-lau"
+    ]
+  },
+  "pages": {
+    "https://www.hku.hk/synthetic-fixture/alice-chan": "<html><h1>Alice Chan</h1><p>Associate Professor</p><h2>Research Interests</h2><p>Reinforcement learning for portfolio allocation and market risk.</p></html>",
+    "https://www.cuhk.edu.hk/synthetic-fixture/faculty": "<html><h1>Faculty directory</h1><p>Academic staff</p><a href='/synthetic-fixture/bob-lee'>Faculty Bob Lee</a></html>",
+    "https://www.cuhk.edu.hk/synthetic-fixture/bob-lee": "<html><h1>Bob Lee</h1><p>Assistant Professor</p><h2>Research Areas</h2><p>Sequential investment decisions and asset allocation.</p></html>",
+    "https://www.ust.hk/synthetic-fixture/carol-lam": "<html><h1>Carol Lam</h1><p>Professor</p><h2>Research Interests</h2><p>Risk-aware portfolio optimisation with reinforcement learning.</p></html>",
+    "https://www.polyu.edu.hk/synthetic-fixture/daniel-wong": "<html><h1>Daniel Wong</h1><p>Professor</p><h2>Research Focus</h2><p>Market uncertainty and sequential decision making.</p></html>",
+    "https://www.cityu.edu.hk/synthetic-fixture/erin-ho": "<html><h1>Erin Ho</h1><p>Associate Professor</p><h2>Research Interests</h2><p>Portfolio allocation, risk metrics and investment decisions.</p></html>",
+    "https://www.hkbu.edu.hk/synthetic-fixture/frank-yip": "<html><h1>Frank Yip</h1><p>Professor</p><h2>Research Areas</h2><p>Reinforcement learning for market uncertainty.</p></html>",
+    "https://www.um.edu.mo/synthetic-fixture/grace-lei": "<html><h1>Grace Lei</h1><p>Assistant Professor</p><h2>Research Interests</h2><p>Sequential decision making in portfolio optimisation.</p></html>",
+    "https://www.must.edu.mo/synthetic-fixture/henry-ao": "<html><h1>Henry Ao</h1><p>Professor</p><h2>Research Interests</h2><p>Risk-aware asset allocation and investment decisions.</p></html>",
+    "https://www.hku.hk/synthetic-fixture/iris-fong": "<html><h1>Iris Fong</h1><p>Professor</p><h2>Research Interests</h2><p>Portfolio allocation under market uncertainty.</p></html>",
+    "https://www.hku.hk/synthetic-fixture/jeff-ma": "<html><h1>Jeff Ma</h1><p>Professor</p><h2>Research Interests</h2><p>Reinforcement learning and portfolio risk.</p></html>",
+    "https://www.hku.hk/synthetic-fixture/kira-ng": "<html><h1>Kira Ng</h1><p>Assistant Professor</p><h2>Research Interests</h2><p>Sequential investment decisions and asset allocation.</p></html>",
+    "https://www.hku.hk/synthetic-fixture/leo-cheung": "<html><h1>Leo Cheung</h1><p>Associate Professor</p><h2>Research Interests</h2><p>Risk-aware portfolio optimisation under market uncertainty.</p></html>",
+    "https://www.hku.hk/synthetic-fixture/mona-wu": "<html><h1>Mona Wu</h1><p>Professor</p><h2>Research Interests</h2><p>Portfolio allocation and sequential decision making.</p></html>",
+    "https://www.hku.hk/synthetic-fixture/nick-lau": "<html><h1>Nick Lau</h1><p>Assistant Professor</p><h2>Research Interests</h2><p>Market uncertainty, portfolio optimisation and investment decisions.</p></html>"
+  },
+  "match_scores": {
+    "Alice Chan": 89,
+    "Bob Lee": 75,
+    "Carol Lam": 94,
+    "Daniel Wong": 71,
+    "Erin Ho": 83,
+    "Frank Yip": 62,
+    "Grace Lei": 91,
+    "Henry Ao": 74,
+    "Iris Fong": 88,
+    "Jeff Ma": 98,
+    "Kira Ng": 75,
+    "Leo Cheung": 96,
+    "Mona Wu": 82,
+    "Nick Lau": 79
+  }
+}

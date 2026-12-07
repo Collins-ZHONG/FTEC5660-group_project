@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "text": "How can reinforcement learning improve portfolio allocation under market uncertainty?",
+      "detail": "Sequential investment decisions and risk-aware portfolio optimisation",
+      "alternate_terms": "sequential decision making asset allocation"
+    }
+  ],
+  "question_index": 0,
+  "selected_experiences": [
+    {
+      "confirmed": true,
+      "text": "Built a synthetic portfolio backtest using Python and risk metrics."
+    }
+  ],
+  "explore": false,
+  "method_preference": "reinforcement learning",
+  "exclusions": ["biomedical imaging"],
+  "goal": "PhD"
+}

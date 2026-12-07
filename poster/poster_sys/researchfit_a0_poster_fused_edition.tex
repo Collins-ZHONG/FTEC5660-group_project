@@ -109,11 +109,11 @@
 
 \node at (514.6,268) {\fontsize{58}{58}\selectfont\bfseries\textcolor{Purple}{50 / 50}};
 \node[anchor=north,text width=172mm,align=center] at (514.6,286)
-  {\fontsize{23}{29}\selectfont\textcolor{Muted}{scores deterministically recomputed}};
+  {\fontsize{23}{29}\selectfont\textcolor{Muted}{scores recomputed from returned $E$, $I$}};
 
 \node at (706.9,268) {\fontsize{58}{58}\selectfont\bfseries\textcolor{Purple}{0}};
 \node[anchor=north,text width=172mm,align=center] at (706.9,286)
-  {\fontsize{23}{29}\selectfont\textcolor{Muted}{sentences emitted without a source}};
+  {\fontsize{23}{29}\selectfont\textcolor{Muted}{unsourced sentences in deterministic base drafts}};
 
 % ================================================================ COLUMN 1 : INTRO + RECRUITMENT + CHALLENGE
 
@@ -144,12 +144,12 @@
 
 \node[lb,name=c1w] at ($(recbox.south west)+(0,16)$) {WHO IT IS FOR, WHO PAYS};
 \node[sm,name=c1wb] at ($(c1w.south west)+(0,7)$)
-  {UG and master's students preparing HK MPhil, PhD or RA applications, 2--6 weeks before first contact. Self-funded (HKD 300--800), decided without procurement.};
+  {UG and master's students preparing HK MPhil, PhD or RA applications, 2--6 weeks before first contact. Self-funded (assumed HKD 300--800), decided without procurement.};
 
 \node[lb,name=c1q] at ($(c1wb.south west)+(0,16)$) {CHALLENGE \& RELATED WORK};
 \node[hd,name=c1qh] at ($(c1q.south west)+(0,5)$) {Ranking exists. Provenance does not.};
 \node[sm,name=c1q0] at ($(c1qh.south west)+(0,7)$)
-  {Existing tools return reading lists, invent citations, or charge thousands without an audit trail; none treat hiring silence honestly:};
+  {Existing tools return reading lists, invent citations, or charge per applicant, unaudited; none treat hiring silence honestly:};
 
 \node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
       inner xsep=9mm,inner ysep=7.5mm,align=left,text=Ink,text width=222mm,name=c1tbl]
@@ -158,7 +158,7 @@
    {\fontsize{21}{27}\selectfont
    \begin{tabular}{@{}llll@{}}
    \toprule
-   \textbf{Approach} & \textbf{Provenance} & \textbf{Silence} & \textbf{Cost} \\
+   \textbf{Approach} & \textbf{Provenance} & \textbf{Silence} & \textbf{Cost (est.)} \\
    \midrule
    Search portals & Page only & Ignored & Free \\
    Chat models & Hallucinated & Guessed & Low \\
@@ -166,7 +166,7 @@
    \textbf{ResearchFit} & \textbf{Verbatim span} & \textbf{Unknown} & \textbf{HKD 300--800} \\
    \bottomrule
    \end{tabular}}\\[2.5mm]
-   {\fontsize{19}{24}\selectfont\textcolor{Muted}{Only ResearchFit binds every claim to a verbatim span and respects silence.}}};
+   {\fontsize{19}{24}\selectfont\textcolor{Muted}{Only ResearchFit binds every claim to a verbatim span and respects silence. Cost figures are assumed, not surveyed.}}};
 
 % ================================================================ COLUMN 2 : CONTRIBUTION 1 + 2
 
@@ -249,8 +249,7 @@
       inner xsep=11mm,inner ysep=6mm,align=left,text=Ink,text width=218mm,name=t2c]
   at ($(t1c.south west)+(0,12)$)
   {{\fontsize{20}{24}\selectfont\bfseries\textcolor{Violet}{2. VERBATIM FACULTY SOURCE SPAN}}\\[1mm]
-   {\fontsize{24}{30}\selectfont Sampling \enspace$\cdot$\enspace data streams \quad{\fontsize{20}{24}\selectfont\textcolor{Muted}{Ke Yi, HKUST}}}\\[1.5mm]
-   {\fontsize{19}{22}\selectfont\textcolor{Teal}{\texttt{chunk c2 $\cdot$ char 812--889 $\cdot$ sha256:9f2c $\cdot$ v1}}}};
+   {\fontsize{24}{30}\selectfont Sampling \enspace$\cdot$\enspace data streams}};
 
 \node[anchor=north west,fill=Cream,draw=Gold,line width=1.4pt,rounded corners=4mm,
       inner xsep=11mm,inner ysep=6mm,align=left,text=Ink,text width=218mm,name=t3c]
@@ -293,7 +292,7 @@
    \midrule
    Quotes located verbatim in archive & \textbf{106 / 106} \\
    Scores recomputed from formula & \textbf{50 / 50} \\
-   Python API tests (FastAPI) & \textbf{48 pass} \\
+   Python tests (unit + API) & \textbf{49 pass} \\
    JS gateway unit tests & \textbf{2 / 2 pass} \\
    Browser suites (mock, same-origin, live) & \textbf{3 / 3 pass} \\
    \bottomrule
@@ -302,7 +301,7 @@
 \node[sm,name=c3q3] at ($(c3tbl.south west)+(0,8)$)
   {\bul\fontsize{22}{28}\selectfont\textbf{Zero persistence:} no DB; in-memory session (30-min expiry); a test fails if anything hits disk.};
 \node[sm,name=c3q4] at ($(c3q3.south west)+(0,6)$)
-  {\bul\fontsize{22}{28}\selectfont\textbf{Named refusal codes:} 403 consent, 409 unconfirmed/stale, 410 expiry, 413 size, 415 format.};
+  {\bul\fontsize{22}{28}\selectfont\textbf{Named refusal codes} (examples): 403 consent, 409 unconfirmed/stale, 410 expiry, 413 size, 415 format.};
 
 % Deliberate non-goals card (fused from PDF 1 & MD section 6)
 \node[anchor=north west,fill=white,draw=Line,line width=1pt,rounded corners=4mm,
@@ -334,7 +333,8 @@
    decision: which groups deserve a first email. Every sentence that leaves the tool carries its
    source URL, chunk ID, character range and page version; where no page exists it returns silence
    rather than a plausible guess. Deterministic local code enforces the citation gate, scoring, and
-   five refusal codes, while DeepSeek operates strictly behind per-action consent gates. The
+   named refusal codes (403, 409, 410, 413, 415, among others), while DeepSeek operates strictly
+   behind per-action consent gates. The
    contribution is not fluent prose about fit, but a verifiable claim a candidate can defend across
    an interview table.};
 
@@ -351,7 +351,7 @@
 \node[bx,name=rf1] at ($(ff.south west)+(0,16)$)
   {\textbf{[1] Corpus.} \texttt{data/profs\_original/}: 27 archived faculty pages (CUHK 10, HKUST 10, HKU 7), 106 cited chunks, 3 manifest files with URLs, fetch dates and versions.};
 \node[bx,name=rf2] at ($(rf1.south west)+(0,6)$)
-  {\textbf{[2] Code \& Stack.} \texttt{github.com/Collins-ZHONG/FTEC5660-group\_project} --- FastAPI, Pydantic v2, vanilla JS, Docker Compose, DeepSeek API (via LangChain), 48 API tests and 3 browser suites.};
+  {\textbf{[2] Code \& Stack.} \texttt{github.com/Collins-ZHONG/FTEC5660-group\_project} --- FastAPI, Pydantic v2, vanilla JS, Docker Compose, DeepSeek API (via LangChain), 49 Python tests and 3 browser suites.};
 \node[bx,name=rf3] at ($(rf2.south west)+(0,6)$)
   {\textbf{[3] Brief.} FTEC5660 Agentic AI for Business and FinTech, CUHK 2026--27, Project Planning Q1--Q11.};
 
